@@ -1,0 +1,14 @@
+  enlarged S by good primes [3, 5, 7, 11, 13, 17, 23]; S-class group []
+certified S-unit dimension 72
+  L' signature [0, 15] dim L'(S,2)=72
+  v | 2 (e,f)=(2,2) roots of P in L_v: 0 local image dim 4 / target 4 tries 272
+  v | 2 (e,f)=(2,3) roots of P in L_v: 1 local image dim 7 / target 7 tries 1228
+  v | 19 (e,f)=(2,2) roots of P in L_v: 0 local image dim 0 / target 0 tries 0
+  v | 19 (e,f)=(1,6) roots of P in L_v: 1 local image dim 1 / target 1 tries 13
+  v | 151 (e,f)=(1,2) roots of P in L_v: 1 local image dim 1 / target 1 tries 12
+  v | 151 (e,f)=(1,2) roots of P in L_v: 1 local image dim 1 / target 1 tries 9
+  v | 151 (e,f)=(2,2) roots of P in L_v: 3 local image dim 2 / target 2 tries 71
+  v | 151 (e,f)=(1,2) roots of P in L_v: 1 local image dim 1 / target 1 tries 15
+  real places: one real root over each real place of the base -> positivity at all 0 real places of L'
+  dim Sel_2(E/L) = 3
+Unconditional W upper bound: 3

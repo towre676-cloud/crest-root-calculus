@@ -1,0 +1,62 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=22mm,bottom=23mm,left=23mm,right=23mm,headheight=20pt,headsep=9mm,footskip=11mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\setsansfont{Nimbus Sans}
+\setmonofont{Latin Modern Mono}[Scale=0.90]
+\usepackage{amsmath,amssymb}
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\providecommand{\square}{\mdlgwhtsquare}
+\usepackage{xcolor}
+\definecolor{paper}{HTML}{FAF9F2}
+\definecolor{forest}{HTML}{203D34}
+\definecolor{green}{HTML}{17634D}
+\definecolor{muted}{HTML}{53685C}
+\definecolor{line}{HTML}{CBD2C5}
+\definecolor{gold}{HTML}{C59B57}
+\definecolor{ink}{HTML}{1E302A}
+\pagecolor{paper}\color{ink}
+\usepackage{microtype}
+\usepackage{graphicx,tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{enumitem}
+\usepackage{fancyhdr,titlesec,needspace,lastpage}
+\usepackage[unicode,colorlinks=true,urlcolor=green,linkcolor=green,citecolor=green,pdfborder={0 0 0},pdftitle={Effective height certificates},pdfauthor={Crest Root research project},pdfsubject={Complete reciprocal-height, rank-two CM, Gram-matrix and finite moduli proofs}]{hyperref}
+\usepackage{bookmark}
+\usepackage{xurl}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em}
+\renewcommand{\baselinestretch}{1.02}
+\setlength{\emergencystretch}{3em}
+\setlength{\abovedisplayskip}{0.7em}
+\setlength{\belowdisplayskip}{0.7em}
+\setlength{\abovedisplayshortskip}{0.45em}
+\setlength{\belowdisplayshortskip}{0.6em}
+\setlist[itemize]{leftmargin=1.4em,itemsep=0.35em,topsep=0.35em,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.6em,itemsep=0.35em,topsep=0.35em,parsep=0pt}
+\setcounter{secnumdepth}{0}
+\titleformat{\section}{\normalfont\LARGE\color{forest}}{}{0pt}{}
+\titleformat{\subsection}{\normalfont\large\bfseries\color{forest}}{}{0pt}{}
+\titleformat{\subsubsection}{\normalfont\normalsize\bfseries\color{forest}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0pt}{1.1em}
+\titlespacing*{\subsection}{0pt}{1.35em}{0.5em}
+\titlespacing*{\subsubsection}{0pt}{0.9em}{0.35em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\fontsize{8}{9}\selectfont\color{muted}CREST ROOT\quad /\quad COMPLETE PROOFS}
+\fancyhead[R]{\sffamily\fontsize{8}{9}\selectfont\color{muted}Effective height certificates}
+\fancyfoot[L]{\sffamily\fontsize{7.5}{9}\selectfont\color{muted}Exact implications. Explicit hypotheses.}
+\fancyfoot[R]{\sffamily\fontsize{8}{9}\selectfont\color{muted}\thepage\ /\ \pageref*{LastPage}}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{line}\leaders\hrule height \headrulewidth\hfill}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\passthrough}[1]{#1}
+\newcommand{\kicker}[1]{{\sffamily\fontsize{9}{11}\selectfont\color{green}\MakeUppercase{#1}}}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source_commit": "d78adb69e9fdc90cd717cf06f3d651a5d6da1dc3",
+  "status": "passed_with_standard_mathematical_inputs",
+  "pinned_source_files": 5,
+  "upstream_replay_matches_exactly": true,
+  "rank_twists": {
+    "1": 0,
+    "-1": 0,
+    "2": 0,
+    "-2": 1
+  },
+  "sieve_counts": [
+    7488,
+    102,
+    6,
+    4
+  ],
+  "affine_points": 16,
+  "projective_points": 18,
+  "rational_log_bounds": "48-term positive atanh series with an explicit rational tail",
+  "rank_one_uniform_height_strict_upper": {
+    "numerator": 1537,
+    "denominator": 1000
+  },
+  "moduli_nonconstant_witnesses": {
+    "sextic": [
+      {
+        "source": "[0:i:1]",
+        "image": "e2"
+      },
+      {
+        "source": "[-1:0:1]",
+        "image": "e4"
+      }
+    ],
+    "quintic": [
+      {
+        "source": "[0:-1:1]",
+        "image": "e2"
+      },
+      {
+        "source": "[1:-1:1]",
+        "image": "e1"
+      }
+    ]
+  },
+  "scope": [
+    "standard Mordell-Weil, Neron-Tate and rational2-isogeny descent theorems are used",
+    "the restricted rank-one theorem and exact field count are supported",
+    "bounded total degree or bounded depth is essential to the finite-isogeny-graph claim",
+    "unconditional arbitrary-curve termination is not established"
+  ],
+  "universal_termination_claim": false
+}

@@ -1,0 +1,37 @@
+{
+  "on_curve": 3,
+  "local_characters": [
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ]
+  ],
+  "E_has_no_nonzero_rational_2_torsion": true,
+  "rank_lower_bound": 3,
+  "verified_global_elliptic_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "verified_global_points_on_archived_quadrics": [
+    2,
+    4,
+    6
+  ]
+}

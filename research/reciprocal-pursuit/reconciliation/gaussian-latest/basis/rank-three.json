@@ -1,0 +1,71 @@
+{
+  "independent_masks": [
+    1,
+    2,
+    4
+  ],
+  "finite_witnesses": [
+    {
+      "prime": 29,
+      "residue_y": 10,
+      "cubic_root": 17,
+      "x_minus_root": [
+        21,
+        23,
+        11
+      ],
+      "nonsquare_bits": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "prime": 29,
+      "residue_y": 15,
+      "cubic_root": 16,
+      "x_minus_root": [
+        14,
+        24,
+        24
+      ],
+      "nonsquare_bits": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "prime": 61,
+      "residue_y": 38,
+      "cubic_root": 15,
+      "x_minus_root": [
+        6,
+        18,
+        57
+      ],
+      "nonsquare_bits": [
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "canonical_pairing_matrix": [
+    [
+      29.022898556992363,
+      18.89397340735285,
+      18.650279413562842
+    ],
+    [
+      18.89397340735285,
+      40.63713361495078,
+      5.896489036452382
+    ],
+    [
+      18.650279413562842,
+      5.896489036452382,
+      27.200387686696516
+    ]
+  ]
+}

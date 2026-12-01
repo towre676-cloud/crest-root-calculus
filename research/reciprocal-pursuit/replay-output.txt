@@ -1,0 +1,268 @@
+### Pinned reciprocal source and 18-point proof
+$ python -B audit/verify_reciprocal_audit.py
+{
+  "schema_version": 1,
+  "source_commit": "d78adb69e9fdc90cd717cf06f3d651a5d6da1dc3",
+  "status": "passed_with_standard_mathematical_inputs",
+  "pinned_source_files": 5,
+  "upstream_replay_matches_exactly": true,
+  "rank_twists": {
+    "1": 0,
+    "-1": 0,
+    "2": 0,
+    "-2": 1
+  },
+  "sieve_counts": [
+    7488,
+    102,
+    6,
+    4
+  ],
+  "affine_points": 16,
+  "projective_points": 18,
+  "rational_log_bounds": "48-term positive atanh series with an explicit rational tail",
+  "rank_one_uniform_height_strict_upper": {
+    "numerator": 1537,
+    "denominator": 1000
+  },
+  "moduli_nonconstant_witnesses": {
+    "sextic": [
+      {
+        "source": "[0:i:1]",
+        "image": "e2"
+      },
+      {
+        "source": "[-1:0:1]",
+        "image": "e4"
+      }
+    ],
+    "quintic": [
+      {
+        "source": "[0:-1:1]",
+        "image": "e2"
+      },
+      {
+        "source": "[1:-1:1]",
+        "image": "e1"
+      }
+    ]
+  },
+  "scope": [
+    "standard Mordell-Weil, Neron-Tate and rational2-isogeny descent theorems are used",
+    "the restricted rank-one theorem and exact field count are supported",
+    "bounded total degree or bounded depth is essential to the finite-isogeny-graph claim",
+    "unconditional arbitrary-curve termination is not established"
+  ],
+  "universal_termination_claim": false
+}
+
+
+### Rank-one, CM rank-two, and general height-matrix checks
+$ python -B research/verify_height_extension.py
+{"checks_passed": 16, "rank_one_height": "1.5360684932338838043567622920155571671139718522246", "cm_rank_two_height": "1.7103366824585111165341120131872808253668906722603"}
+
+
+### Closure-safe moduli certificate and genus-nine example
+$ python -B certificates/moduli_certificate.py
+{
+  "version": 1,
+  "universal_termination_proved": false,
+  "fixed_chart_surface_identity": true,
+  "negative_chart_certificates": {
+    "sextic": {
+      "point": [
+        "0",
+        "I",
+        "1"
+      ],
+      "cusp": 2,
+      "map_defined": true,
+      "all_degrees_obstructed": true
+    },
+    "quintic": {
+      "point": [
+        "0",
+        "-1",
+        "1"
+      ],
+      "cusp": 2,
+      "map_defined": true,
+      "all_degrees_obstructed": true
+    }
+  }
+}
+{
+  "positive_example": {
+    "plane_degree": 12,
+    "geometric_genus": 9,
+    "rational_point": [
+      -180,
+      315,
+      126,
+      630,
+      -140
+    ],
+    "all_five_smoothness_charts": "unit ideal",
+    "cusp_certificate": {
+      "status": "certified_cusp_avoidance",
+      "degree": 1,
+      "kernel_dimension": 1,
+      "polynomial": "7*X0 + 2*X1 + 5*X2 + 2*X3 + 9*X4",
+      "diagonal_coefficients": [
+        "7",
+        "2",
+        "5",
+        "2",
+        "9"
+      ],
+      "quotient": "1",
+      "identity_verified": true
+    },
+    "radical": 210
+  }
+}
+
+
+### Three Gaussian points and eight independent classes
+$ python -B reconciliation/gaussian-latest/rank/verify_rank_three.py
+{
+  "on_curve": 3,
+  "local_characters": [
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1
+    ]
+  ],
+  "E_has_no_nonzero_rational_2_torsion": true,
+  "rank_lower_bound": 3,
+  "verified_global_elliptic_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "verified_global_points_on_archived_quadrics": [
+    2,
+    4,
+    6
+  ]
+}
+
+
+### Independent Gaussian height and saturation audit
+$ python -B audit/verify_recovered_gaussian.py
+{
+  "status": "all_independent_checks_passed",
+  "source_models_and_points_identified_exactly": true,
+  "discriminant_norm_recomputed": "613173131064229915233642983981056",
+  "j_minimal_polynomial_recomputed": [
+    23615200909,
+    -258677075036160,
+    1123808991101583360,
+    -2419421343512820449280,
+    2581875155668879246622720,
+    -1093190592736783984242982912
+  ],
+  "all_rational_archimedean_bounds_verified": true,
+  "conditional_global_height_strict_lower": "1.94, hence 1.9",
+  "finite_reduction_rows_independently_recomputed": 87,
+  "independently_certified_odd_saturation_primes": [
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89,
+    97,
+    101,
+    103,
+    107,
+    109,
+    113
+  ],
+  "hermite_index_strict_upper_verified_from_diagonal_caps": 120,
+  "eighth_multiple_height_bounds_recomputed": [
+    {
+      "point": "G",
+      "minimal_polynomial_degree": 10,
+      "squared_coefficient_norm_bit_length": 5351,
+      "exact_canonical_height_upper": "122371/3840",
+      "claimed_strict_cap": 33
+    },
+    {
+      "point": "P2",
+      "minimal_polynomial_degree": 10,
+      "squared_coefficient_norm_bit_length": 7505,
+      "exact_canonical_height_upper": "33521/768",
+      "claimed_strict_cap": 45
+    },
+    {
+      "point": "P4",
+      "minimal_polynomial_degree": 10,
+      "squared_coefficient_norm_bit_length": 5031,
+      "exact_canonical_height_upper": "115651/3840",
+      "claimed_strict_cap": 32
+    }
+  ],
+  "remaining_imported_arithmetic_dependencies": [
+    "Earlier unconditional 2-Selmer rank upper bound 3",
+    "Tamagawa numbers 1 and minimal scales at primes over 2, 19, 151"
+  ]
+}
+
+
+### Every Dickson exponent over five fields
+$ python -B reconciliation/descent-latest/dickson_points/verify_dickson_fields.py
+Elliptic reductions {17: 16, 41: 32} and twelve halves verified.
+Exhaustive small degrees over Q(zeta_8): {2: 8, 3: 4, 4: 10, 5: 4}
+k modulo 8 = 6 counts (4, 4, 8, 4, 8)
+k modulo 8 = 7 counts (4, 4, 4, 4, 4)
+k modulo 8 = 0 counts (4, 4, 4, 6, 10)
+k modulo 8 = 1 counts (4, 4, 4, 4, 4)
+k modulo 8 = 2 counts (4, 4, 8, 4, 8)
+k modulo 8 = 3 counts (4, 4, 4, 4, 4)
+k modulo 8 = 4 counts (4, 4, 8, 6, 10)
+k modulo 8 = 5 counts (4, 4, 4, 4, 4)
+All finite checks passed.
+
+
+### Prym endomorphism certificates
+$ python -B reconciliation/descent-latest/prym_heights/verify_dickson_pryms.py
+k=  3  p=  19,  37  squareclasses mod 109,19: (48, 99), (11, 15)  discriminant norms mod 73: (9, 10)
+k=  9  p= 109, 163  squareclasses mod 433,109: (349, 275), (18, 1)  discriminant norms mod 271: (207, 124)
+k= 27  p= 163, 487  squareclasses mod 811,163: (421, 332), (64, 79)  discriminant norms mod 1459: (1264, 1105)
+k= 81  p= 487,1459  squareclasses mod 2917,3889: (1799, 1635), (704, 700)  discriminant norms mod 5347: (3885, 4755)
+k=243  p=1459,2917  squareclasses mod 2917,1459: (1691, 683), (1212, 603)  discriminant norms mod 52489: (573, 27451)
+All certificates passed.

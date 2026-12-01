@@ -1,0 +1,704 @@
+{
+  "schema_version": 1,
+  "purpose": "Exact compact sources for imported unconditional Selmer and local-reduction inputs",
+  "extracted_file_count": 27,
+  "extracted_bytes": 112522,
+  "source_archive": {
+    "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+    "size": 26005245,
+    "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+  },
+  "claims": {
+    "source_bytes_preserved": true,
+    "PARI_rebuild_performed_in_this_audit": false,
+    "historical_archives_and_binary_caches_included": false
+  },
+  "members": [
+    {
+      "destination": "selmer/source/w_class_certificate.py",
+      "size": 4134,
+      "sha256": "2c49d1cadb25a58f7865b75617a79233dbc0a4ff7faac835630853b71b1e0767",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        }
+      ],
+      "archive_member": "w_class_certificate.py"
+    },
+    {
+      "destination": "selmer/source/w_descent.py",
+      "size": 1800,
+      "sha256": "0a331bf6d1045231ddbcecd236db3d09401208dd039a5be7b449dab941bb2d35",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        }
+      ],
+      "archive_member": "w_descent.py"
+    },
+    {
+      "destination": "selmer/source/unit_lattice.py",
+      "size": 786,
+      "sha256": "5082dd8c4cb613e5df442b48680e7f939e085165854bcb8701bf012ffae45747",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        }
+      ],
+      "archive_member": "unit_lattice.py"
+    },
+    {
+      "destination": "selmer/source/w-class.json",
+      "size": 3172,
+      "sha256": "4d6fcd6296141d7a60e6b9756f98afbca752d57f3b4699cd2ef0fe5cb36ff661",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        }
+      ],
+      "archive_member": "w-class.json"
+    },
+    {
+      "destination": "selmer/source/selmer.gp",
+      "size": 1688,
+      "sha256": "6f9b7b56b5ec69830aa6cf66c857c43f05189f46617110736c0aa28070d56b39",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        },
+        {
+          "member": "inputs/gaussian-quintic-em74-77-complete.zip",
+          "size": 20932109,
+          "sha256": "74d248d8032e1db0b128d706b02eadc54f6b635e55748a53030b9b6b755817c7"
+        }
+      ],
+      "archive_member": "gaussian-quintic-rank-obstruction/em79/selmer.gp"
+    },
+    {
+      "destination": "selmer/source/ell2descM.gp",
+      "size": 3524,
+      "sha256": "4504f085c48463a35ad41d0d98d142dd9e007db1ffacad36a3d2fe58806e87e3",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        },
+        {
+          "member": "inputs/gaussian-quintic-em74-77-complete.zip",
+          "size": 20932109,
+          "sha256": "74d248d8032e1db0b128d706b02eadc54f6b635e55748a53030b9b6b755817c7"
+        }
+      ],
+      "archive_member": "gaussian-quintic-rank-obstruction/em79/ell2descM.gp"
+    },
+    {
+      "destination": "selmer/source/wdesc.json",
+      "size": 491,
+      "sha256": "c44290d14cc54c3e6c9008554a1b7e7e61f48fbab5d4f172991fd696c499edbc",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        },
+        {
+          "member": "inputs/gaussian-quintic-em74-77-complete.zip",
+          "size": 20932109,
+          "sha256": "74d248d8032e1db0b128d706b02eadc54f6b635e55748a53030b9b6b755817c7"
+        }
+      ],
+      "archive_member": "gaussian-quintic-rank-obstruction/em79/wdesc.json"
+    },
+    {
+      "destination": "selmer/context/Research.md",
+      "size": 24225,
+      "sha256": "0739046f1f71397a4fb3b278b0a3d99d7d3701fc13142c50f282c333f5c81366",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        }
+      ],
+      "archive_member": "Research.md"
+    },
+    {
+      "destination": "selmer/context/README.md",
+      "size": 4585,
+      "sha256": "13d764d67a944daf65b5dc240d4c4973a0ee2134e5a9dedc28ebf1a3b619eb91",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        }
+      ],
+      "archive_member": "README.md"
+    },
+    {
+      "destination": "selmer/context/REGISTER-UPDATE.md",
+      "size": 1671,
+      "sha256": "a4c883096416be8ba5ab1663f1c715f2be17edd73b445177a0a25a33d22a797c",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        }
+      ],
+      "archive_member": "REGISTER-UPDATE.md"
+    },
+    {
+      "destination": "selmer/context/replay.py",
+      "size": 4797,
+      "sha256": "6a018c221133c3c616fb8fbc437163d1505c61232d34038430172cdae263d857",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        }
+      ],
+      "archive_member": "replay.py"
+    },
+    {
+      "destination": "selmer/receipts/w-class.log",
+      "size": 354,
+      "sha256": "5f44514091dcc84d90d8e85b9fd81627f4c25dfe601bc88ab7940cd164e087bd",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        }
+      ],
+      "archive_member": "receipts/w-class.log"
+    },
+    {
+      "destination": "selmer/receipts/w-desc.log",
+      "size": 938,
+      "sha256": "90f2cf5697d1fa3ed3e4729bd4c2e28b8971f752ce0c64e7e407c3e7f4ad9617",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        }
+      ],
+      "archive_member": "receipts/w-desc.log"
+    },
+    {
+      "destination": "selmer/receipts/driver-fields.log",
+      "size": 2698,
+      "sha256": "3f0d0818e2ce0127fed2e41d789433c59a19e3d50f5584de74593502f4cf5696",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        },
+        {
+          "member": "inputs/Mordell-Proofs-and-Replay.zip",
+          "size": 22628774,
+          "sha256": "c07f71d7c61f9d4080f3d6bf93857b9fec25af267e12709f4b316868397673a4"
+        },
+        {
+          "member": "prior/Gaussian-Quintic-Three-Classes-Replay.zip",
+          "size": 21753417,
+          "sha256": "235844af13e9a11f972ef8b30c47a5f329af55f89264d327382b19e0b066297b"
+        }
+      ],
+      "archive_member": "receipts/driver-fields.log"
+    },
+    {
+      "destination": "selmer/receipts/em80-unconditional-rank.log",
+      "size": 938,
+      "sha256": "90f2cf5697d1fa3ed3e4729bd4c2e28b8971f752ce0c64e7e407c3e7f4ad9617",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        }
+      ],
+      "archive_member": "receipts/em80-unconditional-rank.log"
+    },
+    {
+      "destination": "selmer/receipts/em80-odd-sclass.log",
+      "size": 354,
+      "sha256": "5f44514091dcc84d90d8e85b9fd81627f4c25dfe601bc88ab7940cd164e087bd",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        }
+      ],
+      "archive_member": "receipts/em80-odd-sclass.log"
+    },
+    {
+      "destination": "selmer/receipts/odd-s-class-replay.json",
+      "size": 3172,
+      "sha256": "4d6fcd6296141d7a60e6b9756f98afbca752d57f3b4699cd2ef0fe5cb36ff661",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        }
+      ],
+      "archive_member": "receipts/odd-s-class-replay.json"
+    },
+    {
+      "destination": "selmer/context/EXPLICIT-SELMER.md",
+      "size": 4793,
+      "sha256": "23789455c4a086a23a00ce128589ec367c9b071d7cd7207562e7d8f40e2ff4f9",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        },
+        {
+          "member": "prior/Gaussian-quintic-complete-replay.zip",
+          "size": 26371479,
+          "sha256": "53f8955964939eb4243d3b3aa990333c7574070594ca094e9f0a8de651bc0959"
+        },
+        {
+          "member": "inputs/Gaussian-quintic-proof-and-replays.zip",
+          "size": 26123714,
+          "sha256": "98465189c5853a4802835edba96845809341e72c06638bd84e02d51725a2a7a2"
+        }
+      ],
+      "archive_member": "checks/EXPLICIT-SELMER.md"
+    },
+    {
+      "destination": "local-reduction/source/verify_full_basis.py",
+      "size": 5155,
+      "sha256": "0185a2d174ddcd1c2eec5cac76868be25d54d4b027ed318bd535be4834a24854",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        }
+      ],
+      "archive_member": "basis/verify_full_basis.py"
+    },
+    {
+      "destination": "local-reduction/source/selmer_quadrics.json",
+      "size": 9301,
+      "sha256": "e1c51d88bf6811064760db69c18a06c33968c0bbebc53c43127c6f5d4dca0e1c",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        }
+      ],
+      "archive_member": "basis/selmer_quadrics.json"
+    },
+    {
+      "destination": "local-reduction/source/mask2-point.json",
+      "size": 3247,
+      "sha256": "65acad1074e48c9d9f431517fd5aaf15e39c97bd396d637926f794b7da1903f9",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        }
+      ],
+      "archive_member": "basis/mask2-point.json"
+    },
+    {
+      "destination": "local-reduction/source/mask4-point.json",
+      "size": 1954,
+      "sha256": "8c65835fd3bbae710a7e25c98ead4252cf9c05df40f03e5ca157a52af0e832c6",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        }
+      ],
+      "archive_member": "basis/mask4-point.json"
+    },
+    {
+      "destination": "local-reduction/source/odd-saturation.json",
+      "size": 13386,
+      "sha256": "671d13c63cdbc3ecebeffa082b92210577e67bc6e24b25b46004d249d62130e4",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        }
+      ],
+      "archive_member": "basis/odd-saturation.json"
+    },
+    {
+      "destination": "local-reduction/source/full-basis.json",
+      "size": 1516,
+      "sha256": "fce5d22bd41ab20eb43add79adc589c4a2b073720be1518f4dd9140263e2676f",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        }
+      ],
+      "archive_member": "basis/full-basis.json"
+    },
+    {
+      "destination": "local-reduction/source/independent-full-basis.json",
+      "size": 1516,
+      "sha256": "fce5d22bd41ab20eb43add79adc589c4a2b073720be1518f4dd9140263e2676f",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        }
+      ],
+      "archive_member": "basis/independent-full-basis.json"
+    },
+    {
+      "destination": "local-reduction/source/FULL-BASIS.md",
+      "size": 8308,
+      "sha256": "da0fe827de1f4197db2983a10e49e25dbdf4be8a8d77cf0c4a81fa96e588fc97",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        }
+      ],
+      "archive_member": "basis/FULL-BASIS.md"
+    },
+    {
+      "destination": "local-reduction/source/INDEPENDENT-AUDIT.md",
+      "size": 4019,
+      "sha256": "04843650f267c2556d68d19746a0e45f3d22710e724b428384f98acad5380f19",
+      "archive_chain": [
+        {
+          "file": "reconciliation/downloads/Gaussian-quintic-rank-torsors-and-termination.zip",
+          "size": 26005245,
+          "sha256": "58f82d21e54ee9e9b916af19c93aad2285f1c26927234f4b25ba0db74e0c8dcc"
+        }
+      ],
+      "archive_member": "basis/INDEPENDENT-AUDIT.md"
+    }
+  ]
+}

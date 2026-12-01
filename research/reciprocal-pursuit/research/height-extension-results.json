@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "checks": {
+    "log_bounds": true,
+    "rank_one_strict_ceiling": true,
+    "rank_one_multiplicative_ceiling": true,
+    "sqrt_three_lower": true,
+    "cm_rank_two_strict_ceiling": true,
+    "cm_multiplicative_ceiling": true,
+    "six_addition_map_identities": true,
+    "three_isogeny_identity": true,
+    "sharp_rank_two_frame": true,
+    "missing_rank_gap_stays_open": true,
+    "false_eigenvalue_rejected": true,
+    "boolean_rank_rejected": true,
+    "floating_error_rejected": true,
+    "square_root_error_bound": true,
+    "equal_height_escape_identity": true,
+    "finite_congruence_escape_family": true
+  },
+  "checks_passed": 16,
+  "all_checks_passed": true,
+  "strict_rational_log_height_ceilings": {
+    "rank_one": {
+      "n": "1537",
+      "d": "1000"
+    },
+    "cm_rank_two": {
+      "n": "1711",
+      "d": "1000"
+    }
+  },
+  "strict_rational_multiplicative_ceilings": {
+    "rank_one": {
+      "n": "14",
+      "d": "3"
+    },
+    "cm_rank_two": {
+      "n": "28",
+      "d": "5"
+    }
+  },
+  "illustrative_decimal_values": {
+    "rank_one_log_height": "1.5360684932338838043567622920155571671139718522246",
+    "rank_one_multiplicative_height": "4.6462874052719994024255521745694164869517701290153",
+    "cm_rank_two_log_height": "1.7103366824585111165341120131872808253668906722603",
+    "cm_rank_two_multiplicative_height": "5.5308232953704046321429068582566575788035484358264"
+  },
+  "sharp_rank_two_frame": {
+    "arithmetic_verified": true,
+    "map_count": 3,
+    "rank_upper": 2,
+    "positive_eigenvalue_lower": {
+      "n": "1",
+      "d": "1"
+    },
+    "sqrt_error_row_bound": {
+      "n": "0",
+      "d": "1"
+    },
+    "constant_error_row_bound": {
+      "n": "1",
+      "d": "1"
+    },
+    "principal_minors_checked": 7,
+    "hypotheses_not_verified_by_this_checker": [
+      "The supplied points lie in one canonical-height space of dimension at most rank_upper.",
+      "Every relevant source point satisfies every stated height comparison.",
+      "The source height is nonnegative, and exact bounded-height enumeration is available."
+    ],
+    "status": "conditional_height_bound",
+    "height_upper": {
+      "n": "1",
+      "d": "1"
+    }
+  },
+  "square_root_error_frame": {
+    "arithmetic_verified": true,
+    "map_count": 3,
+    "rank_upper": 2,
+    "positive_eigenvalue_lower": {
+      "n": "1",
+      "d": "1"
+    },
+    "sqrt_error_row_bound": {
+      "n": "1",
+      "d": "1"
+    },
+    "constant_error_row_bound": {
+      "n": "1",
+      "d": "1"
+    },
+    "principal_minors_checked": 7,
+    "hypotheses_not_verified_by_this_checker": [
+      "The supplied points lie in one canonical-height space of dimension at most rank_upper.",
+      "Every relevant source point satisfies every stated height comparison.",
+      "The source height is nonnegative, and exact bounded-height enumeration is available."
+    ],
+    "sqrt_height_upper": {
+      "n": "212079",
+      "d": "131072"
+    },
+    "status": "conditional_height_bound",
+    "height_upper": {
+      "n": "44977502241",
+      "d": "17179869184"
+    }
+  },
+  "proof_dependencies": [
+    "Audited log132/3 elliptic height comparison.",
+    "Audited log36 lower bound for both degree-four addition maps.",
+    "For the Q(zeta24) application, the separately audited rank-one result over Q(zeta8)."
+  ],
+  "new_Q_zeta24_point_count_claim": false,
+  "universal_termination_claim": false
+}

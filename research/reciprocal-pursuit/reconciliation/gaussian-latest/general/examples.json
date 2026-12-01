@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Identity quintic",
+    "input": "inputs/identity.json",
+    "mode": "recognition",
+    "map_exists": true,
+    "count": 15,
+    "max_x_height_squared": 81
+  },
+  {
+    "name": "Translated quintic",
+    "input": "inputs/translation.json",
+    "mode": "recognition",
+    "map_exists": true,
+    "count": 15,
+    "max_x_height_squared": 81
+  },
+  {
+    "name": "Reciprocal sextic",
+    "input": "inputs/reciprocal.json",
+    "mode": "recognition",
+    "map_exists": true,
+    "count": 15,
+    "max_x_height_squared": 81
+  },
+  {
+    "name": "Ordinate rescaling",
+    "input": "inputs/ordinate_scale.json",
+    "mode": "recognition",
+    "map_exists": true,
+    "count": 15,
+    "max_x_height_squared": 81
+  },
+  {
+    "name": "Gaussian coordinate change",
+    "input": "inputs/gaussian_scale.json",
+    "mode": "recognition",
+    "map_exists": true,
+    "count": 15,
+    "max_x_height_squared": 162
+  },
+  {
+    "name": "No morphism to the quintic",
+    "input": "inputs/no_map.json",
+    "mode": "recognition",
+    "map_exists": false
+  },
+  {
+    "name": "Odd pole",
+    "input": "inputs/odd_pole.json",
+    "mode": "pullback",
+    "count": 15,
+    "max_x_height_squared": 81,
+    "pole_point_count": 1
+  },
+  {
+    "name": "Even split pole",
+    "input": "inputs/even_split_pole.json",
+    "mode": "pullback",
+    "count": 12,
+    "max_x_height_squared": 1,
+    "pole_point_count": 2
+  },
+  {
+    "name": "Even nonsplit pole",
+    "input": "inputs/even_nonsplit_pole.json",
+    "mode": "pullback",
+    "count": 14,
+    "max_x_height_squared": 4,
+    "pole_point_count": 0
+  },
+  {
+    "name": "Finite denominator and infinity",
+    "input": "inputs/denominator.json",
+    "mode": "pullback",
+    "count": 10,
+    "max_x_height_squared": 2,
+    "pole_point_count": 2
+  },
+  {
+    "name": "Common factor cancellation",
+    "input": "inputs/common_factor.json",
+    "mode": "pullback",
+    "count": 15,
+    "max_x_height_squared": 81,
+    "pole_point_count": 1
+  }
+]

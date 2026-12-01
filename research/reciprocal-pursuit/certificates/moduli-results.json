@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "universal_termination_proved": false,
+  "fixed_chart_surface_identity": true,
+  "negative_chart_certificates": {
+    "sextic": {
+      "point": [
+        "0",
+        "I",
+        "1"
+      ],
+      "cusp": 2,
+      "map_defined": true,
+      "all_degrees_obstructed": true
+    },
+    "quintic": {
+      "point": [
+        "0",
+        "-1",
+        "1"
+      ],
+      "cusp": 2,
+      "map_defined": true,
+      "all_degrees_obstructed": true
+    }
+  },
+  "positive_example": {
+    "coefficients": [
+      7,
+      2,
+      5,
+      2,
+      9
+    ],
+    "plane_degree": 12,
+    "plane_polynomial": "7*x**8*y**2*z**2 + 4*x**7*y**4*z + 7*x**7*y**3*z**2 - 11*x**7*y**2*z**3 - 14*x**7*y*z**4 + 2*x**6*y**6 + 7*x**6*y**5*z - 13*x**6*y**4*z**2 - 8*x**6*y**3*z**3 - 29*x**6*y**2*z**4 + 39*x**6*y*z**5 + 9*x**6*z**6 - 2*x**5*y**6*z - 12*x**5*y**5*z**2 - 15*x**5*y**4*z**3 + 22*x**5*y**3*z**4 + 53*x**5*y**2*z**5 - 10*x**5*y*z**6 - 36*x**5*z**7 - 5*x**4*y**7*z + x**4*y**6*z**2 - 7*x**4*y**5*z**3 + 75*x**4*y**4*z**4 - 49*x**4*y**3*z**5 - 17*x**4*y**2*z**6 - 52*x**4*y*z**7 + 54*x**4*z**8 - 2*x**3*y**7*z**2 + 22*x**3*y**6*z**3 - 9*x**3*y**5*z**4 - 31*x**3*y**4*z**5 - 25*x**3*y**3*z**6 + 45*x**3*y**2*z**7 + 36*x**3*y*z**8 - 36*x**3*z**9 + 2*x**2*y**8*z**2 + 3*x**2*y**7*z**3 - 19*x**2*y**6*z**4 + 15*x**2*y**5*z**5 - 26*x**2*y**4*z**6 + 87*x**2*y**3*z**7 - 84*x**2*y**2*z**8 + 13*x**2*y*z**9 + 9*x**2*z**10 - 7*x*y**6*z**5 + 26*x*y**5*z**6 - 24*x*y**4*z**7 - 14*x*y**3*z**8 + 31*x*y**2*z**9 - 12*x*y*z**10 + 5*y**6*z**6 - 20*y**5*z**7 + 30*y**4*z**8 - 20*y**3*z**9 + 5*y**2*z**10",
+    "rational_plane_point": [
+      2,
+      3,
+      1
+    ],
+    "rational_moduli_point": [
+      -180,
+      315,
+      126,
+      630,
+      -140
+    ],
+    "certificate": {
+      "status": "certified_cusp_avoidance",
+      "degree": 1,
+      "kernel_dimension": 1,
+      "polynomial": "7*X0 + 2*X1 + 5*X2 + 2*X3 + 9*X4",
+      "diagonal_coefficients": [
+        "7",
+        "2",
+        "5",
+        "2",
+        "9"
+      ],
+      "quotient": "1",
+      "identity_verified": true
+    },
+    "smoothness": {
+      "prime": 11,
+      "projective_charts": [
+        {
+          "chart": 0,
+          "eliminated_coordinate": 1,
+          "groebner_basis": [
+            "1"
+          ]
+        },
+        {
+          "chart": 1,
+          "eliminated_coordinate": 0,
+          "groebner_basis": [
+            "1"
+          ]
+        },
+        {
+          "chart": 2,
+          "eliminated_coordinate": 0,
+          "groebner_basis": [
+            "1"
+          ]
+        },
+        {
+          "chart": 3,
+          "eliminated_coordinate": 0,
+          "groebner_basis": [
+            "1"
+          ]
+        },
+        {
+          "chart": 4,
+          "eliminated_coordinate": 0,
+          "groebner_basis": [
+            "1"
+          ]
+        }
+      ],
+      "geometrically_smooth": true
+    },
+    "geometric_genus": 9,
+    "diagonal_radical": 210,
+    "published_height_bound": "10^(10^12) * 210^24",
+    "height_normalization": "absolute logarithmic projective height on the plane model",
+    "height_theorem_dependency": "Fan-von Kaenel, arXiv:2501.17155v2, Corollary 8.4"
+  }
+}

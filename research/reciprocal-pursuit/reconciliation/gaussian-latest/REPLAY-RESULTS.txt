@@ -1,0 +1,9 @@
+PASSED file checksums
+PASSED three exact points and all eight Selmer classes
+PASSED the complete 15-point Gaussian census
+PASSED exact uniform heights and full Mordell-Weil basis
+PASSED the specific four-cover point and its signed image
+PASSED independent saturation at every prime through 997
+PASSED recognition and pole boundary cases
+PASSED the infinite-family formula
+All reconstruction checks passed.

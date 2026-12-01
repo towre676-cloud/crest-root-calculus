@@ -1,0 +1,43 @@
+{
+  "sources": [
+    {
+      "file": "document/introduction.md",
+      "sha256": "41c63f91c41ae925ece0ef1eac703b31a50853f8be6b5ff129c95f7e1acc9775"
+    },
+    {
+      "file": "research/height_extension.md",
+      "sha256": "7d96d76e33be097b0bfd779034f70740f700e9d237d208a2100c01a59f82445e"
+    },
+    {
+      "file": "research/moduli-certificates.md",
+      "sha256": "04344a590786bd2ff645db3af7d1b1b4572440915ca40da8e65928f038a13dca"
+    },
+    {
+      "file": "document/appendices.md",
+      "sha256": "502556d5f8de6e33f0353f5318a9bcb7f5e3ea0822233d1880511ae49dcaf841"
+    }
+  ],
+  "outputs": {
+    "proof.pdf": "17778c66ba2ae777daf0c30f6518631b48872e5dc0bab7e0663540eb1139af20",
+    "proof.html": "2c31e31811a319208851171cc1aac63fec13e3117c542bea0eca017a119cd4a8"
+  },
+  "pdf_warnings": [],
+  "html_warnings": [],
+  "mathml_elements": 357,
+  "equation_numbers": 15,
+  "complete_research_notes": true,
+  "source_transforms": [
+    "part titles and navigation anchors",
+    "typesetting of prose formulas in moduli note",
+    "equivalent TeX grouping and upright CM subscript",
+    "bare source URLs made clickable",
+    "proof-ending squares",
+    "punctuation normalization",
+    "page breaks and orphan prevention"
+  ],
+  "renderers": {
+    "pdf": "XeLaTeX / Latin Modern Math",
+    "html": "Pandoc native MathML; no CDN"
+  },
+  "scope": "Restricted height and certificate theorems; no arbitrary-curve termination theorem or new Q(zeta24) point census asserted."
+}

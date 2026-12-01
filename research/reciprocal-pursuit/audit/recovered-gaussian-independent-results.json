@@ -1,0 +1,75 @@
+{
+  "status": "all_independent_checks_passed",
+  "source_models_and_points_identified_exactly": true,
+  "discriminant_norm_recomputed": "613173131064229915233642983981056",
+  "j_minimal_polynomial_recomputed": [
+    23615200909,
+    -258677075036160,
+    1123808991101583360,
+    -2419421343512820449280,
+    2581875155668879246622720,
+    -1093190592736783984242982912
+  ],
+  "all_rational_archimedean_bounds_verified": true,
+  "conditional_global_height_strict_lower": "1.94, hence 1.9",
+  "finite_reduction_rows_independently_recomputed": 87,
+  "independently_certified_odd_saturation_primes": [
+    3,
+    5,
+    7,
+    11,
+    13,
+    17,
+    19,
+    23,
+    29,
+    31,
+    37,
+    41,
+    43,
+    47,
+    53,
+    59,
+    61,
+    67,
+    71,
+    73,
+    79,
+    83,
+    89,
+    97,
+    101,
+    103,
+    107,
+    109,
+    113
+  ],
+  "hermite_index_strict_upper_verified_from_diagonal_caps": 120,
+  "eighth_multiple_height_bounds_recomputed": [
+    {
+      "point": "G",
+      "minimal_polynomial_degree": 10,
+      "squared_coefficient_norm_bit_length": 5351,
+      "exact_canonical_height_upper": "122371/3840",
+      "claimed_strict_cap": 33
+    },
+    {
+      "point": "P2",
+      "minimal_polynomial_degree": 10,
+      "squared_coefficient_norm_bit_length": 7505,
+      "exact_canonical_height_upper": "33521/768",
+      "claimed_strict_cap": 45
+    },
+    {
+      "point": "P4",
+      "minimal_polynomial_degree": 10,
+      "squared_coefficient_norm_bit_length": 5031,
+      "exact_canonical_height_upper": "115651/3840",
+      "claimed_strict_cap": 32
+    }
+  ],
+  "remaining_imported_arithmetic_dependencies": [
+    "Earlier unconditional 2-Selmer rank upper bound 3",
+    "Tamagawa numbers 1 and minimal scales at primes over 2, 19, 151"
+  ]
+}

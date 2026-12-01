@@ -1,0 +1,6 @@
+Real-field unit characters 7 [[5, 0, 192], [7, 1, 62], [13, 0, 336], [17, 0, 298], [23, 1, 240], [23, 2, 234], [151, 4, 502]]
+Dyadic local kernels intersect odd-prime conditions at masks [0, 1]
+testing W field isomorphism
+W field identified with H(i)
+Checking support and independence of 72 elements
+All 72 S-units independently certified modulo squares

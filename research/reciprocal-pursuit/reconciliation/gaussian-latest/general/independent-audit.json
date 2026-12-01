@@ -1,0 +1,57 @@
+[
+  {
+    "case": "identity",
+    "count": 15,
+    "map_exists": true
+  },
+  {
+    "case": "translation",
+    "count": 15,
+    "map_exists": true
+  },
+  {
+    "case": "reciprocal",
+    "count": 15,
+    "map_exists": true
+  },
+  {
+    "case": "ordinate rescaling",
+    "count": 15,
+    "map_exists": true
+  },
+  {
+    "case": "gaussian change",
+    "count": 15,
+    "map_exists": true
+  },
+  {
+    "case": "different branch divisor",
+    "count": null,
+    "map_exists": false
+  },
+  {
+    "case": "odd pole",
+    "count": 15,
+    "pole_count": 1
+  },
+  {
+    "case": "even split pole",
+    "count": 12,
+    "pole_count": 2
+  },
+  {
+    "case": "even nonsplit pole",
+    "count": 14,
+    "pole_count": 0
+  },
+  {
+    "case": "nontrivial denominator",
+    "count": 10,
+    "pole_count": 2
+  },
+  {
+    "case": "common factor cancellation",
+    "count": 15,
+    "pole_count": 1
+  }
+]

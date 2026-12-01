@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "status": "passed",
+  "groups": [
+    {
+      "name": "Pinned reciprocal source and 18-point proof",
+      "script": "audit/verify_reciprocal_audit.py",
+      "exit_code": 0,
+      "script_sha256": "74e30e2ecef22b086dfecfa6fc8d32e54c71ce0b5f0b7a65a241246f7b15af0d",
+      "status": "passed"
+    },
+    {
+      "name": "Rank-one, CM rank-two, and general height-matrix checks",
+      "script": "research/verify_height_extension.py",
+      "exit_code": 0,
+      "script_sha256": "7db74689c921e3d09a61e5811849f15e0219a2552589d2b78c8a136f8914c48c",
+      "status": "passed"
+    },
+    {
+      "name": "Closure-safe moduli certificate and genus-nine example",
+      "script": "certificates/moduli_certificate.py",
+      "exit_code": 0,
+      "script_sha256": "02d3aab1467f5874232b89e654e85c5d6924b73478adf564f6e351af2b904d4b",
+      "status": "passed"
+    },
+    {
+      "name": "Three Gaussian points and eight independent classes",
+      "script": "reconciliation/gaussian-latest/rank/verify_rank_three.py",
+      "exit_code": 0,
+      "script_sha256": "a27cc0e915233a5d52e9534756697c56720ea93348b6787122749dbceb34f762",
+      "status": "passed"
+    },
+    {
+      "name": "Independent Gaussian height and saturation audit",
+      "script": "audit/verify_recovered_gaussian.py",
+      "exit_code": 0,
+      "script_sha256": "daa249715a2d39ba79e9ae0f1954260da1218b4686430fb6290af98eb759a23d",
+      "status": "passed"
+    },
+    {
+      "name": "Every Dickson exponent over five fields",
+      "script": "reconciliation/descent-latest/dickson_points/verify_dickson_fields.py",
+      "exit_code": 0,
+      "script_sha256": "ae84790c59e4fb4f5b6f9eea77e9927d5e20d881abc88d29e1dfd32797d1007c",
+      "status": "passed"
+    },
+    {
+      "name": "Prym endomorphism certificates",
+      "script": "reconciliation/descent-latest/prym_heights/verify_dickson_pryms.py",
+      "exit_code": 0,
+      "script_sha256": "47006bb69a7dc67733d422cd836faef5f52a6b42a9fe5773eb8b635d1ae5f4d5",
+      "status": "passed"
+    }
+  ],
+  "height_one_strict_ceiling": "1537/1000",
+  "height_cm_plane_strict_ceiling": "1711/1000",
+  "field_with_certified_rank_two": "Q(zeta_24)",
+  "new_moduli_example_genus": 9,
+  "new_moduli_height_bound": "10^(10^12)*210^24",
+  "fresh_full_pari_reconstruction": false,
+  "imported_inputs": [
+    "Prior unconditional Selmer upper bound three",
+    "Gaussian bad-place minimality and Tamagawa-one rows",
+    "Preceding complete Gaussian source partition and localization",
+    "Standard arithmetic-height and elliptic-curve theorems",
+    "Fan-von Kaenel Corollary 8.4 for the Q-rational moduli example"
+  ],
+  "new_point_count_over_Q_zeta24": null,
+  "universal_termination_proved": false
+}

@@ -1,0 +1,13 @@
+4 Bezout identities and 2 addition identities verified
+rank twist 1 0 descent sizes [2, 2]
+rank twist -1 0 descent sizes [2, 2]
+rank twist 2 0 descent sizes [2, 2]
+rank twist -2 1 descent sizes [2, 4]
+primitive rational twist generator: 5/16 < canonical height < 2/5
+split prime 17 labels 102
+split prime 41 labels 6
+split prime 73 labels 4
+16 distinct affine points + 2 infinities = 18
+Richelot: 15 kernels, 4 split, 3 rational, 2 rational split
+natural sextic and quintic plane models hit cusp e2; not non-degenerate via this chart
+ALL CHECKS PASSED
