@@ -6,6 +6,8 @@ A **quotient map** sends several points on one curve to the same point on a simp
 
 [What you can compute](#what-you-can-compute) · [Research results](#what-the-quotient-counts-reveal) · [Run the verifiers](#run-the-verifiers) · [Visual companion](docs/visuals/README.md) · [Illustrated monograph](https://towre676-cloud.github.io/crest-root-calculus/)
 
+[Generate a curve in the Illustrated Edition](https://crest-root-illustrated-edition.towre676.chatgpt.site/curve-machinery/generator/index.html) · [Generator, proof and replay](research/curve-generator/README.md). A seed draws a genus-nine Pell cover with a complete point certificate, or a blind hyperelliptic model of genus two through five.
+
 <picture>
   <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="docs/figures/still/klein-fibre-mobile.svg" />
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/figures/still/klein-fibre.svg" />

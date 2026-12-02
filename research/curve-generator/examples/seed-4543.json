@@ -1,0 +1,104 @@
+{
+  "format": "crest-curves-v1",
+  "seed": 4543,
+  "attempts": 1,
+  "model": {
+    "family": "pell",
+    "field": "Q",
+    "H": [
+      64,
+      0,
+      -128,
+      0,
+      721,
+      1000,
+      568,
+      160,
+      20
+    ],
+    "g": [
+      0,
+      50,
+      -15,
+      1
+    ],
+    "d": -6
+  },
+  "result": {
+    "status": "complete",
+    "field": "Q",
+    "genus": 9,
+    "parameters": {
+      "b": 2,
+      "s": 5,
+      "a": 4
+    },
+    "normMultiple": 34,
+    "normLevels": [
+      -34,
+      -17,
+      -2,
+      -1,
+      1,
+      2,
+      17,
+      34
+    ],
+    "numeratorPrimes": [
+      2,
+      3,
+      5
+    ],
+    "denominatorPrimes": [
+      2,
+      3
+    ],
+    "denominatorDivides": 2,
+    "discriminant": 25,
+    "fibres": [
+      {
+        "x": "-5/2",
+        "norm": 17,
+        "lifts": 4
+      },
+      {
+        "x": "0",
+        "norm": -2,
+        "lifts": 2
+      }
+    ],
+    "affinePoints": [
+      [
+        "-5/2",
+        "-289/8",
+        "-25/4"
+      ],
+      [
+        "-5/2",
+        "-289/8",
+        "25/4"
+      ],
+      [
+        "-5/2",
+        "289/8",
+        "-25/4"
+      ],
+      [
+        "-5/2",
+        "289/8",
+        "25/4"
+      ],
+      [
+        "0",
+        "-8",
+        "0"
+      ],
+      [
+        "0",
+        "8",
+        "0"
+      ]
+    ],
+    "infinity": 0
+  }
+}
