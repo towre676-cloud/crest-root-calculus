@@ -1,0 +1,178 @@
+[
+  {
+    "field": [
+      0,
+      1
+    ],
+    "fieldMode": "Q",
+    "fieldSeed": 4,
+    "tested": 96,
+    "complete": 28,
+    "open": 68,
+    "elliptic_layers": 576
+  },
+  {
+    "field": [
+      -7,
+      0,
+      1
+    ],
+    "fieldMode": "quadratic",
+    "fieldSeed": 0,
+    "tested": 96,
+    "complete": 14,
+    "open": 82,
+    "elliptic_layers": 576
+  },
+  {
+    "field": [
+      144,
+      0,
+      4,
+      0,
+      1
+    ],
+    "fieldMode": "biquadratic",
+    "fieldSeed": 0,
+    "tested": 96,
+    "complete": 2,
+    "open": 94,
+    "elliptic_layers": 576
+  },
+  {
+    "field": [
+      3,
+      0,
+      1
+    ],
+    "fieldMode": "quadratic",
+    "fieldSeed": 1,
+    "tested": 96,
+    "complete": 2,
+    "open": 94,
+    "elliptic_layers": 576
+  },
+  {
+    "field": [
+      25,
+      0,
+      2,
+      0,
+      1
+    ],
+    "fieldMode": "biquadratic",
+    "fieldSeed": 1,
+    "tested": 96,
+    "complete": 0,
+    "open": 96,
+    "elliptic_layers": 576
+  },
+  {
+    "field": [
+      -6,
+      0,
+      1
+    ],
+    "fieldMode": "quadratic",
+    "fieldSeed": 4,
+    "tested": 96,
+    "complete": 8,
+    "open": 88,
+    "elliptic_layers": 576
+  },
+  {
+    "field": [
+      169,
+      0,
+      2,
+      0,
+      1
+    ],
+    "fieldMode": "biquadratic",
+    "fieldSeed": 4,
+    "tested": 96,
+    "complete": 0,
+    "open": 96,
+    "elliptic_layers": 576
+  },
+  {
+    "field": [
+      1,
+      0,
+      1
+    ],
+    "fieldMode": "quadratic",
+    "fieldSeed": 5,
+    "tested": 96,
+    "complete": 14,
+    "open": 82,
+    "elliptic_layers": 576
+  },
+  {
+    "field": [
+      1,
+      0,
+      -10,
+      0,
+      1
+    ],
+    "fieldMode": "biquadratic",
+    "fieldSeed": 5,
+    "tested": 96,
+    "complete": 0,
+    "open": 96,
+    "elliptic_layers": 576
+  },
+  {
+    "field": [
+      -2,
+      0,
+      1
+    ],
+    "fieldMode": "quadratic",
+    "fieldSeed": 9,
+    "tested": 96,
+    "complete": 5,
+    "open": 91,
+    "elliptic_layers": 576
+  },
+  {
+    "field": [
+      -13,
+      0,
+      1
+    ],
+    "fieldMode": "quadratic",
+    "fieldSeed": 10,
+    "tested": 96,
+    "complete": 16,
+    "open": 80,
+    "elliptic_layers": 576
+  },
+  {
+    "field": [
+      -5,
+      0,
+      1
+    ],
+    "fieldMode": "quadratic",
+    "fieldSeed": 18,
+    "tested": 96,
+    "complete": 12,
+    "open": 84,
+    "elliptic_layers": 576
+  },
+  {
+    "field": [
+      7,
+      0,
+      1
+    ],
+    "fieldMode": "quadratic",
+    "fieldSeed": 19,
+    "tested": 96,
+    "complete": 13,
+    "open": 83,
+    "elliptic_layers": 576
+  }
+]

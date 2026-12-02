@@ -11,6 +11,7 @@ Use Node 18+ for the seeded generator and browser-compatible prime-field replay.
     node make-job.mjs 3729 4 blind biquadratic > quartic.json
     python survey.py quartic.json --window 1
     python campaign.py
+    python exhaust.py
     node replay-shadows.mjs
 
 The six draw arguments are curve seed, field seed, curve mode, field mode, field degree and blind genus. Seeds are unsigned 32-bit integers. Field choices are Q, quadratic, biquadratic and eisenstein. The final degree argument for the field is used by eisenstein (2–12). The blind genus ranges from 2 to 5. In the superimposed genus-two family a parameter s and a quadratic twist are seeded. The six branch points are the orbit of s under x↦1−x and x↦1/x. Moving s to infinity gives the exported quintic. The arithmetic search rediscovers its centers from the coefficients. Distinct seeds can repeat a curve. Blind input uses the published Crest–Root v1 generator and rejects repeated polynomial roots.
@@ -41,6 +42,14 @@ This follows from the norm of the linear remainder above. All n+1 equations vani
 
 The Python run computes the K-rational roots in Y of each unfiltered eliminant, intersects the ordinate sets at each x, and compares the resulting pairs to the separate vertical factorization. The browser also runs an exact integer power-basis calculation in the selected number field for every seed, before displaying any recorded global result. Its live coordinate window allows the first min(2,[K:Q]) coefficients of both coordinates to run from −2 to 2, with other coefficients zero. This browser window and the larger all-ordinates Python window are labeled separately. The universal equivalence concerns membership at a proposed point. The projections keep y, so their joint image can still have unbounded coordinates without an additional arithmetic theorem.
 
+## What slope differences would have to prove
+
+At a common pole r the slopes satisfy tᵢ−tⱼ=(kᵢ−kⱼ)/(x−r). A finite independently certified set of nonzero slope differences D therefore gives the explicit candidates x=r+(kᵢ−kⱼ)/d for d∈D, together with the pole. More generally, if arithmetic supplies h(tᵢ−tⱼ)≤B for all non-pole points, the absolute logarithmic height satisfies
+
+    h(x) ≤ B+h(kᵢ−kⱼ)+h(r)+log 2.
+
+This is the usual sum and product height inequality over any number field. Conversely h(tᵢ−tⱼ)≤h(x)+h(kᵢ−kⱼ)+h(r)+log 2. Thus bounding the difference by using its defining identity alone restates the height problem. The independently bounded elliptic images in the completed cases supply the extra arithmetic input.
+
 ## When a global bound is certified
 
 On a smooth quintic, a branch-pairing involution defined over K that exchanges all six geometric branch values in pairs must exchange infinity with a finite K-root r of f. In z=x−r its action must be z↦k/z. Write H(z)=f(r+z)/z, L=leading(H), c=H(0). Reversing the quartic requires k⁴=(c/L)² and z⁴H(k/z)=(c/L)H(z). Factoring that polynomial in k over K and testing the identity exhausts those candidates with no center-height cutoff. Reject any matching fixing a branch value. For a lift of order two require c=Lk² and q²=k in K. Write h₃ and h₂ for the cubic and quadratic coefficients of H. The two signs of q yield
@@ -57,5 +66,7 @@ For a completed run the receipt contains the exact point list, a common positive
 The campaign runs both curve modes on seeds 0–15 at field seed 4, over Q, Q(√6), Q(√6,√−7) and a seeded cubic field. It adds blind seeds 3729 and 5241 in all four fields and one draw at each blind genus 3–5. All 139 runs agree within the H=1 box. These comprise 135 distinct expanded equation and field pairs. Five runs yield complete global lists for five distinct input pairs. The additional plane curve over a cubic field has coefficients in that field and two in-box points, including an abscissa outside Q.
 
 Seed 5 in the superimposed family has three liftable centers over Q. All six quotient maps certify the same six points, five finite branch points and infinity. Their affine x values are −1/7, −3/13, −3/8, −4/13 and −4/15. The maximum height is 15. Seed 13 gives the quadratic twist obtained by multiplying this quintic by −3/2; its branch abscissae agree with seed 5. Blind seed 3729 gives exactly two points over Q and four over both quadratic and biquadratic fields in this run. Blind seed 5241 has rank one on both rational elliptic quotients and remains globally open in this experiment. The three symmetrically related centers of the deliberate family supply separate arithmetic and fibre checks; their ranks are not independent statistical observations.
+
+The full-menu census goes beyond that seeded sample. Sixteen orbit parameters times six signed twists allow at most 96 expanded equations. The generator attains 96 distinct equations by seed 436. All were crossed with the rationals, all eight quadratic fields and all four biquadratic fields on the menu. Across these 1,248 distinct model/field inputs, the rank-zero method certified 114 complete lists, each consisting of the six branch points including infinity. The breakdown is 28 of 96 rational, 84 of 768 quadratic and 2 of 384 biquadratic cases. The other 1,134 retain their open status. The six branch values are rational by construction; the certificates prove their exhaustiveness over the selected field. Field and curve seeds outside the representative list can yield identical mathematical inputs. The browser matches the equation and field before reusing a global result. Each field's full arithmetic records are under full-menu as a compressed JSON array. Independent finite-window and good-prime replays run on every one of the 1,248 inputs.
 
 The open general problem is to produce bounded global arithmetic images or a bounded simultaneous image for every input curve and number field. An agreement of finite projections, any number of additional seeds, or another finite window does not prove that coverage theorem.
