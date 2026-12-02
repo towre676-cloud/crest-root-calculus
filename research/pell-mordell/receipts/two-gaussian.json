@@ -1,0 +1,39 @@
+{
+  "field": "Qi",
+  "d": "1",
+  "e": "2",
+  "all_positive_indices_complete": true,
+  "pari_version": "[2, 17, 2]",
+  "thueinit_flag": 1,
+  "modular_exclusions": [
+    {"a":1,"b":1,"rhs":2,"modulus":16},
+    {"a":1,"b":2,"rhs":-2,"modulus":16},
+    {"a":1,"b":2,"rhs":-1,"modulus":16},
+    {"a":1,"b":2,"rhs":2,"modulus":16},
+    {"a":2,"b":1,"rhs":-1,"modulus":16},
+    {"a":2,"b":1,"rhs":1,"modulus":16},
+    {"a":5,"b":1,"rhs":-1,"modulus":16},
+    {"a":5,"b":1,"rhs":1,"modulus":16},
+    {"a":5,"b":1,"rhs":2,"modulus":16},
+    {"a":5,"b":2,"rhs":-2,"modulus":16},
+    {"a":5,"b":2,"rhs":-1,"modulus":16},
+    {"a":5,"b":2,"rhs":1,"modulus":5},
+    {"a":5,"b":2,"rhs":2,"modulus":16},
+    {"a":10,"b":1,"rhs":-1,"modulus":16},
+    {"a":10,"b":1,"rhs":1,"modulus":16},
+    {"a":10,"b":1,"rhs":2,"modulus":5}
+  ],
+  "thue_jobs": [
+    {"a":1,"b":1,"rhs":-2,"integer_solutions":2,"candidate_indices":[]},
+    {"a":1,"b":1,"rhs":-1,"integer_solutions":4,"candidate_indices":[1]},
+    {"a":1,"b":1,"rhs":1,"integer_solutions":2,"candidate_indices":[]},
+    {"a":1,"b":2,"rhs":1,"integer_solutions":2,"candidate_indices":[]},
+    {"a":2,"b":1,"rhs":-2,"integer_solutions":2,"candidate_indices":[]},
+    {"a":2,"b":1,"rhs":2,"integer_solutions":4,"candidate_indices":[1]},
+    {"a":5,"b":1,"rhs":-2,"integer_solutions":2,"candidate_indices":[]},
+    {"a":10,"b":1,"rhs":-2,"integer_solutions":2,"candidate_indices":[]}
+  ],
+  "occupied": [
+
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "field": "Q",
+  "d": "1",
+  "e": "1",
+  "all_positive_indices_complete": true,
+  "pari_version": "[2, 17, 2]",
+  "thueinit_flag": 1,
+  "modular_exclusions": [
+    {"a":1,"b":1,"rhs":2,"modulus":16},
+    {"a":2,"b":1,"rhs":-1,"modulus":16},
+    {"a":2,"b":1,"rhs":1,"modulus":16},
+    {"a":5,"b":1,"rhs":-1,"modulus":16},
+    {"a":5,"b":1,"rhs":1,"modulus":16},
+    {"a":5,"b":1,"rhs":2,"modulus":16},
+    {"a":10,"b":1,"rhs":-1,"modulus":16},
+    {"a":10,"b":1,"rhs":1,"modulus":16},
+    {"a":10,"b":1,"rhs":2,"modulus":5}
+  ],
+  "thue_jobs": [
+    {"a":1,"b":1,"rhs":-2,"integer_solutions":2,"candidate_indices":[]},
+    {"a":1,"b":1,"rhs":-1,"integer_solutions":4,"candidate_indices":[1]},
+    {"a":1,"b":1,"rhs":1,"integer_solutions":2,"candidate_indices":[]},
+    {"a":2,"b":1,"rhs":-2,"integer_solutions":2,"candidate_indices":[]},
+    {"a":2,"b":1,"rhs":2,"integer_solutions":4,"candidate_indices":[1]},
+    {"a":5,"b":1,"rhs":-2,"integer_solutions":2,"candidate_indices":[]},
+    {"a":10,"b":1,"rhs":-2,"integer_solutions":2,"candidate_indices":[]}
+  ],
+  "occupied": [
+    {"n":1,"d":"1","e":"1","field":"Q","point_count":4,"fibres":[{"x":"infinity","base_points":1,"lifts_per_base_point":4,"rational_points":4},{"x":"-1","base_points":2,"lifts_per_base_point":0,"rational_points":0},{"x":"0","base_points":2,"lifts_per_base_point":0,"rational_points":0},{"x":"1","base_points":2,"lifts_per_base_point":0,"rational_points":0},{"x":"8","base_points":2,"lifts_per_base_point":0,"rational_points":0},{"x":"7/9","base_points":2,"lifts_per_base_point":0,"rational_points":0}]}
+  ]
+}
