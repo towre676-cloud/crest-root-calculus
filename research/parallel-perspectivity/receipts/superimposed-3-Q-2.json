@@ -1,0 +1,217 @@
+{
+  "format": "parallel-perspectivity-receipt-v1",
+  "job": {
+    "version": "parallel-perspectivity-v1",
+    "seed": 3,
+    "fieldSeed": 4,
+    "mode": "superimposed",
+    "fieldMode": "Q",
+    "field": [
+      0,
+      1
+    ],
+    "model": {
+      "f": [
+        -900,
+        -29700,
+        -380609,
+        -2383898,
+        -7330229,
+        -8879640
+      ]
+    },
+    "pencils": [
+      [
+        -1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "window": 1,
+  "quadratic_character_discriminants": [],
+  "pari": "[2, 17, 2]",
+  "bounded": {
+    "abscissae": 3,
+    "points": [],
+    "layers": [
+      {
+        "center": [
+          "-1",
+          "2"
+        ],
+        "finite_slopes": 1,
+        "occupied_finite_slopes": [],
+        "outside_box": 0,
+        "pole_x_in_box": true
+      },
+      {
+        "center": [
+          "0",
+          "3"
+        ],
+        "finite_slopes": 2,
+        "occupied_finite_slopes": [],
+        "outside_box": 0,
+        "pole_x_in_box": true
+      },
+      {
+        "center": [
+          "1",
+          "1"
+        ],
+        "finite_slopes": 2,
+        "occupied_finite_slopes": [],
+        "outside_box": 0,
+        "pole_x_in_box": true
+      }
+    ],
+    "common_finite_points_outside_box": [],
+    "direct_and_all_projections_agree": true,
+    "parallel_overlay": {
+      "pole": "-1",
+      "mirror_parameters": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "survivors_after_each_layer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_resultants": 11,
+      "all_vertical_coordinates": true
+    }
+  },
+  "global_result": {
+    "branch_pair_centers_over_K": 3,
+    "liftable_centers": 3,
+    "quotient_layers": [
+      {
+        "r": "-5/24",
+        "k": "1/576",
+        "q": "-1/24",
+        "L": "-8879640",
+        "cubic": [
+          "647553490069963400",
+          "2295403219340",
+          "2659366",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "r": "-5/24",
+        "k": "1/576",
+        "q": "1/24",
+        "L": "-8879640",
+        "cubic": [
+          "-647553490069963400",
+          "-545187696900",
+          "1179426",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "r": "-6/35",
+        "k": "1/1225",
+        "q": "-1/35",
+        "L": "-8879640",
+        "cubic": [
+          "-214084760311749888",
+          "-279392037408",
+          "788299",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "r": "-6/35",
+        "k": "1/1225",
+        "q": "1/35",
+        "L": "-8879640",
+        "cubic": [
+          "214084760311749888",
+          "-564444718464",
+          "-226517",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "r": "-1/11",
+        "k": "1/121",
+        "q": "-1/11",
+        "L": "-8879640",
+        "cubic": [
+          "4378842940077446400",
+          "-2605912794240",
+          "-1679549",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "r": "-1/11",
+        "k": "1/121",
+        "q": "1/11",
+        "L": "-8879640",
+        "cubic": [
+          "-4378842940077446400",
+          "8030375085600",
+          "-4908509",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    ],
+    "complete_projections": 0,
+    "status": "open",
+    "reason": "No lifted quotient supplied a certified finite Mordell\u2013Weil image."
+  }
+}

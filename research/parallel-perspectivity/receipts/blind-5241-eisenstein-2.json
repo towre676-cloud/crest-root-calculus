@@ -1,0 +1,148 @@
+{
+  "format": "parallel-perspectivity-receipt-v1",
+  "job": {
+    "version": "parallel-perspectivity-v1",
+    "seed": 5241,
+    "fieldSeed": 4,
+    "mode": "blind",
+    "fieldMode": "eisenstein",
+    "field": [
+      2,
+      2,
+      -4,
+      1
+    ],
+    "model": {
+      "f": [
+        0,
+        1,
+        -2,
+        -4,
+        -2,
+        1
+      ]
+    },
+    "pencils": [
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        4
+      ]
+    ]
+  },
+  "window": 1,
+  "quadratic_character_discriminants": null,
+  "pari": "[2, 17, 2]",
+  "bounded": {
+    "abscissae": 27,
+    "points": [
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "layers": [
+      {
+        "center": [
+          "3",
+          "2"
+        ],
+        "finite_slopes": 27,
+        "occupied_finite_slopes": [
+          "-11/3"
+        ],
+        "outside_box": 0,
+        "pole_x_in_box": false
+      },
+      {
+        "center": [
+          "4",
+          "4"
+        ],
+        "finite_slopes": 27,
+        "occupied_finite_slopes": [
+          "-5"
+        ],
+        "outside_box": 0,
+        "pole_x_in_box": false
+      },
+      {
+        "center": [
+          "5",
+          "4"
+        ],
+        "finite_slopes": 27,
+        "occupied_finite_slopes": [
+          "-29/5"
+        ],
+        "outside_box": 0,
+        "pole_x_in_box": false
+      }
+    ],
+    "common_finite_points_outside_box": [],
+    "direct_and_all_projections_agree": true,
+    "parallel_overlay": {
+      "pole": "3",
+      "mirror_parameters": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "survivors_after_each_layer": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "distinct_resultants": 161,
+      "all_vertical_coordinates": true
+    }
+  },
+  "global_result": {
+    "branch_pair_centers_over_K": 1,
+    "liftable_centers": 1,
+    "quotient_layers": [
+      {
+        "r": "0",
+        "k": "1",
+        "q": "-1",
+        "L": "1",
+        "cubic": [
+          "12",
+          "-2",
+          "-4",
+          "1"
+        ],
+        "rank_terms": null
+      },
+      {
+        "r": "0",
+        "k": "1",
+        "q": "1",
+        "L": "1",
+        "cubic": [
+          "-12",
+          "-10",
+          "0",
+          "1"
+        ],
+        "rank_terms": null
+      }
+    ],
+    "complete_projections": 0,
+    "status": "open",
+    "reason": "No lifted quotient supplied a certified finite Mordell\u2013Weil image."
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "format": "parallel-perspectivity-receipt-v1",
+  "job": {
+    "version": "parallel-perspectivity-v1",
+    "seed": 5,
+    "fieldSeed": 4,
+    "mode": "superimposed",
+    "fieldMode": "Q",
+    "field": [
+      0,
+      1
+    ],
+    "model": {
+      "f": [
+        288,
+        6048,
+        49174,
+        194516,
+        375622,
+        283920
+      ]
+    },
+    "pencils": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  "window": 1,
+  "quadratic_character_discriminants": [],
+  "pari": "[2, 17, 2]",
+  "bounded": {
+    "abscissae": 3,
+    "points": [],
+    "layers": [
+      {
+        "center": [
+          "0",
+          "2"
+        ],
+        "finite_slopes": 2,
+        "occupied_finite_slopes": [],
+        "outside_box": 0,
+        "pole_x_in_box": true
+      },
+      {
+        "center": [
+          "1",
+          "4"
+        ],
+        "finite_slopes": 2,
+        "occupied_finite_slopes": [],
+        "outside_box": 0,
+        "pole_x_in_box": true
+      },
+      {
+        "center": [
+          "2",
+          "3"
+        ],
+        "finite_slopes": 2,
+        "occupied_finite_slopes": [],
+        "outside_box": 0,
+        "pole_x_in_box": false
+      }
+    ],
+    "common_finite_points_outside_box": [],
+    "direct_and_all_projections_agree": true,
+    "parallel_overlay": {
+      "pole": "0",
+      "mirror_parameters": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "survivors_after_each_layer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_resultants": 12,
+      "all_vertical_coordinates": true
+    }
+  },
+  "global_result": {
+    "branch_pair_centers_over_K": 3,
+    "liftable_centers": 3,
+    "quotient_layers": [
+      {
+        "r": "-3/8",
+        "k": "1/64",
+        "q": "-1/8",
+        "L": "283920",
+        "cubic": [
+          "-432737673076800",
+          "17221167600",
+          "-227708",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            0,
+            0
+          ]
+        ],
+        "torsion_order": 4,
+        "finite_image_slopes": [
+          "1/4",
+          "109/364",
+          "197/780"
+        ],
+        "complete_affine_count": 5
+      },
+      {
+        "r": "-3/8",
+        "k": "1/64",
+        "q": "1/8",
+        "L": "283920",
+        "cubic": [
+          "432737673076800",
+          "-5027939280",
+          "-85748",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            0,
+            0
+          ]
+        ],
+        "torsion_order": 4,
+        "finite_image_slopes": [
+          "-1/4",
+          "109/364",
+          "197/780"
+        ],
+        "complete_affine_count": 5
+      },
+      {
+        "r": "-4/15",
+        "k": "1/225",
+        "q": "-1/15",
+        "L": "283920",
+        "cubic": [
+          "72791699728384",
+          "-1811636736",
+          "-40794",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            0,
+            0
+          ]
+        ],
+        "torsion_order": 4,
+        "finite_image_slopes": [
+          "-233/1560",
+          "2/15",
+          "218/1365"
+        ],
+        "complete_affine_count": 5
+      },
+      {
+        "r": "-4/15",
+        "k": "1/225",
+        "q": "1/15",
+        "L": "283920",
+        "cubic": [
+          "-72791699728384",
+          "-2034078592",
+          "34918",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            0,
+            0
+          ]
+        ],
+        "torsion_order": 4,
+        "finite_image_slopes": [
+          "-2/15",
+          "-233/1560",
+          "218/1365"
+        ],
+        "complete_affine_count": 5
+      },
+      {
+        "r": "-1/7",
+        "k": "1/49",
+        "q": "-1/7",
+        "L": "283920",
+        "cubic": [
+          "-604098874828800",
+          "-6572342400",
+          "91702",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            0,
+            0
+          ]
+        ],
+        "torsion_order": 4,
+        "finite_image_slopes": [
+          "-233/728",
+          "-394/1365",
+          "2/7"
+        ],
+        "complete_affine_count": 5
+      },
+      {
+        "r": "-1/7",
+        "k": "1/49",
+        "q": "1/7",
+        "L": "283920",
+        "cubic": [
+          "604098874828800",
+          "21466298880",
+          "253942",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            0,
+            0
+          ]
+        ],
+        "torsion_order": 4,
+        "finite_image_slopes": [
+          "-2/7",
+          "-233/728",
+          "-394/1365"
+        ],
+        "complete_affine_count": 5
+      }
+    ],
+    "complete_projections": 6,
+    "status": "complete",
+    "affine_points": [
+      [
+        "-1/7",
+        "0"
+      ],
+      [
+        "-3/13",
+        "0"
+      ],
+      [
+        "-3/8",
+        "0"
+      ],
+      [
+        "-4/13",
+        "0"
+      ],
+      [
+        "-4/15",
+        "0"
+      ]
+    ],
+    "infinity": 1,
+    "total": 6,
+    "abscissae": [
+      "-1/7",
+      "-3/13",
+      "-3/8",
+      "-4/13",
+      "-4/15"
+    ],
+    "common_denominator": 10920,
+    "abscissa_height_bound": 15
+  }
+}

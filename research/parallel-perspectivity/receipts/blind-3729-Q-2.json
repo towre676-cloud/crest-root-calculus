@@ -1,0 +1,176 @@
+{
+  "format": "parallel-perspectivity-receipt-v1",
+  "job": {
+    "version": "parallel-perspectivity-v1",
+    "seed": 3729,
+    "fieldSeed": 4,
+    "mode": "blind",
+    "fieldMode": "Q",
+    "field": [
+      0,
+      1
+    ],
+    "model": {
+      "f": [
+        0,
+        1,
+        -1,
+        6,
+        -1,
+        1
+      ]
+    },
+    "pencils": [
+      [
+        -2,
+        2
+      ],
+      [
+        -1,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "window": 1,
+  "quadratic_character_discriminants": [],
+  "pari": "[2, 17, 2]",
+  "bounded": {
+    "abscissae": 3,
+    "points": [
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "layers": [
+      {
+        "center": [
+          "-2",
+          "2"
+        ],
+        "finite_slopes": 2,
+        "occupied_finite_slopes": [
+          "3"
+        ],
+        "outside_box": 0,
+        "pole_x_in_box": false
+      },
+      {
+        "center": [
+          "-1",
+          "2"
+        ],
+        "finite_slopes": 1,
+        "occupied_finite_slopes": [
+          "3"
+        ],
+        "outside_box": 0,
+        "pole_x_in_box": true
+      },
+      {
+        "center": [
+          "0",
+          "1"
+        ],
+        "finite_slopes": 2,
+        "occupied_finite_slopes": [],
+        "outside_box": 0,
+        "pole_x_in_box": true
+      }
+    ],
+    "common_finite_points_outside_box": [],
+    "direct_and_all_projections_agree": true,
+    "parallel_overlay": {
+      "pole": "-2",
+      "mirror_parameters": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "survivors_after_each_layer": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "distinct_resultants": 15,
+      "all_vertical_coordinates": true
+    }
+  },
+  "global_result": {
+    "branch_pair_centers_over_K": 1,
+    "liftable_centers": 1,
+    "quotient_layers": [
+      {
+        "r": "0",
+        "k": "1",
+        "q": "-1",
+        "L": "1",
+        "cubic": [
+          "-8",
+          "6",
+          "-3",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            0,
+            0
+          ]
+        ],
+        "torsion_order": 2,
+        "finite_image_slopes": [
+          "2"
+        ],
+        "complete_affine_count": 1
+      },
+      {
+        "r": "0",
+        "k": "1",
+        "q": "1",
+        "L": "1",
+        "cubic": [
+          "8",
+          "2",
+          "1",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            0,
+            0
+          ]
+        ],
+        "torsion_order": 2,
+        "finite_image_slopes": [
+          "-2"
+        ],
+        "complete_affine_count": 1
+      }
+    ],
+    "complete_projections": 2,
+    "status": "complete",
+    "affine_points": [
+      [
+        "0",
+        "0"
+      ]
+    ],
+    "infinity": 1,
+    "total": 2,
+    "abscissae": [
+      "0"
+    ],
+    "common_denominator": 1,
+    "abscissa_height_bound": 1
+  }
+}

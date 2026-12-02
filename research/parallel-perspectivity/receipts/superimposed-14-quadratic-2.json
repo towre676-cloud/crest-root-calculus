@@ -1,0 +1,244 @@
+{
+  "format": "parallel-perspectivity-receipt-v1",
+  "job": {
+    "version": "parallel-perspectivity-v1",
+    "seed": 14,
+    "fieldSeed": 4,
+    "mode": "superimposed",
+    "fieldMode": "quadratic",
+    "field": [
+      -6,
+      0,
+      1
+    ],
+    "model": {
+      "f": [
+        10368,
+        528768,
+        10481614,
+        101684956,
+        485065582,
+        913177440
+      ]
+    },
+    "pencils": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  },
+  "window": 1,
+  "quadratic_character_discriminants": [
+    24
+  ],
+  "pari": "[2, 17, 2]",
+  "bounded": {
+    "abscissae": 9,
+    "points": [],
+    "layers": [
+      {
+        "center": [
+          "0",
+          "3"
+        ],
+        "finite_slopes": 8,
+        "occupied_finite_slopes": [],
+        "outside_box": 0,
+        "pole_x_in_box": true
+      },
+      {
+        "center": [
+          "1",
+          "3"
+        ],
+        "finite_slopes": 8,
+        "occupied_finite_slopes": [],
+        "outside_box": 0,
+        "pole_x_in_box": true
+      },
+      {
+        "center": [
+          "2",
+          "3"
+        ],
+        "finite_slopes": 7,
+        "occupied_finite_slopes": [],
+        "outside_box": 0,
+        "pole_x_in_box": false
+      }
+    ],
+    "common_finite_points_outside_box": [],
+    "direct_and_all_projections_agree": true,
+    "parallel_overlay": {
+      "pole": "0",
+      "mirror_parameters": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "survivors_after_each_layer": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distinct_resultants": 46,
+      "all_vertical_coordinates": true
+    }
+  },
+  "global_result": {
+    "branch_pair_centers_over_K": 3,
+    "liftable_centers": 3,
+    "quotient_layers": [
+      {
+        "r": "-8/63",
+        "k": "1/3969",
+        "q": "-1/63",
+        "L": "913177440",
+        "cubic": [
+          "-55377323430850332467200",
+          "4656426279046400",
+          "-123719378",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "r": "-8/63",
+        "k": "1/3969",
+        "q": "1/63",
+        "L": "913177440",
+        "cubic": [
+          "55377323430850332467200",
+          "-835951502376960",
+          "-65739858",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "r": "-9/80",
+        "k": "1/6400",
+        "q": "-1/80",
+        "L": "913177440",
+        "cubic": [
+          "27224608397043707463744",
+          "-539674991238096",
+          "-51426164",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "r": "-9/80",
+        "k": "1/6400",
+        "q": "1/80",
+        "L": "913177440",
+        "cubic": [
+          "-27224608397043707463744",
+          "-1845369334608912",
+          "-5767292",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "r": "-1/17",
+        "k": "1/289",
+        "q": "-1/17",
+        "L": "913177440",
+        "cubic": [
+          "-1258702295321836341043200",
+          "-11541245717433600",
+          "109051342",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "r": "-1/17",
+        "k": "1/289",
+        "q": "1/17",
+        "L": "913177440",
+        "cubic": [
+          "1258702295321836341043200",
+          "34973645690511360",
+          "323916622",
+          "1"
+        ],
+        "rank_terms": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "complete_projections": 0,
+    "status": "open",
+    "reason": "No lifted quotient supplied a certified finite Mordell\u2013Weil image."
+  }
+}
