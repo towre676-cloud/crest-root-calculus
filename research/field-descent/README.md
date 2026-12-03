@@ -1,14 +1,16 @@
 # A height bound from three conjugate projections
 
-The census contains 96 smooth genus-two equations over 13 specified fields, giving 1,248 distinct curve–field pairs. It determines 987 full projective point lists, including every one of the 365 previously open inputs for which the orbit elliptic curve has a certified rank upper bound of one. All 96 rational curves are complete. Seed 8 has 24 points by paired quadratic Chabauty, using the supplied Sage output. Seed 103 has 12 by a new 11-adic numerator argument. The independent replay and trust assumptions are in [the two seed proofs](SEEDS.md). All counts include the unique point at infinity in the input quintic model.
+The census contains 96 smooth genus-two equations over 13 specified fields, giving 1,248 distinct curve–field pairs. It determines 991 full projective point lists, including every one of the 365 previously open inputs for which the orbit elliptic curve has a certified rank upper bound of one. All 96 rational curves are complete. Seed 8 has 24 points by paired quadratic Chabauty, using the supplied Sage output. Seed 103 has 12 by a new 11-adic numerator argument. The independent replay and trust assumptions are in [the two seed proofs](SEEDS.md). All counts include the unique point at infinity in the input quintic model.
 
 | Base field | Equations tested | Full lists | Open |
 |---|---:|---:|---:|
 | Rational | 96 | 96 | 0 |
-| Eight quadratic fields | 768 | 729 | 39 |
-| Four biquadratic fields | 384 | 162 | 222 |
+| Eight quadratic fields | 768 | 732 | 36 |
+| Four biquadratic fields | 384 | 163 | 221 |
 
 ## Descent with several active characters
+
+[Two fixed points and four complete lists](quadratic/INERT17.md) proves the four additional inert-17 cases. Run `python research/field-descent/quadratic/proof17.py` to recompute the entire extra stage. This includes all local partitions, ranks, heights, and the biquadratic transfer.
 
 [Six square classes, one elliptic curve](quadratic/README.md) gives an elementary Gaussian proof for seeds 62 and 436, the 409 new curve–field lists, the full three-character cases, and the exact scope of the double-oloid experiment. The field census reads the compressed target summaries. Run both audit commands in that chapter to regenerate their mathematical witnesses, then run transfer.py to check the original equations and field reductions.
 
@@ -61,7 +63,7 @@ The first command regenerates the recorded quotient identities, ranks and bounde
 
 For seed 0 over Q, s=17, H₄=5,689,160,848,735,961,152,374 and H(v)≤3,505,788. The remaining three square classes give 36,136,610 candidate pairs before divisibility and square tests. On the quintic there are five finite branch points, six finite nonbranch points and infinity. The nonbranch abscissae are 0, −1/16 and −1/17. The exact maximum abscissa height is 288.
 
-The 261 open rows have multiple active characters. The 244 preliminary covering records preserve their original unresolved tuples. The final census applies seed_closure.py to the four outstanding rational records. Run verify_transfers.py to check the 13 affected rows and their height bounds. Extending these conclusions to arbitrary curves requires an effective way of obtaining a suitable bounded arithmetic image from the input curve and field.
+The 257 open rows have multiple active characters. The 244 preliminary covering records preserve their original unresolved tuples. The final census applies seed_closure.py to the four outstanding rational records. Run verify_transfers.py to check the 13 affected rows and their height bounds. Extending these conclusions to arbitrary curves requires an effective way of obtaining a suitable bounded arithmetic image from the input curve and field.
 
 ## A certificate outside the seeded family
 

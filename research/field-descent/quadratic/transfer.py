@@ -81,6 +81,18 @@ def apply_target(row,j,active,K,layers,bounded,check=False):
             assert p.isprime(q) and q>2 and disc%q and len(p.polrootsmod(K.pol,q))==4
             assert all(e.disc()%q for e in E) and prod(int(p.ellcard(e,q)) for e in E)==n
         row.update(torsion_order_divides=g,reductions=proof)
+    if key in {(12,-3,-1),(7,-7,-7)}:
+        # Separate proof stage. Run proof17.py to recompute the global exclusions.
+        from quadratic.proof17 import pointlist,transfer18
+        assert (j['seed'],tuple(j['field'])) in {
+            (7,(3,0,1)),(169,(3,0,1)),(18,(7,0,1)),(18,(144,0,4,0,1))}
+        if K.degree==4:transfer18()
+        result=pointlist(j['seed'])
+        assert f==result['f']
+        pts=points(pt for u in {a for a,b in result['affine_points']} for pt in Model(K,j['model']).direct(K.element(u)))
+        assert pts==set(result['affine_points']) and set(map(tuple,bounded)).issubset(pts)
+        row.update(result,status='complete',method='two-character 17-adic numerator descent')
+        return
     if not target['complete']:return
     assert not target['missing_twists'] and not target['unresolved']
     xx=list(map(Q,target['finite_x']))

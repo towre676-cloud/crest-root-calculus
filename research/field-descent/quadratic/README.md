@@ -2,6 +2,8 @@
 
 For seeds 62 and 436 over the Gaussian rationals, every point is a branch point. The five finite x-coordinates are −2/3, −3/7, −3/8, −2/7 and −1/5. Each has y=0. The sixth point is infinity. In particular the maximum finite multiplicative x-height is 8 and the least common denominator is 840. The argument covers all denominators.
 
+[The subsequent inert-17 descent](INERT17.md) adds four more lists, reaching **991 of 1,248** with 257 open. The counts below describe the earlier stage.
+
 The larger calculation adds 409 complete projective lists to the previous 578. It reaches **987 of 1,248** curve–field pairs. This is a computational proof for a specified family, subject to the software and inherited proof dependencies below. A construction that always terminates on arbitrary curves of genus at least two over number fields remains open.
 
 | Active characters | Previously open | Newly complete | Still open |
@@ -122,7 +124,7 @@ Seeds 33 and 60 over the field defined by v⁴+2v²+169 each have 78 tuples and 
 
 ## What remains
 
-There are 29 unfinished quadratic targets. For 22 a nonrational class remains, for five only the rational stage remains, and for two both issues persist. The five purely rational bottlenecks have (s,scale) equal to (6,−13), (8,−13), (10,−13), (17,−13) and (14,39). They are the most direct next targets. The 112 unfinished full-field inputs need stronger witnesses. No finite sequence of labels or tested primes guarantees termination in general.
+At this stage there were 29 unfinished quadratic targets. The inert-17 proof resolves two of them. Of those 29, for 22 a nonrational class remains, for five only the rational stage remains, and for two both issues persist. The five purely rational bottlenecks have (s,scale) equal to (6,−13), (8,−13), (10,−13), (17,−13) and (14,39). They are the most direct next targets. The 112 unfinished full-field inputs need stronger witnesses. No finite sequence of labels or tested primes guarantees termination in general.
 
 ## Reproduce the calculation
 
