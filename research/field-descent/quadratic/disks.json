@@ -1,0 +1,775 @@
+{
+  "contents": [
+    [
+      1031997345161120058447734935247231385600000000,
+      1733359252890139828089750761000213790955929600000000,
+      676329780124791641504307567163625560866816
+    ],
+    [
+      1031997345161120058447734935247231385600000000,
+      676329780124791641504307567163625560866816,
+      1733359252890139828089750761000213790955929600000000
+    ],
+    [
+      676329780124791641504307567163625560866816,
+      1031997345161120058447734935247231385600000000,
+      1733359252890139828089750761000213790955929600000000
+    ],
+    [
+      1733359252890139828089750761000213790955929600000000,
+      676329780124791641504307567163625560866816,
+      1031997345161120058447734935247231385600000000
+    ],
+    [
+      1733359252890139828089750761000213790955929600000000,
+      1031997345161120058447734935247231385600000000,
+      676329780124791641504307567163625560866816
+    ],
+    [
+      676329780124791641504307567163625560866816,
+      1733359252890139828089750761000213790955929600000000,
+      1031997345161120058447734935247231385600000000
+    ]
+  ],
+  "disks": [
+    {
+      "v": [
+        0,
+        0
+      ],
+      "multiplicity": 2,
+      "compatible": true,
+      "hits": []
+    },
+    {
+      "v": [
+        0,
+        1
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        0,
+        2
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        0,
+        5
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        0,
+        6
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        0,
+        9
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        0,
+        10
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        1,
+        0
+      ],
+      "multiplicity": 2,
+      "compatible": true,
+      "hits": []
+    },
+    {
+      "v": [
+        1,
+        1
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        1,
+        2
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        1,
+        5
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        1,
+        6
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        1,
+        9
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        1,
+        10
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        2,
+        0
+      ],
+      "multiplicity": 2,
+      "compatible": true,
+      "hits": [
+        [
+          5,
+          0,
+          3
+        ],
+        [
+          6,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "v": [
+        2,
+        2
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        2,
+        4
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        2,
+        5
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        2,
+        6
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        2,
+        7
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        2,
+        9
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        3,
+        0
+      ],
+      "multiplicity": 1,
+      "compatible": true,
+      "patterns": [
+        "excluded at digit one",
+        "excluded at digit one",
+        "equal exact contents",
+        "excluded at digit one",
+        "excluded at digit one",
+        "survives"
+      ]
+    },
+    {
+      "v": [
+        3,
+        1
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        3,
+        3
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        3,
+        4
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        3,
+        5
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        3,
+        6
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        3,
+        7
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        3,
+        8
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        3,
+        10
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        4,
+        0
+      ],
+      "multiplicity": 1,
+      "compatible": true,
+      "transport": "v=3"
+    },
+    {
+      "v": [
+        4,
+        1
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        4,
+        2
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        4,
+        4
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        4,
+        5
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        4,
+        6
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        4,
+        7
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        4,
+        9
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        4,
+        10
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        5,
+        0
+      ],
+      "multiplicity": 1,
+      "compatible": true,
+      "transport": "v=3"
+    },
+    {
+      "v": [
+        5,
+        3
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        5,
+        4
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        5,
+        7
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        5,
+        8
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        6,
+        0
+      ],
+      "multiplicity": 2,
+      "compatible": true,
+      "hits": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          9,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "v": [
+        6,
+        1
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        6,
+        2
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        6,
+        3
+      ],
+      "multiplicity": 2,
+      "compatible": true,
+      "hits": []
+    },
+    {
+      "v": [
+        6,
+        4
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        6,
+        5
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        6,
+        6
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        6,
+        7
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        6,
+        8
+      ],
+      "multiplicity": 2,
+      "compatible": true,
+      "hits": []
+    },
+    {
+      "v": [
+        6,
+        9
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        6,
+        10
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        7,
+        0
+      ],
+      "multiplicity": 1,
+      "compatible": true,
+      "transport": "v=3"
+    },
+    {
+      "v": [
+        7,
+        3
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        7,
+        4
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        7,
+        7
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        7,
+        8
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        8,
+        0
+      ],
+      "multiplicity": 1,
+      "compatible": true,
+      "transport": "v=3"
+    },
+    {
+      "v": [
+        8,
+        1
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        8,
+        2
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        8,
+        4
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        8,
+        5
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        8,
+        6
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        8,
+        7
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        8,
+        9
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        8,
+        10
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        9,
+        0
+      ],
+      "multiplicity": 1,
+      "compatible": true,
+      "transport": "v=3"
+    },
+    {
+      "v": [
+        9,
+        1
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        9,
+        3
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        9,
+        4
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        9,
+        5
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        9,
+        6
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        9,
+        7
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        9,
+        8
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        9,
+        10
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        10,
+        0
+      ],
+      "multiplicity": 2,
+      "compatible": true,
+      "hits": [
+        [
+          4,
+          0,
+          2
+        ],
+        [
+          5,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "v": [
+        10,
+        2
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        10,
+        4
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        10,
+        5
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        10,
+        6
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        10,
+        7
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": [
+        10,
+        9
+      ],
+      "multiplicity": 2,
+      "compatible": false
+    },
+    {
+      "v": null,
+      "multiplicity": 2,
+      "compatible": true,
+      "hits": []
+    }
+  ]
+}

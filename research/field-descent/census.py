@@ -51,6 +51,10 @@ def census():
                 row['active_characters']=active
                 h=height_result(f,chars)
                 if h:row.update(status='height bounded',orbit=h,height=h['x_bound'])
+                if len(active)>=2:
+                    from quadratic.transfer import apply_target,apply_higher
+                    if len(active)==2:apply_target(row,j,active,K,layers,r['bounded']['points'])
+                    else:apply_higher(row,j,K,r['bounded']['points'])
                 if K.degree==1 or len(active)==1:
                     extra=set()
                     if K.degree>1:
