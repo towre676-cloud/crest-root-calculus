@@ -11,6 +11,7 @@ survey_dir=root.parent/'parallel-perspectivity'
 sys.path.insert(0,str(survey_dir))
 from survey import Field,Model,points
 from rational import p,sf
+from seed_closure import TARGETS,transfer
 from orbit_height import height_result
 from torsion_fibres import exceptional
 
@@ -64,8 +65,14 @@ def census():
                     evidence=f'{j["seed"]}_{tw}.json'
                     solved=json.loads((root/'rational-lists'/evidence).read_text())
                     row['rational_cover']=evidence
-                    if not solved['unresolved'] or solved.get('exhausted_height'):
-                        xx=list(map(Fraction,solved['finite_x']))
+                    special=evidence in TARGETS
+                    if special or not solved['unresolved'] or solved.get('exhausted_height'):
+                        if special:
+                            assert K.degree==1 or gtor==16
+                            xx=transfer(evidence,f,tw)
+                            row['closure_seed']=TARGETS[evidence]
+                        else:
+                            xx=list(map(Fraction,solved['finite_x']))
                         model=Model(K,j['model'])
                         pts=points(pt for u in xx for pt in model.direct(K.element(str(u))))
                         assert len(pts)==2*len(xx)-5
@@ -81,6 +88,9 @@ def census():
                             h,exact=integer_nthroot(size,n);hb=max(hb,int(h)+(not exact))
                         row.update(status='complete',method='rational covers' if K.degree==1 else 'Galois descent and rational covers',
                                    affine_points=sorted(pts),total=1+len(pts),height=hb,common_denominator=den)
+                        if special:
+                            prefix='Galois descent and ' if K.degree>1 else ''
+                            row['method']=prefix+('paired quadratic Chabauty' if TARGETS[evidence]==8 else 'the 11-adic numerator congruence')
             counts[row['status']]+=1;results.append(row)
         print(path.name,counts,flush=True)
     dump(results,root/'census.json')

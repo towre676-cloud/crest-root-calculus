@@ -1,0 +1,50 @@
+{
+  "A": {
+    "sha256": "631af2f81bbdc960682ab31922e3f1f40b2743616d37b27699b6e5ba8d27a3b3",
+    "unknown": 232394,
+    "recognized": 2,
+    "omega": 54675,
+    "valuation_counts": {
+      "0": 232394
+    },
+    "absolute_precision_counts": {
+      "17": 51654,
+      "26": 26262,
+      "27": 154475,
+      "30": 1,
+      "25": 2
+    },
+    "exact": [
+      "2535",
+      "5415"
+    ]
+  },
+  "B": {
+    "sha256": "df3944b90db9e246eb61beb792ed3845cb4c11dd9971f036a0951229c40e9210",
+    "unknown": 104673,
+    "recognized": 3,
+    "omega": 24624,
+    "valuation_counts": {
+      "0": 93039,
+      "-2": 11593,
+      "-4": 41
+    },
+    "absolute_precision_counts": {
+      "27": 69531,
+      "17": 23256,
+      "24": 11593,
+      "26": 252,
+      "21": 41
+    },
+    "exact": [
+      "2535",
+      "5415",
+      "735"
+    ]
+  },
+  "first_disjoint_power": 9,
+  "integral_distinct_residues_at_separation": [
+    232394,
+    93039
+  ]
+}

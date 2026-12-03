@@ -1,12 +1,12 @@
 # A height bound from three conjugate projections
 
-The census contains 96 smooth genus-two equations over 13 specified fields, giving 1,248 distinct curve–field pairs. It determines 565 full projective point lists, including every one of the 365 previously open inputs for which the orbit elliptic curve has a certified rank upper bound of one. The other 683 pairs retain an open status. Over the rationals the two remaining curve seeds are 8 and 103. All counts include the unique point at infinity in the input quintic model.
+The census contains 96 smooth genus-two equations over 13 specified fields, giving 1,248 distinct curve–field pairs. It determines 578 full projective point lists, including every one of the 365 previously open inputs for which the orbit elliptic curve has a certified rank upper bound of one. All 96 rational curves are complete. Seed 8 has 24 points by paired quadratic Chabauty, using the supplied Sage output. Seed 103 has 12 by a new 11-adic numerator argument. The independent replay and trust assumptions are in [the two seed proofs](SEEDS.md). All counts include the unique point at infinity in the input quintic model.
 
 | Base field | Equations tested | Full lists | Open |
 |---|---:|---:|---:|
-| Rational | 96 | 94 | 2 |
-| Eight quadratic fields | 768 | 431 | 337 |
-| Four biquadratic fields | 384 | 40 | 344 |
+| Rational | 96 | 96 | 0 |
+| Eight quadratic fields | 768 | 441 | 327 |
+| Four biquadratic fields | 384 | 41 | 343 |
 
 ## The rank-one height inequality
 
@@ -57,7 +57,7 @@ The first command regenerates the recorded quotient identities, ranks and bounde
 
 For seed 0 over Q, s=17, H₄=5,689,160,848,735,961,152,374 and H(v)≤3,505,788. The remaining three square classes give 36,136,610 candidate pairs before divisibility and square tests. On the quintic there are five finite branch points, six finite nonbranch points and infinity. The nonbranch abscissae are 0, −1/16 and −1/17. The exact maximum abscissa height is 288.
 
-The 683 open rows exceed the rank-one bound and lack a complete rational-cover and field-descent certificate here. The rational controls with seeds 8 and 103 have six unresolved square-class tuples each. Extending these conclusions to arbitrary curves requires an effective way of obtaining a suitable bounded arithmetic image from the input curve and field.
+The 670 open rows have multiple active characters. The 244 preliminary covering records preserve their original unresolved tuples. The final census applies seed_closure.py to the four outstanding rational records. Run verify_transfers.py to check the 13 affected rows and their height bounds. Extending these conclusions to arbitrary curves requires an effective way of obtaining a suitable bounded arithmetic image from the input curve and field.
 
 ## A certificate outside the seeded family
 
