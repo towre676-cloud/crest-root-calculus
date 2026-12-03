@@ -6,7 +6,7 @@ A **quotient map** sends several points on one curve to the same point on a simp
 
 [What you can compute](#what-you-can-compute) · [Research results](#what-the-quotient-counts-reveal) · [Run the verifiers](#run-the-verifiers) · [Visual companion](docs/visuals/README.md) · [Illustrated monograph](https://towre676-cloud.github.io/crest-root-calculus/)
 
-[Superimpose perspectivities on a seeded curve and field](https://crest-root-illustrated-edition.towre676.chatgpt.site/curve-machinery/parallel/index.html) · [Exact solver and campaign](research/parallel-perspectivity/README.md). A degree bound gives an exhaustive test of projected point membership. An exhaustive menu of 1,248 model and field pairs yields 114 complete point lists and explicit height bounds.
+[565 complete curve–field lists and a rank-one height certificate](research/field-descent/README.md) · [Superimpose perspectivities on a seeded curve and field](https://crest-root-illustrated-edition.towre676.chatgpt.site/curve-machinery/parallel/index.html) · [Exact solver and campaign](research/parallel-perspectivity/README.md). A degree bound gives an exhaustive test of projected point membership. An exhaustive menu of 1,248 model and field pairs yields 114 complete point lists and explicit height bounds.
 
 [Generate a curve in the Illustrated Edition](https://crest-root-illustrated-edition.towre676.chatgpt.site/curve-machinery/generator/index.html) · [Generator, proof and replay](research/curve-generator/README.md). A seed draws a genus-nine Pell cover with a complete point certificate, or a blind hyperelliptic model of genus two through five.
 
