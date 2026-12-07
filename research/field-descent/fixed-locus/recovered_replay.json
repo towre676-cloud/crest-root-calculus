@@ -1,0 +1,260 @@
+{
+  "IV": {
+    "point_list": "five_completed_rows.json",
+    "sha256": "fde5dac54e016f0b350695c60d7322c695901cb2f87a6606b06d9ed9ffa91194",
+    "seed_fields": [
+      [
+        33,
+        [
+          -2,
+          0,
+          1
+        ]
+      ],
+      [
+        62,
+        [
+          -2,
+          0,
+          1
+        ]
+      ],
+      [
+        33,
+        [
+          25,
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      [
+        46,
+        [
+          25,
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      [
+        62,
+        [
+          25,
+          0,
+          2,
+          0,
+          1
+        ]
+      ]
+    ],
+    "per_row_projective": 24,
+    "generated": {
+      "basis_results.json": "byte-identical",
+      "cover_3_2_1.json": "byte-identical",
+      "exact_orbit_3_2_1.json": "byte-identical",
+      "fast_contents_3_2_1_all.json": "byte-identical",
+      "final_isolation_3_2_1.json": "byte-identical",
+      "five_completed_rows.json": "byte-identical",
+      "mw_sieve_results.json": "byte-identical",
+      "prime83_certificate.json": "byte-identical",
+      "rational_complete.json": "byte-identical",
+      "rational_reflection_results.json": "byte-identical",
+      "reflection_3_2_1.json": "byte-identical",
+      "reflection_contents_3_2_1.json": "byte-identical",
+      "trace_3_2_1.json": "byte-identical"
+    }
+  },
+  "V": {
+    "point_list": "twist_five_completed_rows.json",
+    "sha256": "ae9c69ba1524ab9ffee3a01276387d9d8bd70eea190436196d643602269b2a11",
+    "seed_fields": [
+      [
+        114,
+        [
+          -2,
+          0,
+          1
+        ]
+      ],
+      [
+        436,
+        [
+          -2,
+          0,
+          1
+        ]
+      ],
+      [
+        46,
+        [
+          1,
+          0,
+          -10,
+          0,
+          1
+        ]
+      ],
+      [
+        114,
+        [
+          1,
+          0,
+          -10,
+          0,
+          1
+        ]
+      ],
+      [
+        436,
+        [
+          1,
+          0,
+          -10,
+          0,
+          1
+        ]
+      ]
+    ],
+    "per_row_projective": 24,
+    "generated": {
+      "basis_results.json": "byte-identical",
+      "twist_cover.json": "byte-identical",
+      "twist_exact_points.json": "byte-identical",
+      "twist_five_completed_rows.json": "byte-identical",
+      "twist_models.json": "byte-identical",
+      "twist_mw.json": "byte-identical",
+      "twist_rational_complete.json": "byte-identical",
+      "twist_reflection_height.json": "byte-identical"
+    }
+  },
+  "VI": {
+    "point_list": "six_completed_rows.json",
+    "sha256": "70b4b341c171dd01c138705c114e98db4b14e7c017da11b935fbc3b7c6c7197b",
+    "seed_fields": [
+      [
+        60,
+        [
+          -2,
+          0,
+          1
+        ]
+      ],
+      [
+        89,
+        [
+          -2,
+          0,
+          1
+        ]
+      ],
+      [
+        60,
+        [
+          25,
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      [
+        89,
+        [
+          25,
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      [
+        127,
+        [
+          25,
+          0,
+          2,
+          0,
+          1
+        ]
+      ],
+      [
+        18,
+        [
+          -13,
+          0,
+          1
+        ]
+      ]
+    ],
+    "per_row_projective": 24,
+    "generated": {
+      "basis_results.json": "byte-identical",
+      "campaign_summary.json": "byte-identical",
+      "cover_3_13_1.json": "cover elapsed time",
+      "cover_3_2_-2.json": "cover elapsed time",
+      "cover_3_2_1.json": "cover elapsed time",
+      "cover_5_13_-13.json": "cover elapsed time",
+      "cover_5_2_-2.json": "cover elapsed time",
+      "cover_7_13_1.json": "cover elapsed time",
+      "height_3_13_1_rational.json": "byte-identical",
+      "height_3_2_-2_both.json": "five reflection method annotations",
+      "height_3_2_1_both.json": "five reflection method annotations",
+      "height_5_13_-13_rational.json": "byte-identical",
+      "height_5_2_-2_rational.json": "byte-identical",
+      "height_7_13_1_both.json": "byte-identical",
+      "mw_results.json": "byte-identical",
+      "six_completed_rows.json": "byte-identical",
+      "systems.json": "byte-identical"
+    }
+  },
+  "VII": {
+    "point_list": "two_completed_rows.json",
+    "sha256": "77bccf85f2864ff544c5c29f363507c7a9d0d6b62d433f41e8e6d3e5eac03a5d",
+    "seed_fields": [
+      [
+        33,
+        [
+          -13,
+          0,
+          1
+        ]
+      ],
+      [
+        60,
+        [
+          -13,
+          0,
+          1
+        ]
+      ]
+    ],
+    "per_row_projective": 24,
+    "generated": {
+      "basis_results.json": "byte-identical",
+      "branch_refine_3_13_1_0.json": "byte-identical",
+      "branch_refine_5_13_-13_0.json": "byte-identical",
+      "cover_3_13_1.json": "cover elapsed time",
+      "cover_5_13_-13.json": "cover elapsed time",
+      "full_content_3_13_1_0.json": "byte-identical",
+      "full_content_3_13_1_1.json": "byte-identical",
+      "full_content_3_13_1_2.json": "byte-identical",
+      "full_content_5_13_-13_0.json": "byte-identical",
+      "full_content_5_13_-13_1.json": "byte-identical",
+      "full_content_5_13_-13_2.json": "byte-identical",
+      "height_3_13_1_rational.json": "byte-identical",
+      "height_5_13_-13_rational.json": "byte-identical",
+      "invariant_3_13_1_0.json": "byte-identical",
+      "invariant_5_13_-13_0.json": "byte-identical",
+      "quadratic_mw_3_13_1_0.json": "byte-identical",
+      "quadratic_mw_5_13_-13_0.json": "byte-identical",
+      "refine_3_13_1_0.json": "byte-identical",
+      "refine_5_13_-13_0.json": "byte-identical",
+      "screen2_3_13_1_0.json": "byte-identical",
+      "screen2_5_13_-13_0.json": "byte-identical",
+      "two_completed_rows.json": "byte-identical"
+    }
+  }
+}

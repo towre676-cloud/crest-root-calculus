@@ -18,6 +18,8 @@ The published two-character covering collection bounds the possible global squar
 | $(18,7,2)$ | 36 | 6 | $(53,22)$ | 10 | 3 | 6 |
 | same target, independent place | 36 | 6 | 17, inert | 10 | 3 | 6 |
 
+The place $(157,72)$ is a degree-one place of the quadratic computational field $K=\mathbb Q(\sqrt3)$, since $72^2-3=33\cdot157$. The other root is 85. As $157\equiv5\pmod8$, 2 is a nonsquare modulo 157. Each of those two places is inert and unramified in $L=K(\sqrt2)$, with residue degree two over $\mathbb Q$. The local squareclass calculation is over $K$. The complementary character ranks and the Jacobian torsion calculation transfer the complete list to the three census seeds over $L$. The verifier checks the splitting polynomial directly. [Arithmetic check](fixed_trace.py).
+
 All the allowed and projected sets in a given row are disjoint. The displayed numbers count tuples of local square classes. Branch-point coordinates have a zero form, so we count the six branch points directly. Every remaining point has abscissa in $\{-1,1/2,2\}$ for the four $s=13$ targets and the $s=15$ target. The Gaussian case additionally has $v\in\{0,1,\infty\}$. Each listed nonbranch abscissa supports both signs. For $(18,7,2)$ the six branch points give the entire list. The exact quintic finite abscissae appear under `finite_x` in `auxiliary_witnesses.json`.
 
 ## The local criterion

@@ -165,13 +165,20 @@ def normalized_transfer(row, target):
             orders.append(order)
         require(gcd(*orders)==16,"torsion")
     xs = {P(x) for x in target["finite_x"]} | {None}
+    if key == (16,-1,-1):
+        require(row["field"] == [1,0,1] and not target["missing_twists"], "Gaussian dependencies")
+        return affine_row(row,xs,18,"four-form torsion traces",
+                          dict(normalized_scale=c,source_scale=str(scale),
+                               proof="GAUSSIAN-16.md"))
     if key in RANK_TARGETS:
         return affine_row(row,xs,RANK_TARGETS[key],"central values and four-form descent",
                           dict(normalized_scale=c,source_scale=str(scale)))
     expected = 6 if s==18 else 18 if d==-1 else 12
-    return affine_row(row,xs,expected,"local squareclass exclusion",
-                      dict(normalized_scale=c, source_scale=str(scale),
-                           auxiliary_prime=LOCAL_PRIMES[s,d,c]))
+    witness = dict(normalized_scale=c, source_scale=str(scale), auxiliary_prime=LOCAL_PRIMES[key])
+    if key == (13,3,-3):
+        witness.update(auxiliary_field=[-3,0,1], sqrt_d_mod_prime=72,
+                       residue_degree_over_Q_in_source=2)
+    return affine_row(row,xs,expected,"local squareclass exclusion",witness)
 
 
 def build():
@@ -205,7 +212,7 @@ def build():
             xs={P(x) for x in target["finite_x"]} | {None}
             new.append(affine_row(r,xs,6,"four-form rank-zero quotient",
                                   dict(twist=39,elliptic_roots=[0,74115,3404715])))
-        elif (key:=tuple(r.get("quadratic_target",[]))) in (LOCAL_PRIMES.keys()|RANK_TARGETS.keys()):
+        elif (key:=tuple(r.get("quadratic_target",[]))) in (LOCAL_PRIMES.keys()|RANK_TARGETS.keys()|{(16,-1,-1)}):
             new.append(normalized_transfer(r, targets[key]))
     new.sort(key=field_key)
     require(all(census[field_key(r)]["status"]=="open" and field_key(r) not in archive for r in new),

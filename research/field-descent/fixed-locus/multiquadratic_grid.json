@@ -1,0 +1,1428 @@
+{
+  "octic_grids": [
+    {
+      "seed": 18,
+      "shape": 7,
+      "scale": 1,
+      "polynomial_ascending": [
+        1764,
+        68796,
+        1042397,
+        7724782,
+        28126601,
+        40382160
+      ],
+      "points": [
+        [
+          "-1/13",
+          "0"
+        ],
+        [
+          "-1/6",
+          "-7/36"
+        ],
+        [
+          "-1/6",
+          "7/36"
+        ],
+        [
+          "-1/7",
+          "-6/49"
+        ],
+        [
+          "-1/7",
+          "6/49"
+        ],
+        [
+          "-6/35",
+          "0"
+        ],
+        [
+          "-6/43",
+          "0"
+        ],
+        [
+          "-7/43",
+          "0"
+        ],
+        [
+          "-7/48",
+          "0"
+        ],
+        [
+          "0",
+          "-42"
+        ],
+        [
+          "0",
+          "42"
+        ]
+      ],
+      "infinity": 1,
+      "fields": [
+        {
+          "radicands": [
+            -7,
+            3,
+            5
+          ],
+          "additional_characters": [
+            -105,
+            -35,
+            -21,
+            3,
+            5,
+            15
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 11,
+              "elliptic_order": 12,
+              "jacobian_order": 144
+            },
+            {
+              "prime": 421,
+              "elliptic_order": 388,
+              "jacobian_order": 150544
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -7,
+            3,
+            286
+          ],
+          "additional_characters": [
+            -6006,
+            -2002,
+            -21,
+            3,
+            286,
+            858
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 37,
+              "elliptic_order": 40,
+              "jacobian_order": 1600
+            },
+            {
+              "prime": 71,
+              "elliptic_order": 60,
+              "jacobian_order": 3600
+            },
+            {
+              "prime": 179,
+              "elliptic_order": 168,
+              "jacobian_order": 28224
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -7,
+            3,
+            -17
+          ],
+          "additional_characters": [
+            -51,
+            -21,
+            -17,
+            3,
+            119,
+            357
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 11,
+              "elliptic_order": 12,
+              "jacobian_order": 144
+            },
+            {
+              "prime": 373,
+              "elliptic_order": 388,
+              "jacobian_order": 150544
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -7,
+            5,
+            -51
+          ],
+          "additional_characters": [
+            -255,
+            -51,
+            -35,
+            5,
+            357,
+            1785
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 11,
+              "elliptic_order": 12,
+              "jacobian_order": 144
+            },
+            {
+              "prime": 151,
+              "elliptic_order": 136,
+              "jacobian_order": 18496
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -7,
+            10,
+            -102
+          ],
+          "additional_characters": [
+            -255,
+            -102,
+            -70,
+            10,
+            714,
+            1785
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 37,
+              "elliptic_order": 40,
+              "jacobian_order": 1600
+            },
+            {
+              "prime": 53,
+              "elliptic_order": 60,
+              "jacobian_order": 3600
+            },
+            {
+              "prime": 151,
+              "elliptic_order": 136,
+              "jacobian_order": 18496
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -7,
+            10,
+            -663
+          ],
+          "additional_characters": [
+            -6630,
+            -663,
+            -70,
+            10,
+            4641,
+            46410
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 37,
+              "elliptic_order": 40,
+              "jacobian_order": 1600
+            },
+            {
+              "prime": 107,
+              "elliptic_order": 96,
+              "jacobian_order": 9216
+            },
+            {
+              "prime": 239,
+              "elliptic_order": 252,
+              "jacobian_order": 63504
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -7,
+            15,
+            -17
+          ],
+          "additional_characters": [
+            -255,
+            -105,
+            -17,
+            15,
+            119,
+            1785
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 11,
+              "elliptic_order": 12,
+              "jacobian_order": 144
+            },
+            {
+              "prime": 163,
+              "elliptic_order": 184,
+              "jacobian_order": 33856
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -7,
+            15,
+            -663
+          ],
+          "additional_characters": [
+            -1105,
+            -663,
+            -105,
+            15,
+            4641,
+            7735
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 109,
+              "elliptic_order": 120,
+              "jacobian_order": 14400
+            },
+            {
+              "prime": 113,
+              "elliptic_order": 96,
+              "jacobian_order": 9216
+            },
+            {
+              "prime": 127,
+              "elliptic_order": 132,
+              "jacobian_order": 17424
+            },
+            {
+              "prime": 163,
+              "elliptic_order": 184,
+              "jacobian_order": 33856
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -7,
+            11,
+            78
+          ],
+          "additional_characters": [
+            -6006,
+            -546,
+            -77,
+            11,
+            78,
+            858
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 37,
+              "elliptic_order": 40,
+              "jacobian_order": 1600
+            },
+            {
+              "prime": 53,
+              "elliptic_order": 60,
+              "jacobian_order": 3600
+            },
+            {
+              "prime": 137,
+              "elliptic_order": 144,
+              "jacobian_order": 20736
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -7,
+            11,
+            -6630
+          ],
+          "additional_characters": [
+            -72930,
+            -6630,
+            -77,
+            11,
+            46410,
+            510510
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 37,
+              "elliptic_order": 40,
+              "jacobian_order": 1600
+            },
+            {
+              "prime": 107,
+              "elliptic_order": 96,
+              "jacobian_order": 9216
+            },
+            {
+              "prime": 239,
+              "elliptic_order": 252,
+              "jacobian_order": 63504
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -7,
+            -255,
+            286
+          ],
+          "additional_characters": [
+            -72930,
+            -2002,
+            -255,
+            286,
+            1785,
+            510510
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 29,
+              "elliptic_order": 36,
+              "jacobian_order": 1296
+            },
+            {
+              "prime": 37,
+              "elliptic_order": 40,
+              "jacobian_order": 1600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "shape": 12,
+      "scale": -1,
+      "polynomial_ascending": [
+        -17424,
+        -1202256,
+        -32251427,
+        -423576602,
+        -2736699371,
+        -6981494520
+      ],
+      "points": [
+        [
+          "-1/10",
+          "-299/100"
+        ],
+        [
+          "-1/10",
+          "299/100"
+        ],
+        [
+          "-1/13",
+          "-230/169"
+        ],
+        [
+          "-1/13",
+          "230/169"
+        ],
+        [
+          "-1/23",
+          "0"
+        ],
+        [
+          "-11/120",
+          "0"
+        ],
+        [
+          "-11/133",
+          "0"
+        ],
+        [
+          "-12/133",
+          "0"
+        ],
+        [
+          "-12/143",
+          "0"
+        ],
+        [
+          "-2/23",
+          "-130/529"
+        ],
+        [
+          "-2/23",
+          "130/529"
+        ]
+      ],
+      "infinity": 1,
+      "fields": [
+        {
+          "radicands": [
+            -3,
+            10,
+            1001
+          ],
+          "additional_characters": [
+            -30030,
+            -3003,
+            -30,
+            10,
+            1001,
+            10010
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 31,
+              "elliptic_order": 36,
+              "jacobian_order": 1296
+            },
+            {
+              "prime": 151,
+              "elliptic_order": 136,
+              "jacobian_order": 18496
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            10,
+            161
+          ],
+          "additional_characters": [
+            -4830,
+            -483,
+            -30,
+            10,
+            161,
+            1610
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 151,
+              "elliptic_order": 136,
+              "jacobian_order": 18496
+            },
+            {
+              "prime": 157,
+              "elliptic_order": 172,
+              "jacobian_order": 29584
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            10,
+            322
+          ],
+          "additional_characters": [
+            -2415,
+            -966,
+            -30,
+            10,
+            322,
+            805
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 37,
+              "elliptic_order": 40,
+              "jacobian_order": 1600
+            },
+            {
+              "prime": 43,
+              "elliptic_order": 48,
+              "jacobian_order": 2304
+            },
+            {
+              "prime": 397,
+              "elliptic_order": 412,
+              "jacobian_order": 169744
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            22,
+            182
+          ],
+          "additional_characters": [
+            -3003,
+            -546,
+            -66,
+            22,
+            182,
+            1001
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 97,
+              "elliptic_order": 84,
+              "jacobian_order": 7056
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            22,
+            910
+          ],
+          "additional_characters": [
+            -15015,
+            -2730,
+            -66,
+            22,
+            910,
+            5005
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 109,
+              "elliptic_order": 112,
+              "jacobian_order": 12544
+            },
+            {
+              "prime": 151,
+              "elliptic_order": 136,
+              "jacobian_order": 18496
+            },
+            {
+              "prime": 163,
+              "elliptic_order": 180,
+              "jacobian_order": 32400
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            -13,
+            -935
+          ],
+          "additional_characters": [
+            -36465,
+            -935,
+            -13,
+            39,
+            2805,
+            12155
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 163,
+              "elliptic_order": 180,
+              "jacobian_order": 32400
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            -13,
+            -1265
+          ],
+          "additional_characters": [
+            -49335,
+            -1265,
+            -13,
+            39,
+            3795,
+            16445
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 151,
+              "elliptic_order": 136,
+              "jacobian_order": 18496
+            },
+            {
+              "prime": 157,
+              "elliptic_order": 172,
+              "jacobian_order": 29584
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            -13,
+            30107
+          ],
+          "additional_characters": [
+            -391391,
+            -90321,
+            -13,
+            39,
+            30107,
+            1174173
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 151,
+              "elliptic_order": 136,
+              "jacobian_order": 18496
+            },
+            {
+              "prime": 157,
+              "elliptic_order": 172,
+              "jacobian_order": 29584
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            -13,
+            -150535
+          ],
+          "additional_characters": [
+            -5870865,
+            -150535,
+            -13,
+            39,
+            451605,
+            1956955
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 31,
+              "elliptic_order": 36,
+              "jacobian_order": 1296
+            },
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            65,
+            -187
+          ],
+          "additional_characters": [
+            -12155,
+            -195,
+            -187,
+            65,
+            561,
+            36465
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 73,
+              "elliptic_order": 76,
+              "jacobian_order": 5776
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            65,
+            -5474
+          ],
+          "additional_characters": [
+            -355810,
+            -5474,
+            -195,
+            65,
+            16422,
+            1067430
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 73,
+              "elliptic_order": 76,
+              "jacobian_order": 5776
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            65,
+            30107
+          ],
+          "additional_characters": [
+            -5870865,
+            -90321,
+            -195,
+            65,
+            30107,
+            1956955
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 37,
+              "elliptic_order": 40,
+              "jacobian_order": 1600
+            },
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 163,
+              "elliptic_order": 180,
+              "jacobian_order": 32400
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            65,
+            -150535
+          ],
+          "additional_characters": [
+            -391391,
+            -150535,
+            -195,
+            65,
+            451605,
+            1174173
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 73,
+              "elliptic_order": 76,
+              "jacobian_order": 5776
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            130,
+            -187
+          ],
+          "additional_characters": [
+            -24310,
+            -390,
+            -187,
+            130,
+            561,
+            72930
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 73,
+              "elliptic_order": 76,
+              "jacobian_order": 5776
+            },
+            {
+              "prime": 79,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            230,
+            286
+          ],
+          "additional_characters": [
+            -49335,
+            -858,
+            -690,
+            230,
+            286,
+            16445
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 127,
+              "elliptic_order": 112,
+              "jacobian_order": 12544
+            },
+            {
+              "prime": 223,
+              "elliptic_order": 216,
+              "jacobian_order": 46656
+            },
+            {
+              "prime": 397,
+              "elliptic_order": 412,
+              "jacobian_order": 169744
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            161,
+            286
+          ],
+          "additional_characters": [
+            -138138,
+            -858,
+            -483,
+            161,
+            286,
+            46046
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 127,
+              "elliptic_order": 112,
+              "jacobian_order": 12544
+            },
+            {
+              "prime": 193,
+              "elliptic_order": 196,
+              "jacobian_order": 38416
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            286,
+            805
+          ],
+          "additional_characters": [
+            -690690,
+            -2415,
+            -858,
+            286,
+            805,
+            230230
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 37,
+              "elliptic_order": 40,
+              "jacobian_order": 1600
+            },
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 73,
+              "elliptic_order": 76,
+              "jacobian_order": 5776
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            286,
+            -5474
+          ],
+          "additional_characters": [
+            -391391,
+            -5474,
+            -858,
+            286,
+            16422,
+            1174173
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 73,
+              "elliptic_order": 76,
+              "jacobian_order": 5776
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            286,
+            -150535
+          ],
+          "additional_characters": [
+            -355810,
+            -150535,
+            -858,
+            286,
+            451605,
+            1067430
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 31,
+              "elliptic_order": 36,
+              "jacobian_order": 1296
+            },
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            230,
+            1001
+          ],
+          "additional_characters": [
+            -690690,
+            -3003,
+            -690,
+            230,
+            1001,
+            230230
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 97,
+              "elliptic_order": 84,
+              "jacobian_order": 7056
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            805,
+            1001
+          ],
+          "additional_characters": [
+            -49335,
+            -3003,
+            -2415,
+            805,
+            1001,
+            16445
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 151,
+              "elliptic_order": 136,
+              "jacobian_order": 18496
+            },
+            {
+              "prime": 397,
+              "elliptic_order": 412,
+              "jacobian_order": 169744
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            230,
+            5005
+          ],
+          "additional_characters": [
+            -138138,
+            -15015,
+            -690,
+            230,
+            5005,
+            46046
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 43,
+              "elliptic_order": 48,
+              "jacobian_order": 2304
+            },
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 139,
+              "elliptic_order": 136,
+              "jacobian_order": 18496
+            },
+            {
+              "prime": 433,
+              "elliptic_order": 420,
+              "jacobian_order": 176400
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            161,
+            5005
+          ],
+          "additional_characters": [
+            -49335,
+            -15015,
+            -483,
+            161,
+            5005,
+            16445
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 103,
+              "elliptic_order": 108,
+              "jacobian_order": 11664
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            322,
+            10010
+          ],
+          "additional_characters": [
+            -49335,
+            -30030,
+            -966,
+            322,
+            10010,
+            16445
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 103,
+              "elliptic_order": 108,
+              "jacobian_order": 11664
+            },
+            {
+              "prime": 127,
+              "elliptic_order": 112,
+              "jacobian_order": 12544
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            -187,
+            805
+          ],
+          "additional_characters": [
+            -150535,
+            -2415,
+            -187,
+            561,
+            805,
+            451605
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 73,
+              "elliptic_order": 76,
+              "jacobian_order": 5776
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            -187,
+            230230
+          ],
+          "additional_characters": [
+            -690690,
+            -355810,
+            -187,
+            561,
+            230230,
+            1067430
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 73,
+              "elliptic_order": 76,
+              "jacobian_order": 5776
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            161,
+            -935
+          ],
+          "additional_characters": [
+            -150535,
+            -935,
+            -483,
+            161,
+            2805,
+            451605
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 97,
+              "elliptic_order": 84,
+              "jacobian_order": 7056
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            -935,
+            46046
+          ],
+          "additional_characters": [
+            -355810,
+            -138138,
+            -935,
+            2805,
+            46046,
+            1067430
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 43,
+              "elliptic_order": 48,
+              "jacobian_order": 2304
+            },
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 139,
+              "elliptic_order": 136,
+              "jacobian_order": 18496
+            },
+            {
+              "prime": 661,
+              "elliptic_order": 684,
+              "jacobian_order": 467856
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            161,
+            12155
+          ],
+          "additional_characters": [
+            -5870865,
+            -36465,
+            -483,
+            161,
+            12155,
+            1956955
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 103,
+              "elliptic_order": 108,
+              "jacobian_order": 11664
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            805,
+            -12155
+          ],
+          "additional_characters": [
+            -391391,
+            -12155,
+            -2415,
+            805,
+            36465,
+            1174173
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 43,
+              "elliptic_order": 48,
+              "jacobian_order": 2304
+            },
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 73,
+              "elliptic_order": 76,
+              "jacobian_order": 5776
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            -5474,
+            -12155
+          ],
+          "additional_characters": [
+            -690690,
+            -12155,
+            -5474,
+            16422,
+            36465,
+            230230
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 61,
+              "elliptic_order": 64,
+              "jacobian_order": 4096
+            },
+            {
+              "prime": 73,
+              "elliptic_order": 76,
+              "jacobian_order": 5776
+            }
+          ]
+        },
+        {
+          "radicands": [
+            -3,
+            1610,
+            -24310
+          ],
+          "additional_characters": [
+            -391391,
+            -24310,
+            -4830,
+            1610,
+            72930,
+            1174173
+          ],
+          "split_good_reductions": [
+            {
+              "prime": 73,
+              "elliptic_order": 76,
+              "jacobian_order": 5776
+            },
+            {
+              "prime": 109,
+              "elliptic_order": 112,
+              "jacobian_order": 12544
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prior_quartic": {
+    "seed": 7,
+    "radicands": [
+      -3,
+      10
+    ],
+    "additional_characters": [
+      -30,
+      10
+    ],
+    "split_good_reductions": [
+      {
+        "prime": 31,
+        "elliptic_order": 36,
+        "jacobian_order": 1296
+      },
+      {
+        "prime": 37,
+        "elliptic_order": 40,
+        "jacobian_order": 1600
+      }
+    ],
+    "complete_list_as_seed": 7
+  }
+}
