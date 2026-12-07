@@ -1,0 +1,569 @@
+{
+  "parameters": "c=17+24t, t a nonnegative integer",
+  "first_ordinary_norm": "c=D/1152+3",
+  "frozen_panel": [
+    77,
+    269,
+    341,
+    392,
+    444,
+    540
+  ],
+  "certificates": {
+    "first_isometry_times_nine": [
+      [
+        -5,
+        6,
+        3
+      ],
+      [
+        -6,
+        -9,
+        -9
+      ],
+      [
+        0,
+        0,
+        9
+      ]
+    ],
+    "second_isometry": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1
+      ]
+    ],
+    "scaled_left_basis": [
+      [
+        9,
+        3,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        3
+      ]
+    ],
+    "scaled_right_basis": [
+      [
+        3,
+        1,
+        2
+      ],
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        3
+      ]
+    ],
+    "integral_basis_change": [
+      [
+        -1,
+        0,
+        0
+      ],
+      [
+        -2,
+        -1,
+        -1
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "t": 0,
+      "child_determinant": 16128,
+      "prefix_cap": 540,
+      "first_difference": 17,
+      "first_counts": [
+        0,
+        2
+      ],
+      "frozen_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "t": 1,
+      "child_determinant": 43776,
+      "prefix_cap": 540,
+      "first_difference": 41,
+      "first_counts": [
+        0,
+        2
+      ],
+      "frozen_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "t": 2,
+      "child_determinant": 71424,
+      "prefix_cap": 540,
+      "first_difference": 65,
+      "first_counts": [
+        0,
+        2
+      ],
+      "frozen_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "t": 3,
+      "child_determinant": 99072,
+      "prefix_cap": 540,
+      "first_difference": 89,
+      "first_counts": [
+        0,
+        2
+      ],
+      "frozen_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "t": 4,
+      "child_determinant": 126720,
+      "prefix_cap": 540,
+      "first_difference": 113,
+      "first_counts": [
+        0,
+        2
+      ],
+      "frozen_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "t": 5,
+      "child_determinant": 154368,
+      "prefix_cap": 540,
+      "first_difference": 137,
+      "first_counts": [
+        0,
+        2
+      ],
+      "frozen_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "t": 6,
+      "child_determinant": 182016,
+      "prefix_cap": 540,
+      "first_difference": 161,
+      "first_counts": [
+        0,
+        2
+      ],
+      "frozen_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "t": 7,
+      "child_determinant": 209664,
+      "prefix_cap": 540,
+      "first_difference": 185,
+      "first_counts": [
+        0,
+        2
+      ],
+      "frozen_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "t": 8,
+      "child_determinant": 237312,
+      "prefix_cap": 540,
+      "first_difference": 209,
+      "first_counts": [
+        0,
+        2
+      ],
+      "frozen_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "t": 22,
+      "child_determinant": 624384,
+      "prefix_cap": 545,
+      "first_difference": 545,
+      "first_counts": [
+        0,
+        2
+      ],
+      "frozen_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "t": 100,
+      "child_determinant": 2780928,
+      "prefix_cap": 2417,
+      "first_difference": 2417,
+      "first_counts": [
+        0,
+        2
+      ],
+      "frozen_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "t": 1000,
+      "child_determinant": 27664128,
+      "prefix_cap": 24017,
+      "first_difference": 24017,
+      "first_counts": [
+        0,
+        2
+      ],
+      "frozen_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "t": 10000,
+      "child_determinant": 276496128,
+      "prefix_cap": 240017,
+      "first_difference": 240017,
+      "first_counts": [
+        0,
+        2
+      ],
+      "frozen_counts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

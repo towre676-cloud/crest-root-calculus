@@ -1,0 +1,111 @@
+{
+  "calibration_determinant_cap": 200000,
+  "norm_cap_inclusive": 600,
+  "panels": {
+    "frozen_six": [
+      77,
+      269,
+      341,
+      392,
+      444,
+      540
+    ],
+    "refitted_eight": [
+      161,
+      192,
+      296,
+      317,
+      329,
+      341,
+      365,
+      380
+    ],
+    "frozen_plus_repair": [
+      12,
+      77,
+      269,
+      281,
+      305,
+      341,
+      392,
+      444,
+      449,
+      540
+    ]
+  },
+  "full_refit": {
+    "pairs": 280,
+    "minimum": 8,
+    "panel": [
+      161,
+      192,
+      296,
+      317,
+      329,
+      341,
+      365,
+      380
+    ],
+    "undominated_columns": 186,
+    "largest_impossible_budget": 7
+  },
+  "minimum_additions_to_frozen": {
+    "pairs": 63,
+    "minimum": 4,
+    "panel": [
+      12,
+      281,
+      305,
+      449
+    ],
+    "undominated_columns": 77,
+    "largest_impossible_budget": 3
+  },
+  "original_280_scores": {
+    "frozen_six": 217,
+    "refitted_eight": 280,
+    "frozen_plus_repair": 280
+  },
+  "out_of_range_scores": [
+    {
+      "lower_exclusive": 200000,
+      "upper_inclusive": 225000,
+      "pairs": 32,
+      "separated": {
+        "frozen_six": 15,
+        "refitted_eight": 27,
+        "frozen_plus_repair": 28
+      }
+    },
+    {
+      "lower_exclusive": 225000,
+      "upper_inclusive": 250000,
+      "pairs": 30,
+      "separated": {
+        "frozen_six": 17,
+        "refitted_eight": 27,
+        "frozen_plus_repair": 29
+      }
+    },
+    {
+      "lower_exclusive": 250000,
+      "upper_inclusive": 275000,
+      "pairs": 30,
+      "separated": {
+        "frozen_six": 19,
+        "refitted_eight": 22,
+        "frozen_plus_repair": 30
+      }
+    },
+    {
+      "lower_exclusive": 275000,
+      "upper_inclusive": 300000,
+      "pairs": 41,
+      "separated": {
+        "frozen_six": 20,
+        "refitted_eight": 30,
+        "frozen_plus_repair": 34
+      }
+    }
+  ]
+}
