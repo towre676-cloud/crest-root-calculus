@@ -1,6 +1,8 @@
 # A height bound from three conjugate projections
 
-The census contains 96 smooth genus-two equations over 13 specified fields, giving 1,248 distinct curve–field pairs. It determines 991 full projective point lists, including every one of the 365 previously open inputs for which the orbit elliptic curve has a certified rank upper bound of one. All 96 rational curves are complete. Seed 8 has 24 points by paired quadratic Chabauty, using the supplied Sage output. Seed 103 has 12 by a new 11-adic numerator argument. The independent replay and trust assumptions are in [the two seed proofs](SEEDS.md). All counts include the unique point at infinity in the input quintic model.
+The current census combines the 991-list register below, 18 recovered completions, and 20 new lists. It reaches **1,029 of 1,248**, with 14 two-character rows among the 219 still open. [Fixed-locus theorem, exact point lists, and replay](fixed-locus/README.md).
+
+The December 3 register contains 96 smooth genus-two equations over 13 specified fields, giving 1,248 distinct curve–field pairs. It determines 991 full projective point lists, including every one of the 365 previously open inputs for which the orbit elliptic curve has a certified rank upper bound of one. All 96 rational curves are complete. Seed 8 has 24 points by paired quadratic Chabauty, using the supplied Sage output. Seed 103 has 12 by a new 11-adic numerator argument. The independent replay and trust assumptions are in [the two seed proofs](SEEDS.md). All counts include the unique point at infinity in the input quintic model.
 
 | Base field | Equations tested | Full lists | Open |
 |---|---:|---:|---:|
