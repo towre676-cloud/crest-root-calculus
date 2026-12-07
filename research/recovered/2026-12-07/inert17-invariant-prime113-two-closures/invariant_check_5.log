@@ -1,0 +1,6 @@
+(5, 13, -13) 0 0 0 A,C,D (6, 3) (0, 3) (0, 5) roots [(10, 8, 8, 'nonsquare mod p')]
+(5, 13, -13) 0 0 1 A,C,D (8, 5) (3, 0) (5, 0) roots [(0, 9, 8, 'unit-square; two ordinary lifts')]
+(5, 13, -13) 0 0 2 A,C,D (1, 6) (0, 7) (0, 8) roots [(5, 3, 8, 'unit-square; two ordinary lifts')]
+(5, 13, -13) 0 0 6 A,C,D (7, 0) (9, 9) (4, 4) roots [(1, 5, 6, 'unit-square; two ordinary lifts')]
+(5, 13, -13) 0 0 10 A,C,D (8, 10) (7, 0) (8, 0) roots [(10, 10, 8, 'nonsquare mod p')]
+(5, 13, -13) 0 1 0 A,C,D (3, 8) (8, 8) (6, 6) roots [(10, 8, 3, 'nonsquare mod p')]

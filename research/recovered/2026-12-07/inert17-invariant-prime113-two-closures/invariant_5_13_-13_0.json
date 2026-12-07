@@ -1,0 +1,218 @@
+[
+  {
+    "chart": 0,
+    "r": 0,
+    "A": [
+      6,
+      3
+    ],
+    "C": [
+      0,
+      3
+    ],
+    "D": [
+      0,
+      5
+    ],
+    "roots": [
+      {
+        "rhs": [
+          47245,
+          0
+        ],
+        "X": 10,
+        "B": 8,
+        "det": 8,
+        "first_column": [
+          6,
+          8
+        ],
+        "second_column": [
+          0,
+          5
+        ],
+        "result": "nonsquare mod p"
+      }
+    ]
+  },
+  {
+    "chart": 0,
+    "r": 1,
+    "A": [
+      8,
+      5
+    ],
+    "C": [
+      3,
+      0
+    ],
+    "D": [
+      5,
+      0
+    ],
+    "roots": [
+      {
+        "rhs": [
+          47245,
+          0
+        ],
+        "X": 0,
+        "B": 9,
+        "det": 8,
+        "first_column": [
+          8,
+          5
+        ],
+        "second_column": [
+          5,
+          0
+        ],
+        "result": "unit-square; two ordinary lifts"
+      }
+    ]
+  },
+  {
+    "chart": 0,
+    "r": 2,
+    "A": [
+      1,
+      6
+    ],
+    "C": [
+      0,
+      7
+    ],
+    "D": [
+      0,
+      8
+    ],
+    "roots": [
+      {
+        "rhs": [
+          47245,
+          0
+        ],
+        "X": 5,
+        "B": 3,
+        "det": 8,
+        "first_column": [
+          1,
+          10
+        ],
+        "second_column": [
+          0,
+          8
+        ],
+        "result": "unit-square; two ordinary lifts"
+      }
+    ]
+  },
+  {
+    "chart": 0,
+    "r": 6,
+    "A": [
+      7,
+      0
+    ],
+    "C": [
+      9,
+      9
+    ],
+    "D": [
+      4,
+      4
+    ],
+    "roots": [
+      {
+        "rhs": [
+          47245,
+          0
+        ],
+        "X": 1,
+        "B": 5,
+        "det": 6,
+        "first_column": [
+          3,
+          7
+        ],
+        "second_column": [
+          4,
+          4
+        ],
+        "result": "unit-square; two ordinary lifts"
+      }
+    ]
+  },
+  {
+    "chart": 0,
+    "r": 10,
+    "A": [
+      8,
+      10
+    ],
+    "C": [
+      7,
+      0
+    ],
+    "D": [
+      8,
+      0
+    ],
+    "roots": [
+      {
+        "rhs": [
+          47245,
+          0
+        ],
+        "X": 10,
+        "B": 10,
+        "det": 8,
+        "first_column": [
+          5,
+          10
+        ],
+        "second_column": [
+          8,
+          0
+        ],
+        "result": "nonsquare mod p"
+      }
+    ]
+  },
+  {
+    "chart": 1,
+    "r": 0,
+    "A": [
+      3,
+      8
+    ],
+    "C": [
+      8,
+      8
+    ],
+    "D": [
+      6,
+      6
+    ],
+    "roots": [
+      {
+        "rhs": [
+          47245,
+          0
+        ],
+        "X": 10,
+        "B": 8,
+        "det": 3,
+        "first_column": [
+          9,
+          3
+        ],
+        "second_column": [
+          6,
+          6
+        ],
+        "result": "nonsquare mod p"
+      }
+    ]
+  }
+]

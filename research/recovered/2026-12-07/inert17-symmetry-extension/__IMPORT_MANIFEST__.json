@@ -1,0 +1,45 @@
+{
+  "archive": "inert17-symmetry-extension.zip",
+  "archive_sha256": "28350c87e55cd2806c8a3aa7b317dc10d9a18197f9a2468697d67084f0a496d2",
+  "archive_bytes": 12282,
+  "complete_archive_members": true,
+  "files": [
+    {
+      "path": "PROOF.md",
+      "bytes": 9365,
+      "sha256": "bbb0fc873b656434b081b9ea68a69bf72621bad9b3d021570ecfd874d8f04a42",
+      "mode": "100644"
+    },
+    {
+      "path": "symmetry_screen.py",
+      "bytes": 7075,
+      "sha256": "f112885e09b538049b30e60b170acbac1c97d94acdcc88780eef717ae01f99d8",
+      "mode": "100644"
+    },
+    {
+      "path": "symmetry_frontier.csv",
+      "bytes": 1659,
+      "sha256": "767b078224405f1854e2d60232e2553b908575344141ef7126f82bb9088b57d4",
+      "mode": "100644"
+    },
+    {
+      "path": "targets.json.gz",
+      "bytes": 3407,
+      "sha256": "ea0bc1df3a359e50aed1051d8baccff8c049f05da401eabc676007d20a8ec2dc",
+      "mode": "100644"
+    },
+    {
+      "path": "replay.txt",
+      "bytes": 2407,
+      "sha256": "06e3c656d04eecd53e78cdc699756069a5c9a8ddd732e44ed4ca2b61cc70baef",
+      "mode": "100644"
+    }
+  ],
+  "original_zip_parts": [
+    {
+      "name": "part-000",
+      "bytes": 12282,
+      "sha256": "28350c87e55cd2806c8a3aa7b317dc10d9a18197f9a2468697d67084f0a496d2"
+    }
+  ]
+}

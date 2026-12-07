@@ -1,0 +1,249 @@
+{
+  "archive": "inert17-prime41-five-closures.zip",
+  "archive_sha256": "47f7ce79af32a0335c2f43fa74afaf2f6cb4a30507feefd9a11336591453709b",
+  "archive_bytes": 77291,
+  "complete_archive_members": true,
+  "files": [
+    {
+      "path": "inert17-twist/PASS3.md",
+      "bytes": 11709,
+      "sha256": "718ff2e62ee1d17817f719b863a6ab77ac88c436f1c20465ba8a29a14f698d3a",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/PASS4.md",
+      "bytes": 13400,
+      "sha256": "0c484195f82247dd0454f6427ef6e00a07cba2585ccaae29e213de1f7d486820",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/PASS5.md",
+      "bytes": 10978,
+      "sha256": "f4df450defb2fa15b06718795f6257f8ed20adfa2bf5f0d024d1460715bf1d96",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/PROOF.md",
+      "bytes": 12912,
+      "sha256": "245a9b782f21b41da4ee52d344a4889f8b1ef9b486a46784164f45373fcea85e",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/basis_results.json",
+      "bytes": 15274,
+      "sha256": "3b94f15f787a03f6211f1fd97e1b10fd35530ee1e8ad2ee6b0c0e0896a17864b",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/basis_witnesses.py",
+      "bytes": 4395,
+      "sha256": "761808f9bacd421bf9cf756213055cca320e352be6e4387e3787075a9fd3f976",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/census_transfer.py",
+      "bytes": 4348,
+      "sha256": "2737ce384121a58d2d71053dcc88cb2e3fa3be23a1b75076970512864833f788",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/content_local.py",
+      "bytes": 6822,
+      "sha256": "50946639d06e4aad3c5fcc3175417cd8c232394cbcb2de7d1be8788a49b37b16",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/exact_orbit.py",
+      "bytes": 2898,
+      "sha256": "228bb7844643042123484cfb74041b141e4cbac1d230e752c2658b5e4d1705bd",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/fast_content.py",
+      "bytes": 1827,
+      "sha256": "2f1a551996e63bc2e6a82b657367f3274978b4b41484cf6e43498722f784be37",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/final_isolation.py",
+      "bytes": 808,
+      "sha256": "cd7a50e41b6ab0a028760966fe23ba8c7e838f5e60146fcf3372e77578d36f5e",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/mw_sieve.py",
+      "bytes": 7212,
+      "sha256": "4c8f4065b26538ee6882a7ef72413c955d43bbfabbf1c4b8a89f548c1488569b",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/norm_local.py",
+      "bytes": 4494,
+      "sha256": "3b93e1b92ef2c58b43e8e148f2c4cca16bbc03afe0a27cdf072d9798fb8c0e5d",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/rank_screen.py",
+      "bytes": 3186,
+      "sha256": "0b29b0994442652728aa0b60583da0d4dae1f61ec5c4c06a5c9ad24c60d76582",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/rational_cover_check.py",
+      "bytes": 2567,
+      "sha256": "cae32eb0391f33aca922a81dbd5d0bc92467c3c3313f9b2b9f7cf8e98462053b",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/rational_height.py",
+      "bytes": 4337,
+      "sha256": "2d4246a023fc0b8973d9a0ac9c5fbd1d41d963ad12cf61eddec0e05bb522ac8a",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/rational_reflection.py",
+      "bytes": 1507,
+      "sha256": "1cf55b0c131c567fbfd0410f8b3c5fb0440579b6c304f2581051c4ff60a02544",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/real_cover.py",
+      "bytes": 8320,
+      "sha256": "48f83d6ae846743b971703f27040abe7cdc2c708556079654936a70b5ee8d46f",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/reflection.py",
+      "bytes": 4101,
+      "sha256": "f0be02678ca1e30de7d87a89c7996b0e557b0993740a4d4e52dd93139d159268",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/reflection_contents.py",
+      "bytes": 3224,
+      "sha256": "3cdde9a91cbf464110d310e5db3ae8d332e66080b91f7abc5c12b633963f612f",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/replay_twist.log",
+      "bytes": 4783,
+      "sha256": "09168c318f9bbb0257666a72d73510ea9cea52e690f8aadb75a36363fa22d60e",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/replay_twist.sh",
+      "bytes": 210,
+      "sha256": "9fda47b71b18afdef3badccc0f1ab2c5c7666ca5577281564d50db29f0f247d1",
+      "mode": "100755"
+    },
+    {
+      "path": "inert17-twist/sieve_norm.py",
+      "bytes": 5327,
+      "sha256": "38d29a9553c449dc0041849dace1c5da70841a14df228c78b9b22e7f60d8971b",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/targets.json.gz",
+      "bytes": 3407,
+      "sha256": "ea0bc1df3a359e50aed1051d8baccff8c049f05da401eabc676007d20a8ec2dc",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/trace_cover.py",
+      "bytes": 2880,
+      "sha256": "f5c762e775d3cd530470720896654b1f61756fad49aa3ee7bf13e6f597fe224d",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/twist.py",
+      "bytes": 1728,
+      "sha256": "66ec3a5ade1001879bb2f78fb20aa177f05aa20d4b85f56ba32d5d8462203962",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/twist_contents.py",
+      "bytes": 5784,
+      "sha256": "1febd5ad6edb5450937496cc7400d3d95ef00840f777540723de98b1116efb95",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/twist_cover.json",
+      "bytes": 20412,
+      "sha256": "794bb54f45924a5320920a6abf6dd77ccd1af72ec6e7179061f110c475935b96",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/twist_exact_points.json",
+      "bytes": 2322,
+      "sha256": "7d986e0f2e2662c058a2b7c187bd59564f1aa39fb53870eccd350f87843fda37",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/twist_five_completed_rows.json",
+      "bytes": 27048,
+      "sha256": "ae9c69ba1524ab9ffee3a01276387d9d8bd70eea190436196d643602269b2a11",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/twist_models.json",
+      "bytes": 2033,
+      "sha256": "b9ca52070135e3ac148f48e6b027fafa3bf94eaa08ada28e04bf0783ae340bb4",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/twist_models.py",
+      "bytes": 1290,
+      "sha256": "cdeb1379b6ab5b9e80b2138419c87943adb5797bdc0c9b281a13960c9bbb65e4",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/twist_mw.json",
+      "bytes": 5464,
+      "sha256": "14218047d4d5c0a2429a1ca1acb81750252d550fcac0db924b55d4d5ff38246d",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/twist_mw.py",
+      "bytes": 3221,
+      "sha256": "4a710a7daff93508973fce95ddab0afcbb8b7902ad40ba28bae796ae6cf4a1b6",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/twist_rational.py",
+      "bytes": 4390,
+      "sha256": "d7feb176aff52118df0fc829a2b09d70803f1d8dad7d24f078dffb232e8657a2",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/twist_rational_complete.json",
+      "bytes": 13090,
+      "sha256": "67a00123cb069361fcf1f7ef88a7b29788e065c6f6e749704b58f2423854f4b9",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/twist_reflection_height.json",
+      "bytes": 4178,
+      "sha256": "c5ae4c40a7f4b5e4a2f53d536de5c9bb408195b8c07b4a1f19d7d139b525dbb1",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/twist_transfer.py",
+      "bytes": 5271,
+      "sha256": "cb7aa23d0f5ddfea90717f93b15d461b382ff4b503e4a805dc5f3763134d7601",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-twist/verify83.py",
+      "bytes": 1978,
+      "sha256": "9c18e91d19d6974343d68e4c6b30a46e54650d03c59361e08fc1120caa261915",
+      "mode": "100644"
+    }
+  ],
+  "original_zip_parts": [
+    {
+      "name": "part-000",
+      "bytes": 77291,
+      "sha256": "47f7ce79af32a0335c2f43fa74afaf2f6cb4a30507feefd9a11336591453709b"
+    }
+  ]
+}

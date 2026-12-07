@@ -1,0 +1,110 @@
+{
+  "targets": [
+    {
+      "key": [
+        3,
+        2,
+        1
+      ],
+      "paths": {
+        "rankzero": 6,
+        "trace_empty": 3,
+        "reflection": 6
+      },
+      "rational_complete": true,
+      "status": "complete_by_sieve",
+      "terminal_primes": [
+        83
+      ],
+      "new_source_rows": 0
+    },
+    {
+      "key": [
+        3,
+        2,
+        -2
+      ],
+      "paths": {
+        "rankzero": 6,
+        "trace_empty": 3,
+        "reflection": 6
+      },
+      "rational_complete": true,
+      "status": "complete_by_sieve",
+      "terminal_primes": [
+        41
+      ],
+      "new_source_rows": 0
+    },
+    {
+      "key": [
+        5,
+        2,
+        -2
+      ],
+      "paths": {
+        "rankzero": 6,
+        "trace_empty": 3,
+        "reflection": 6
+      },
+      "rational_complete": true,
+      "status": "complete_by_transport",
+      "terminal_primes": [],
+      "new_source_rows": 5
+    },
+    {
+      "key": [
+        3,
+        13,
+        1
+      ],
+      "paths": {
+        "rankzero": 6,
+        "trace_empty": 3,
+        "open": 3
+      },
+      "rational_complete": true,
+      "status": "open_nonrational",
+      "terminal_primes": [],
+      "new_source_rows": 0
+    },
+    {
+      "key": [
+        5,
+        13,
+        -13
+      ],
+      "paths": {
+        "rankzero": 6,
+        "trace_empty": 3,
+        "open": 3
+      },
+      "rational_complete": true,
+      "status": "open_nonrational",
+      "terminal_primes": [],
+      "new_source_rows": 0
+    },
+    {
+      "key": [
+        7,
+        13,
+        1
+      ],
+      "paths": {
+        "trace_empty": 9,
+        "reflection": 6
+      },
+      "rational_complete": true,
+      "status": "complete_by_sieve",
+      "terminal_primes": [
+        127
+      ],
+      "new_source_rows": 1
+    }
+  ],
+  "source_completed": 991,
+  "previous_additions": 10,
+  "new_additions": 6,
+  "total": 1007,
+  "remaining": 241
+}

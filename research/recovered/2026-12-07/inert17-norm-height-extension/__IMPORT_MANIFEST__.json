@@ -1,0 +1,111 @@
+{
+  "archive": "inert17-norm-height-extension.zip",
+  "archive_sha256": "9f4e8f6b9b636bc4d725379ceb06a80e23e633fb1d58e8e179f4258e981910bb",
+  "archive_bytes": 28161,
+  "complete_archive_members": true,
+  "files": [
+    {
+      "path": "inert17-next/PROOF.md",
+      "bytes": 12912,
+      "sha256": "245a9b782f21b41da4ee52d344a4889f8b1ef9b486a46784164f45373fcea85e",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/basis_results.json",
+      "bytes": 15274,
+      "sha256": "3b94f15f787a03f6211f1fd97e1b10fd35530ee1e8ad2ee6b0c0e0896a17864b",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/basis_witnesses.py",
+      "bytes": 4395,
+      "sha256": "761808f9bacd421bf9cf756213055cca320e352be6e4387e3787075a9fd3f976",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/content_local.py",
+      "bytes": 6822,
+      "sha256": "50946639d06e4aad3c5fcc3175417cd8c232394cbcb2de7d1be8788a49b37b16",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/contents_3_2_1_prime2.json",
+      "bytes": 297,
+      "sha256": "d97beef2b1e4b1567a137691de246db8ff9519ec28005a928249ccfb15c68971",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/contents_3_2_1_prime3.json",
+      "bytes": 347,
+      "sha256": "e352344dc40fd79131abbd89dc2008df61f31bbc3de81b9591cce803b22fa4f2",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/find_points.cpp",
+      "bytes": 1390,
+      "sha256": "178ee2868878b9443ff498b6899d5f666b3868b0eedf5fbdb2817e0bcc2aeec4",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/norm_local.py",
+      "bytes": 4494,
+      "sha256": "3b93e1b92ef2c58b43e8e148f2c4cca16bbc03afe0a27cdf072d9798fb8c0e5d",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/norm_local_results.json",
+      "bytes": 1509,
+      "sha256": "7f624d969394c7cea5132e60196bf4b1f6f69c05a662d7f76ab9743004155bc0",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/points_13_minus1.txt",
+      "bytes": 235,
+      "sha256": "a9a246ad4e25cb35c16fc7803e360c0c56c4793a78576d67f5d0e5d6d3bdac3f",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/points_13_plus3.txt",
+      "bytes": 23,
+      "sha256": "4f4ca431097f7e0c5c2d43db322ac32c5e405c288bfbc12a54a835f52e4a544f",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/rank_results.json",
+      "bytes": 72000,
+      "sha256": "2be84c433f1e178151f86b2b235ca51ef462c9c9f15b7daffa20f9b827201512",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/rank_screen.py",
+      "bytes": 3186,
+      "sha256": "0b29b0994442652728aa0b60583da0d4dae1f61ec5c4c06a5c9ad24c60d76582",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/replay.txt",
+      "bytes": 1508,
+      "sha256": "199359a4427a2148f6395b7156598d22c4d2443603a77f3133f261a72e23b6fe",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/replay_rank.py",
+      "bytes": 989,
+      "sha256": "99ac3a88330d5b9879061ae9b0cc12e6ea4b2186e7a8420036ca29923971eb99",
+      "mode": "100644"
+    },
+    {
+      "path": "inert17-next/targets.json.gz",
+      "bytes": 3407,
+      "sha256": "ea0bc1df3a359e50aed1051d8baccff8c049f05da401eabc676007d20a8ec2dc",
+      "mode": "100644"
+    }
+  ],
+  "original_zip_parts": [
+    {
+      "name": "part-000",
+      "bytes": 28161,
+      "sha256": "9f4e8f6b9b636bc4d725379ceb06a80e23e633fb1d58e8e179f4258e981910bb"
+    }
+  ]
+}

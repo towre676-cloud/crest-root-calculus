@@ -1,0 +1,38 @@
+[
+  {
+    "t_mod_p5": 101293,
+    "t_mod_p2": 16,
+    "derivative_mod_p": [
+      5,
+      5
+    ],
+    "known": false
+  },
+  {
+    "t_mod_p5": 80525,
+    "t_mod_p2": 60,
+    "derivative_mod_p": [
+      6,
+      6
+    ],
+    "known": true
+  },
+  {
+    "t_mod_p5": 80526,
+    "t_mod_p2": 61,
+    "derivative_mod_p": [
+      5,
+      5
+    ],
+    "known": true
+  },
+  {
+    "t_mod_p5": 59758,
+    "t_mod_p2": 105,
+    "derivative_mod_p": [
+      6,
+      6
+    ],
+    "known": false
+  }
+]

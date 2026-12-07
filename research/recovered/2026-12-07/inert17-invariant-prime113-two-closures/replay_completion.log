@@ -1,0 +1,7 @@
+(3, 13, 1) exact representative (Fraction(-9, 158), Fraction(15, 158)) ordinate (Fraction(846855, 493039), Fraction(-504900, 493039))
+(3, 13, 1) exact representative (Fraction(-9, 158), Fraction(-15, 158)) ordinate (Fraction(846855, 493039), Fraction(504900, 493039))
+CLOSED 33 (3, 13, 1) 24 projective points; common denominator 19663560
+(5, 13, -13) exact representative (Fraction(-203, 122), Fraction(45, 122)) ordinate (Fraction(285968475, 226981), Fraction(-73614420, 226981))
+(5, 13, -13) exact representative (Fraction(-203, 122), Fraction(-45, 122)) ordinate (Fraction(285968475, 226981), Fraction(73614420, 226981))
+CLOSED 60 (5, 13, -13) 24 projective points; common denominator 58990680
+ALL CLOSURE ASSERTIONS PASSED; 1009/1248 including prior passes

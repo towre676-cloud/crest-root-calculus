@@ -1,0 +1,6 @@
+(3, 13, 1) 0 0 0 A,C,D (8, 4) (0, 3) (0, 5) roots [(3, 3, 7, 'unit-square; two ordinary lifts'), (0, 6, 7, 'nonsquare mod p'), (8, 3, 7, 'unit-square; two ordinary lifts'), (0, 10, 7, 'nonsquare mod p')]
+(3, 13, 1) 0 0 1 A,C,D (7, 3) (3, 0) (5, 0) roots [(10, 6, 7, 'nonsquare mod p'), (2, 4, 7, 'unit-square; two ordinary lifts'), (2, 8, 7, 'nonsquare mod p'), (5, 7, 7, 'nonsquare mod p')]
+(3, 13, 1) 0 0 2 A,C,D (9, 10) (0, 7) (0, 8) roots [(10, 6, 6, 'nonsquare mod p'), (0, 4, 6, 'unit-square; two ordinary lifts'), (1, 6, 6, 'nonsquare mod p'), (0, 1, 6, 'unit-square; two ordinary lifts')]
+(3, 13, 1) 0 0 6 A,C,D (2, 5) (9, 9) (4, 4) roots [(7, 5, 10, 'unit-square; two ordinary lifts'), (7, 10, 10, 'nonsquare mod p'), (4, 0, 10, 'odd valuation B; excluded'), (10, 1, 10, 'unit-square; two ordinary lifts')]
+(3, 13, 1) 0 0 10 A,C,D (4, 2) (7, 0) (8, 0) roots [(3, 0, 6, 'odd valuation B; excluded'), (2, 6, 6, 'nonsquare mod p'), (2, 3, 6, 'unit-square; two ordinary lifts'), (1, 5, 6, 'unit-square; two ordinary lifts')]
+(3, 13, 1) 0 1 0 A,C,D (4, 7) (8, 8) (6, 6) roots [(2, 8, 4, 'nonsquare mod p'), (2, 4, 4, 'unit-square; two ordinary lifts'), (10, 6, 4, 'nonsquare mod p'), (5, 7, 4, 'nonsquare mod p')]

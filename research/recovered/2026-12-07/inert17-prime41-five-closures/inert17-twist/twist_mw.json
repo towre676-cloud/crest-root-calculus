@@ -1,0 +1,360 @@
+{
+  "open": [
+    5,
+    4,
+    4,
+    2,
+    2
+  ],
+  "known": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "formal": [
+    [
+      {
+        "roots": [
+          -3150,
+          -14,
+          0
+        ],
+        "n": 16,
+        "x": 114,
+        "y": 53,
+        "digit": 10,
+        "basis_digit": 2,
+        "absolute_multiple": 5
+      },
+      {
+        "roots": [
+          -25,
+          -4,
+          0
+        ],
+        "n": 16,
+        "x": 47,
+        "y": 37,
+        "digit": 3,
+        "basis_digit": 2,
+        "absolute_multiple": 4
+      },
+      {
+        "roots": [
+          0,
+          7,
+          252
+        ],
+        "n": 8,
+        "x": 64,
+        "y": 2,
+        "digit": 4,
+        "basis_digit": 10,
+        "absolute_multiple": 4
+      },
+      {
+        "roots": [
+          -450,
+          -72,
+          -2
+        ],
+        "n": 12,
+        "x": 120,
+        "y": 32,
+        "digit": 8,
+        "basis_digit": 4,
+        "absolute_multiple": 2
+      },
+      {
+        "roots": [
+          4,
+          25,
+          900
+        ],
+        "n": 12,
+        "x": 106,
+        "y": 41,
+        "digit": 4,
+        "basis_digit": 9,
+        "absolute_multiple": 2
+      }
+    ],
+    [
+      {
+        "roots": [
+          -3150,
+          -14,
+          0
+        ],
+        "n": 16,
+        "x": 114,
+        "y": 53,
+        "digit": 10,
+        "basis_digit": 2,
+        "absolute_multiple": 5
+      },
+      {
+        "roots": [
+          -25,
+          -4,
+          0
+        ],
+        "n": 16,
+        "x": 47,
+        "y": 37,
+        "digit": 3,
+        "basis_digit": 2,
+        "absolute_multiple": 4
+      },
+      {
+        "roots": [
+          0,
+          7,
+          252
+        ],
+        "n": 8,
+        "x": 64,
+        "y": 2,
+        "digit": 4,
+        "basis_digit": 10,
+        "absolute_multiple": 4
+      },
+      {
+        "roots": [
+          -450,
+          -72,
+          -2
+        ],
+        "n": 12,
+        "x": 120,
+        "y": 32,
+        "digit": 8,
+        "basis_digit": 4,
+        "absolute_multiple": 2
+      },
+      {
+        "roots": [
+          4,
+          25,
+          900
+        ],
+        "n": 12,
+        "x": 106,
+        "y": 41,
+        "digit": 4,
+        "basis_digit": 9,
+        "absolute_multiple": 2
+      }
+    ],
+    [
+      {
+        "roots": [
+          -3150,
+          -14,
+          0
+        ],
+        "n": 16,
+        "x": 26,
+        "y": 57,
+        "digit": 2,
+        "basis_digit": 2,
+        "absolute_multiple": 1
+      },
+      {
+        "roots": [
+          -25,
+          -4,
+          0
+        ],
+        "n": 16,
+        "x": 102,
+        "y": 4,
+        "digit": 2,
+        "basis_digit": 2,
+        "absolute_multiple": 1
+      },
+      {
+        "roots": [
+          0,
+          7,
+          252
+        ],
+        "n": 8,
+        "x": 108,
+        "y": 42,
+        "digit": 10,
+        "basis_digit": 10,
+        "absolute_multiple": 1
+      },
+      {
+        "roots": [
+          -450,
+          -72,
+          -2
+        ],
+        "n": 12,
+        "x": 21,
+        "y": 12,
+        "digit": 4,
+        "basis_digit": 4,
+        "absolute_multiple": 1
+      },
+      {
+        "roots": [
+          4,
+          25,
+          900
+        ],
+        "n": 12,
+        "x": 18,
+        "y": 52,
+        "digit": 9,
+        "basis_digit": 9,
+        "absolute_multiple": 1
+      }
+    ],
+    [
+      {
+        "roots": [
+          -3150,
+          -14,
+          0
+        ],
+        "n": 16,
+        "x": 26,
+        "y": 57,
+        "digit": 2,
+        "basis_digit": 2,
+        "absolute_multiple": 1
+      },
+      {
+        "roots": [
+          -25,
+          -4,
+          0
+        ],
+        "n": 16,
+        "x": 102,
+        "y": 4,
+        "digit": 2,
+        "basis_digit": 2,
+        "absolute_multiple": 1
+      },
+      {
+        "roots": [
+          0,
+          7,
+          252
+        ],
+        "n": 8,
+        "x": 108,
+        "y": 42,
+        "digit": 10,
+        "basis_digit": 10,
+        "absolute_multiple": 1
+      },
+      {
+        "roots": [
+          -450,
+          -72,
+          -2
+        ],
+        "n": 12,
+        "x": 21,
+        "y": 12,
+        "digit": 4,
+        "basis_digit": 4,
+        "absolute_multiple": 1
+      },
+      {
+        "roots": [
+          4,
+          25,
+          900
+        ],
+        "n": 12,
+        "x": 18,
+        "y": 52,
+        "digit": 9,
+        "basis_digit": 9,
+        "absolute_multiple": 1
+      }
+    ]
+  ],
+  "primes": [
+    {
+      "prime": 41,
+      "active": [
+        0,
+        2
+      ],
+      "group_orders": [
+        44,
+        44
+      ],
+      "basis_orders": [
+        11,
+        11
+      ],
+      "admissible_t": 6,
+      "patterns": 3,
+      "matches": [
+        0,
+        2
+      ],
+      "matching": [
+        [],
+        [
+          12,
+          29
+        ]
+      ],
+      "table": [
+        [
+          4,
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          6,
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          12,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          29,
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          35,
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          37,
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    }
+  ]
+}

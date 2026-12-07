@@ -1,0 +1,1 @@
+denominator bound 1000000 candidates 679622 first square 3 first two 0 found 0

@@ -1,0 +1,131 @@
+
+>>> /opt/pyvenv/bin/python -u campaign.py 3 13 1
+target (3, 13, 1) support [2, 3, 5, 7, 13] basis 8 paths 12
+ path 1 trace_empty common [] systems None
+ path 2 open common [] systems None
+ path 3 trace_empty common [] systems None
+ path 4 trace_empty common [] systems None
+ path 6 open common [] systems None
+ path 8 open common [] systems None
+FINISHED (3, 13, 1) Counter({'rankzero': 6, 'trace_empty': 3, 'open': 3}) 0.48795858700032113
+
+>>> /opt/pyvenv/bin/python -u height_driver.py 3 13 1 rational
+rational cover (3, 13, 1) 1 9 open 3
+rational path (3, 4, 2, 1, 4, 0) known [(1, 1)]
+content (3, 13, 1) reflect False 2 0 1 22 3
+content (3, 13, 1) reflect False 3 0 1 8 2
+content (3, 13, 1) reflect False 3 1 1 8 2
+content (3, 13, 1) reflect False 5 0 1 12 2
+content (3, 13, 1) reflect False 7 0 1 23 2
+height (3, 13, 1) False 2 1
+height (3, 13, 1) False 3 1
+height (3, 13, 1) False 4 1
+height (3, 13, 1) False 5 1
+rational path (4, 4, 0, 6, 6, 0) known [(1, 0)]
+content (3, 13, 1) reflect False 2 0 1 22 3
+content (3, 13, 1) reflect False 3 0 1 8 2
+content (3, 13, 1) reflect False 3 1 1 8 2
+content (3, 13, 1) reflect False 5 0 1 12 2
+content (3, 13, 1) reflect False 7 0 1 23 2
+height (3, 13, 1) False 2 1
+height (3, 13, 1) False 3 1
+height (3, 13, 1) False 4 1
+height (3, 13, 1) False 5 1
+rational path (6, 1, 2, 6, 3, 0) known [(0, 1)]
+content (3, 13, 1) reflect False 2 0 1 22 3
+content (3, 13, 1) reflect False 3 0 1 8 2
+content (3, 13, 1) reflect False 3 1 1 8 2
+content (3, 13, 1) reflect False 5 0 1 12 2
+content (3, 13, 1) reflect False 7 0 1 23 2
+height (3, 13, 1) False 2 1
+height (3, 13, 1) False 3 1
+height (3, 13, 1) False 4 1
+height (3, 13, 1) False 5 1
+rational cover (3, 13, 1) 13 6 open 0
+
+>>> /opt/pyvenv/bin/python -u full_content.py 3 13 1 0
+path [24, 1, 32, 24, 33, 0]
+full content (3, 13, 1) 2 0 4 106 3 Taylor 0
+full content (3, 13, 1) 3 0 1 8 2 Taylor 0
+full content (3, 13, 1) 3 1 1 8 2 Taylor 0
+full content (3, 13, 1) 5 0 1 227 3 Taylor 0
+full content (3, 13, 1) 7 0 1 149 2 Taylor 0
+RHS 4 exact 4
+
+>>> /opt/pyvenv/bin/python -u full_content.py 3 13 1 1
+path [33, 56, 32, 1, 56, 0]
+full content (3, 13, 1) 2 0 4 106 3 Taylor 0
+full content (3, 13, 1) 3 0 1 8 2 Taylor 0
+full content (3, 13, 1) 3 1 1 8 2 Taylor 0
+full content (3, 13, 1) 5 0 1 227 3 Taylor 0
+full content (3, 13, 1) 7 0 1 149 2 Taylor 0
+RHS 4 exact 4
+
+>>> /opt/pyvenv/bin/python -u full_content.py 3 13 1 2
+path [56, 56, 0, 24, 24, 0]
+full content (3, 13, 1) 2 0 4 106 3 Taylor 0
+full content (3, 13, 1) 3 0 1 8 2 Taylor 0
+full content (3, 13, 1) 3 1 1 8 2 Taylor 0
+full content (3, 13, 1) 5 0 1 227 3 Taylor 0
+full content (3, 13, 1) 7 0 1 149 2 Taylor 0
+RHS 4 exact 4
+
+>>> /opt/pyvenv/bin/python -u screen2.py 3 13 1 0
+(3, 13, 1) 0 nonbranch 30 [((0, (0, 0)), 4), ((0, (1, 0)), 2), ((0, (2, 0)), 4), ((0, (6, 0)), 5), ((0, (6, 1)), 4), ((0, (6, 10)), 4), ((0, (10, 0)), 5), ((1, (0, 0)), 2)] branch [(0, (3, 0)), (0, (4, 0)), (0, (5, 0)), (0, (7, 0)), (0, (8, 0)), (0, (9, 0))]
+branch 3 deep 0 shallow 0
+branch 1/3 deep 0 shallow 12
+branch -1/2 deep 0 shallow 12
+branch 3/2 deep 0 shallow 0
+branch 2/3 deep 0 shallow 0
+branch -2 deep 0 shallow 0
+
+>>> /opt/pyvenv/bin/python -u invariant_chart.py 3 13 1 0
+(3, 13, 1) 0 0 0 A,C,D (8, 4) (0, 3) (0, 5) roots [(3, 3, 7, 'unit-square; two ordinary lifts'), (0, 6, 7, 'nonsquare mod p'), (8, 3, 7, 'unit-square; two ordinary lifts'), (0, 10, 7, 'nonsquare mod p')]
+(3, 13, 1) 0 0 1 A,C,D (7, 3) (3, 0) (5, 0) roots [(10, 6, 7, 'nonsquare mod p'), (2, 4, 7, 'unit-square; two ordinary lifts'), (2, 8, 7, 'nonsquare mod p'), (5, 7, 7, 'nonsquare mod p')]
+(3, 13, 1) 0 0 2 A,C,D (9, 10) (0, 7) (0, 8) roots [(10, 6, 6, 'nonsquare mod p'), (0, 4, 6, 'unit-square; two ordinary lifts'), (1, 6, 6, 'nonsquare mod p'), (0, 1, 6, 'unit-square; two ordinary lifts')]
+(3, 13, 1) 0 0 6 A,C,D (2, 5) (9, 9) (4, 4) roots [(7, 5, 10, 'unit-square; two ordinary lifts'), (7, 10, 10, 'nonsquare mod p'), (4, 0, 10, 'odd valuation B; excluded'), (10, 1, 10, 'unit-square; two ordinary lifts')]
+(3, 13, 1) 0 0 10 A,C,D (4, 2) (7, 0) (8, 0) roots [(3, 0, 6, 'odd valuation B; excluded'), (2, 6, 6, 'nonsquare mod p'), (2, 3, 6, 'unit-square; two ordinary lifts'), (1, 5, 6, 'unit-square; two ordinary lifts')]
+(3, 13, 1) 0 1 0 A,C,D (4, 7) (8, 8) (6, 6) roots [(2, 8, 4, 'nonsquare mod p'), (2, 4, 4, 'unit-square; two ordinary lifts'), (10, 6, 4, 'nonsquare mod p'), (5, 7, 4, 'nonsquare mod p')]
+
+>>> /opt/pyvenv/bin/python -u refine.py 3 13 1 0
+(3, 13, 1) 0 3 28 rational b=0 mod p^(k-1) 0 base discs 28
+(3, 13, 1) 0 4 28 rational b=0 mod p^(k-1) 0 base discs 28
+(3, 13, 1) 0 5 28 rational b=0 mod p^(k-1) 0 base discs 28
+disc 0 (2, 11) D (9, 10) (0, 5) det 1 RHS 1
+disc 0 (2, 22) D (9, 10) (0, 10) det 2 RHS 1
+disc 0 (2, 99) D (9, 10) (0, 1) det 9 RHS 1
+disc 0 (2, 110) D (9, 10) (0, 6) det 10 RHS 1
+disc 0 (6, 34) D (7, 4) (6, 6) det 7 RHS 1
+disc 0 (6, 87) D (7, 4) (5, 5) det 4 RHS 1
+disc 0 (21, 44) D (7, 2) (9, 0) det 4 RHS 1
+disc 0 (21, 77) D (7, 2) (2, 0) det 7 RHS 1
+disc 0 (23, 22) D (8, 3) (9, 0) det 6 RHS 1
+disc 0 (23, 99) D (8, 3) (2, 0) det 5 RHS 1
+disc 0 (32, 55) D (10, 2) (3, 0) det 5 RHS 1
+disc 0 (32, 66) D (10, 2) (8, 0) det 6 RHS 1
+disc 0 (33, 55) D (8, 0) (0, 6) det 4 RHS 1
+disc 0 (33, 66) D (8, 0) (0, 5) det 7 RHS 1
+disc 0 (39, 21) D (7, 4) (5, 5) det 4 RHS 1
+disc 0 (39, 56) D (7, 4) (6, 6) det 7 RHS 1
+disc 0 (39, 65) D (7, 4) (5, 5) det 4 RHS 1
+disc 0 (39, 100) D (7, 4) (6, 6) det 7 RHS 1
+disc 0 (72, 34) D (7, 4) (6, 6) det 7 RHS 1
+disc 0 (72, 87) D (7, 4) (5, 5) det 4 RHS 1
+disc 0 (83, 44) D (7, 10) (10, 10) det 3 RHS 1
+disc 0 (83, 77) D (7, 10) (1, 1) det 8 RHS 1
+disc 0 (88, 55) D (8, 8) (0, 6) det 4 RHS 1
+disc 0 (88, 66) D (8, 8) (0, 5) det 7 RHS 1
+disc 0 (116, 11) D (6, 9) (8, 8) det 9 RHS 1
+disc 0 (116, 110) D (6, 9) (3, 3) det 2 RHS 1
+disc 1 (22, 22) D (3, 6) (2, 2) det 5 RHS 1
+disc 1 (22, 99) D (3, 6) (9, 9) det 6 RHS 1
+
+>>> /opt/pyvenv/bin/python -u branch_refine.py 3 13 1 0
+(3, 13, 1) 1/3 3 0
+(3, 13, 1) -1/2 3 0
+
+>>> /opt/pyvenv/bin/python -u quadratic_mw.py 3 13 1 0 113
+(3, 13, 1) initial 28 tuples 28
+(3, 13, 1) 113 0 order 132 coeff [1, 3] admissible 6 tuple count 6 left 2
+(3, 13, 1) 113 1 order 132 coeff [1, 8] admissible 6 tuple count 6 left 2
+REPLAY PASSED [(3, 13, 1)] seconds 9.45

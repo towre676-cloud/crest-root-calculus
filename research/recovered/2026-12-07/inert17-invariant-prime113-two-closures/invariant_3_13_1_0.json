@@ -1,0 +1,546 @@
+[
+  {
+    "chart": 0,
+    "r": 0,
+    "A": [
+      8,
+      4
+    ],
+    "C": [
+      0,
+      3
+    ],
+    "D": [
+      0,
+      5
+    ],
+    "roots": [
+      {
+        "rhs": [
+          87868,
+          40623
+        ],
+        "X": 3,
+        "B": 3,
+        "det": 7,
+        "first_column": [
+          8,
+          0
+        ],
+        "second_column": [
+          0,
+          5
+        ],
+        "result": "unit-square; two ordinary lifts"
+      },
+      {
+        "rhs": [
+          0,
+          113806
+        ],
+        "X": 0,
+        "B": 6,
+        "det": 7,
+        "first_column": [
+          8,
+          4
+        ],
+        "second_column": [
+          0,
+          5
+        ],
+        "result": "nonsquare mod p"
+      },
+      {
+        "rhs": [
+          73183,
+          113806
+        ],
+        "X": 8,
+        "B": 3,
+        "det": 7,
+        "first_column": [
+          8,
+          8
+        ],
+        "second_column": [
+          0,
+          5
+        ],
+        "result": "unit-square; two ordinary lifts"
+      },
+      {
+        "rhs": [
+          0,
+          25938
+        ],
+        "X": 0,
+        "B": 10,
+        "det": 7,
+        "first_column": [
+          8,
+          4
+        ],
+        "second_column": [
+          0,
+          5
+        ],
+        "result": "nonsquare mod p"
+      }
+    ]
+  },
+  {
+    "chart": 0,
+    "r": 1,
+    "A": [
+      7,
+      3
+    ],
+    "C": [
+      3,
+      0
+    ],
+    "D": [
+      5,
+      0
+    ],
+    "roots": [
+      {
+        "rhs": [
+          87868,
+          40623
+        ],
+        "X": 10,
+        "B": 6,
+        "det": 7,
+        "first_column": [
+          1,
+          3
+        ],
+        "second_column": [
+          5,
+          0
+        ],
+        "result": "nonsquare mod p"
+      },
+      {
+        "rhs": [
+          0,
+          113806
+        ],
+        "X": 2,
+        "B": 4,
+        "det": 7,
+        "first_column": [
+          8,
+          3
+        ],
+        "second_column": [
+          5,
+          0
+        ],
+        "result": "unit-square; two ordinary lifts"
+      },
+      {
+        "rhs": [
+          73183,
+          113806
+        ],
+        "X": 2,
+        "B": 8,
+        "det": 7,
+        "first_column": [
+          8,
+          3
+        ],
+        "second_column": [
+          5,
+          0
+        ],
+        "result": "nonsquare mod p"
+      },
+      {
+        "rhs": [
+          0,
+          25938
+        ],
+        "X": 5,
+        "B": 7,
+        "det": 7,
+        "first_column": [
+          4,
+          3
+        ],
+        "second_column": [
+          5,
+          0
+        ],
+        "result": "nonsquare mod p"
+      }
+    ]
+  },
+  {
+    "chart": 0,
+    "r": 2,
+    "A": [
+      9,
+      10
+    ],
+    "C": [
+      0,
+      7
+    ],
+    "D": [
+      0,
+      8
+    ],
+    "roots": [
+      {
+        "rhs": [
+          87868,
+          40623
+        ],
+        "X": 10,
+        "B": 6,
+        "det": 6,
+        "first_column": [
+          9,
+          7
+        ],
+        "second_column": [
+          0,
+          8
+        ],
+        "result": "nonsquare mod p"
+      },
+      {
+        "rhs": [
+          0,
+          113806
+        ],
+        "X": 0,
+        "B": 4,
+        "det": 6,
+        "first_column": [
+          9,
+          10
+        ],
+        "second_column": [
+          0,
+          8
+        ],
+        "result": "unit-square; two ordinary lifts"
+      },
+      {
+        "rhs": [
+          73183,
+          113806
+        ],
+        "X": 1,
+        "B": 6,
+        "det": 6,
+        "first_column": [
+          9,
+          2
+        ],
+        "second_column": [
+          0,
+          8
+        ],
+        "result": "nonsquare mod p"
+      },
+      {
+        "rhs": [
+          0,
+          25938
+        ],
+        "X": 0,
+        "B": 1,
+        "det": 6,
+        "first_column": [
+          9,
+          10
+        ],
+        "second_column": [
+          0,
+          8
+        ],
+        "result": "unit-square; two ordinary lifts"
+      }
+    ]
+  },
+  {
+    "chart": 0,
+    "r": 6,
+    "A": [
+      2,
+      5
+    ],
+    "C": [
+      9,
+      9
+    ],
+    "D": [
+      4,
+      4
+    ],
+    "roots": [
+      {
+        "rhs": [
+          87868,
+          40623
+        ],
+        "X": 7,
+        "B": 5,
+        "det": 10,
+        "first_column": [
+          7,
+          10
+        ],
+        "second_column": [
+          4,
+          4
+        ],
+        "result": "unit-square; two ordinary lifts"
+      },
+      {
+        "rhs": [
+          0,
+          113806
+        ],
+        "X": 7,
+        "B": 10,
+        "det": 10,
+        "first_column": [
+          7,
+          10
+        ],
+        "second_column": [
+          4,
+          4
+        ],
+        "result": "nonsquare mod p"
+      },
+      {
+        "rhs": [
+          73183,
+          113806
+        ],
+        "X": 4,
+        "B": 0,
+        "det": 10,
+        "first_column": [
+          8,
+          0
+        ],
+        "second_column": [
+          4,
+          4
+        ],
+        "X_lift": 114,
+        "B_lift": 11,
+        "result": "odd valuation B; excluded"
+      },
+      {
+        "rhs": [
+          0,
+          25938
+        ],
+        "X": 10,
+        "B": 1,
+        "det": 10,
+        "first_column": [
+          6,
+          9
+        ],
+        "second_column": [
+          4,
+          4
+        ],
+        "result": "unit-square; two ordinary lifts"
+      }
+    ]
+  },
+  {
+    "chart": 0,
+    "r": 10,
+    "A": [
+      4,
+      2
+    ],
+    "C": [
+      7,
+      0
+    ],
+    "D": [
+      8,
+      0
+    ],
+    "roots": [
+      {
+        "rhs": [
+          87868,
+          40623
+        ],
+        "X": 3,
+        "B": 0,
+        "det": 6,
+        "first_column": [
+          2,
+          2
+        ],
+        "second_column": [
+          8,
+          0
+        ],
+        "X_lift": 58,
+        "B_lift": 55,
+        "result": "odd valuation B; excluded"
+      },
+      {
+        "rhs": [
+          0,
+          113806
+        ],
+        "X": 2,
+        "B": 6,
+        "det": 6,
+        "first_column": [
+          10,
+          2
+        ],
+        "second_column": [
+          8,
+          0
+        ],
+        "result": "nonsquare mod p"
+      },
+      {
+        "rhs": [
+          73183,
+          113806
+        ],
+        "X": 2,
+        "B": 3,
+        "det": 6,
+        "first_column": [
+          10,
+          2
+        ],
+        "second_column": [
+          8,
+          0
+        ],
+        "result": "unit-square; two ordinary lifts"
+      },
+      {
+        "rhs": [
+          0,
+          25938
+        ],
+        "X": 1,
+        "B": 5,
+        "det": 6,
+        "first_column": [
+          7,
+          2
+        ],
+        "second_column": [
+          8,
+          0
+        ],
+        "result": "unit-square; two ordinary lifts"
+      }
+    ]
+  },
+  {
+    "chart": 1,
+    "r": 0,
+    "A": [
+      4,
+      7
+    ],
+    "C": [
+      8,
+      8
+    ],
+    "D": [
+      6,
+      6
+    ],
+    "roots": [
+      {
+        "rhs": [
+          87868,
+          40623
+        ],
+        "X": 2,
+        "B": 8,
+        "det": 4,
+        "first_column": [
+          3,
+          6
+        ],
+        "second_column": [
+          6,
+          6
+        ],
+        "result": "nonsquare mod p"
+      },
+      {
+        "rhs": [
+          0,
+          113806
+        ],
+        "X": 2,
+        "B": 4,
+        "det": 4,
+        "first_column": [
+          3,
+          6
+        ],
+        "second_column": [
+          6,
+          6
+        ],
+        "result": "unit-square; two ordinary lifts"
+      },
+      {
+        "rhs": [
+          73183,
+          113806
+        ],
+        "X": 10,
+        "B": 6,
+        "det": 4,
+        "first_column": [
+          10,
+          2
+        ],
+        "second_column": [
+          6,
+          6
+        ],
+        "result": "nonsquare mod p"
+      },
+      {
+        "rhs": [
+          0,
+          25938
+        ],
+        "X": 5,
+        "B": 7,
+        "det": 4,
+        "first_column": [
+          7,
+          10
+        ],
+        "second_column": [
+          6,
+          6
+        ],
+        "result": "nonsquare mod p"
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+[1, 8, 0, 1, 8, 0] trace_empty common [] options 5
+[2, 96, 64, 98, 64, 0] open common [(1, 0, 1, -1)] options 2
+[3, 96, 32, 99, 32, 0] open common [(1, 0, 1, -1)] options 2
+[8, 1, 0, 8, 1, 0] trace_empty common [] options 5
+[8, 8, 0, 8, 8, 0] trace_empty common [] options 5
+[32, 66, 64, 0, 34, 0] open common [(0, 1, 1, 0)] options 2
+[34, 35, 96, 98, 3, 0] open common [(1, -1, 0, -1)] options 2
+[64, 35, 32, 0, 67, 0] open common [(0, 1, 1, 0)] options 2
+[67, 66, 96, 99, 2, 0] open common [(1, -1, 0, -1)] options 2

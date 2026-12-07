@@ -1,0 +1,7 @@
+path [24, 1, 32, 24, 33, 0]
+full content (3, 13, 1) 2 0 4 106 3 Taylor 0
+full content (3, 13, 1) 3 0 1 8 2 Taylor 0
+full content (3, 13, 1) 3 1 1 8 2 Taylor 0
+full content (3, 13, 1) 5 0 1 227 3 Taylor 0
+full content (3, 13, 1) 7 0 1 149 2 Taylor 0
+RHS 4 exact 4

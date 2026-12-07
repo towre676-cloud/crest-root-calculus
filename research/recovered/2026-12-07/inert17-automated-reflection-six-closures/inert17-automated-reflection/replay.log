@@ -1,0 +1,449 @@
+
+>>> /opt/pyvenv/bin/python -u campaign.py 3 2 1
+target (3, 2, 1) support [2, 3, 5, 7] basis 7 paths 15
+ path 1 trace_empty common [] systems None
+ path 2 reflection common [(1, 0, 1, -1)] systems None
+ path 3 reflection common [(1, 0, 1, -1)] systems None
+ path 4 trace_empty common [] systems None
+ path 5 trace_empty common [] systems None
+ path 9 reflection common [(0, 1, 1, 0)] systems None
+ path 10 reflection common [(1, -1, 0, -1)] systems [(1, 7, 7), (2, 14, 14)]
+ path 11 reflection common [(0, 1, 1, 0)] systems None
+ path 12 reflection common [(1, -1, 0, -1)] systems [(1, 7, 7), (2, 14, 14)]
+FINISHED (3, 2, 1) Counter({'rankzero': 6, 'reflection': 6, 'trace_empty': 3}) 0.4599116579997826
+
+>>> /opt/pyvenv/bin/python -u campaign.py 3 2 -2
+target (3, 2, -2) support [2, 3, 5, 7] basis 7 paths 15
+ path 1 trace_empty common [] systems None
+ path 3 trace_empty common [] systems None
+ path 4 trace_empty common [] systems None
+ path 6 reflection common [(0, 1, 1, 0)] systems None
+ path 7 reflection common [(0, 1, 1, 0)] systems None
+ path 9 reflection common [(1, 0, 1, -1)] systems None
+ path 10 reflection common [(1, -1, 0, -1)] systems [(7, 1, -14), (14, 2, -7)]
+ path 11 reflection common [(1, 0, 1, -1)] systems None
+ path 12 reflection common [(1, -1, 0, -1)] systems [(7, 1, -14), (14, 2, -7)]
+FINISHED (3, 2, -2) Counter({'rankzero': 6, 'reflection': 6, 'trace_empty': 3}) 0.4627092650002851
+
+>>> /opt/pyvenv/bin/python -u campaign.py 5 2 -2
+target (5, 2, -2) support [2, 3, 5, 7] basis 7 paths 15
+ path 1 trace_empty common [] systems None
+ path 2 reflection common [(0, 1, 1, 0)] systems None
+ path 3 reflection common [(0, 1, 1, 0)] systems None
+ path 4 trace_empty common [] systems None
+ path 5 trace_empty common [] systems None
+ path 9 reflection common [(1, 0, 1, -1)] systems None
+ path 10 reflection common [(1, -1, 0, -1)] systems [(7, 1, -7), (14, 2, -14)]
+ path 11 reflection common [(1, 0, 1, -1)] systems None
+ path 12 reflection common [(1, -1, 0, -1)] systems [(7, 1, -7), (14, 2, -14)]
+FINISHED (5, 2, -2) Counter({'rankzero': 6, 'reflection': 6, 'trace_empty': 3}) 0.46264612200002375
+
+>>> /opt/pyvenv/bin/python -u campaign.py 3 13 1
+target (3, 13, 1) support [2, 3, 5, 7, 13] basis 8 paths 12
+ path 1 trace_empty common [] systems None
+ path 2 open common [] systems None
+ path 3 trace_empty common [] systems None
+ path 4 trace_empty common [] systems None
+ path 6 open common [] systems None
+ path 8 open common [] systems None
+FINISHED (3, 13, 1) Counter({'rankzero': 6, 'trace_empty': 3, 'open': 3}) 0.46939720500040494
+
+>>> /opt/pyvenv/bin/python -u campaign.py 5 13 -13
+target (5, 13, -13) support [2, 3, 5, 7, 13] basis 8 paths 12
+ path 1 trace_empty common [] systems None
+ path 2 trace_empty common [] systems None
+ path 3 open common [] systems None
+ path 4 trace_empty common [] systems None
+ path 6 open common [] systems None
+ path 8 open common [] systems None
+FINISHED (5, 13, -13) Counter({'rankzero': 6, 'trace_empty': 3, 'open': 3}) 0.47361747599961745
+
+>>> /opt/pyvenv/bin/python -u campaign.py 7 13 1
+target (7, 13, 1) support [2, 3, 5, 7, 13, 43] basis 10 paths 15
+ path 0 trace_empty common [] systems None
+ path 1 trace_empty common [] systems None
+ path 2 trace_empty common [] systems None
+ path 3 trace_empty common [] systems None
+ path 4 trace_empty common [] systems None
+ path 5 trace_empty common [] systems None
+ path 6 trace_empty common [] systems None
+ path 7 reflection common [(0, 1, 1, 0)] systems None
+ path 8 reflection common [(0, 1, 1, 0)] systems None
+ path 9 reflection common [(1, 0, 1, -1)] systems None
+ path 10 reflection common [(1, -1, 0, -1)] systems [(129, 39, 559), (1677, 3, 43)]
+ path 11 reflection common [(1, 0, 1, -1)] systems None
+ path 12 reflection common [(1, -1, 0, -1)] systems [(129, 39, 559), (1677, 3, 43)]
+ path 13 trace_empty common [] systems None
+ path 14 trace_empty common [] systems None
+FINISHED (7, 13, 1) Counter({'trace_empty': 9, 'reflection': 6}) 1.5496332350003286
+
+>>> /opt/pyvenv/bin/python -u systems.py
+(3, 2, 1) (1, 7, 7) excluded [5, 3, 0]
+(3, 2, 1) (2, 14, 14) witnesses ['1/2'] equivalences [] ranks [1, 1, 1, 1, 1]
+(3, 2, -2) (7, 1, -14) witnesses ['5/3'] equivalences [] ranks [1, 1, 1, 1, 1]
+(3, 2, -2) (14, 2, -7) excluded [2, 8, 0]
+(5, 2, -2) (7, 1, -7) witnesses ['3'] equivalences [{'source_key': (3, 2, 1), 'source_scales': (2, 14, 14), 'k': '3/2', 'inversion': True, 'permutation': (1, 0, 2), 'square_multipliers': ['1/2', '1/2', '1/2']}] ranks [1, 1, 1, 1, 1]
+(5, 2, -2) (14, 2, -14) excluded [5, 3, 0]
+(7, 13, 1) (129, 39, 559) excluded [7, 3, 0]
+(7, 13, 1) (1677, 3, 43) witnesses ['7/19'] equivalences [] ranks [2, 1, 2, 1, 1]
+
+>>> /opt/pyvenv/bin/python -u height_driver.py 3 2 1 both
+rational cover (3, 2, 1) 1 9 open 3
+rational path (3, 4, 2, 1, 4, 0) known [(1, 1)]
+content (3, 2, 1) reflect False 2 0 1 22 3
+content (3, 2, 1) reflect False 3 0 1 8 2
+content (3, 2, 1) reflect False 5 0 1 12 2
+content (3, 2, 1) reflect False 7 0 1 23 2
+content (3, 2, 1) reflect False 7 1 1 23 2
+height (3, 2, 1) False 2 1
+height (3, 2, 1) False 3 1
+height (3, 2, 1) False 4 1
+height (3, 2, 1) False 5 1
+rational path (4, 4, 0, 6, 6, 0) known [(1, 0)]
+content (3, 2, 1) reflect False 2 0 1 22 3
+content (3, 2, 1) reflect False 3 0 1 8 2
+content (3, 2, 1) reflect False 5 0 1 12 2
+content (3, 2, 1) reflect False 7 0 1 23 2
+content (3, 2, 1) reflect False 7 1 1 23 2
+height (3, 2, 1) False 2 1
+height (3, 2, 1) False 3 1
+height (3, 2, 1) False 4 1
+height (3, 2, 1) False 5 1
+rational path (6, 1, 2, 6, 3, 0) known [(0, 1)]
+content (3, 2, 1) reflect False 2 0 1 22 3
+content (3, 2, 1) reflect False 3 0 1 8 2
+content (3, 2, 1) reflect False 5 0 1 12 2
+content (3, 2, 1) reflect False 7 0 1 23 2
+content (3, 2, 1) reflect False 7 1 1 23 2
+height (3, 2, 1) False 2 1
+height (3, 2, 1) False 3 1
+height (3, 2, 1) False 4 1
+height (3, 2, 1) False 5 1
+rational cover (3, 2, 1) 2 6 open 0
+content (3, 2, 1) reflect True 2 0 1 20 4
+content (3, 2, 1) reflect True 3 0 1 5 1
+content (3, 2, 1) reflect True 5 0 1 12 2
+content (3, 2, 1) reflect True 7 0 1 205 5
+content (3, 2, 1) reflect True 7 1 1 205 5
+height (3, 2, 1) True 2 4
+height (3, 2, 1) True 3 4
+height (3, 2, 1) True 4 4
+height (3, 2, 1) True 5 4
+content (3, 2, 1) reflect True 2 0 1 20 4
+content (3, 2, 1) reflect True 3 0 1 5 1
+content (3, 2, 1) reflect True 5 0 1 12 2
+content (3, 2, 1) reflect True 7 0 1 205 5
+content (3, 2, 1) reflect True 7 1 1 205 5
+height (3, 2, 1) True 2 4
+height (3, 2, 1) True 3 4
+height (3, 2, 1) True 4 4
+height (3, 2, 1) True 5 4
+
+>>> /opt/pyvenv/bin/python -u height_driver.py 3 2 -2 both
+rational cover (3, 2, -2) -2 6 open 0
+rational cover (3, 2, -2) -1 9 open 3
+rational path (1, 0, 8, 0, 8, 0) known [(2, 1)]
+content (3, 2, -2) reflect False 2 0 1 24 4
+content (3, 2, -2) reflect False 3 0 1 5 1
+content (3, 2, -2) reflect False 5 0 1 17 3
+content (3, 2, -2) reflect False 7 0 1 23 2
+content (3, 2, -2) reflect False 7 1 1 23 2
+height (3, 2, -2) False 2 1
+height (3, 2, -2) False 3 1
+height (3, 2, -2) False 4 1
+height (3, 2, -2) False 5 1
+rational path (8, 9, 1, 0, 1, 0) known [(1, 2)]
+content (3, 2, -2) reflect False 2 0 1 24 4
+content (3, 2, -2) reflect False 3 0 1 5 1
+content (3, 2, -2) reflect False 5 0 1 17 3
+content (3, 2, -2) reflect False 7 0 1 23 2
+content (3, 2, -2) reflect False 7 1 1 23 2
+height (3, 2, -2) False 2 1
+height (3, 2, -2) False 3 1
+height (3, 2, -2) False 4 1
+height (3, 2, -2) False 5 1
+rational path (8, 9, 8, 0, 8, 0) known [(-1, 1)]
+content (3, 2, -2) reflect False 2 0 1 24 4
+content (3, 2, -2) reflect False 3 0 1 5 1
+content (3, 2, -2) reflect False 5 0 1 17 3
+content (3, 2, -2) reflect False 7 0 1 23 2
+content (3, 2, -2) reflect False 7 1 1 23 2
+height (3, 2, -2) False 2 1
+height (3, 2, -2) False 3 1
+height (3, 2, -2) False 4 1
+height (3, 2, -2) False 5 1
+content (3, 2, -2) reflect True 2 0 1 14 3
+content (3, 2, -2) reflect True 3 0 1 8 2
+content (3, 2, -2) reflect True 5 0 1 22 3
+content (3, 2, -2) reflect True 7 0 1 205 5
+content (3, 2, -2) reflect True 7 1 1 205 5
+height (3, 2, -2) True 2 4
+height (3, 2, -2) True 3 4
+height (3, 2, -2) True 4 4
+height (3, 2, -2) True 5 4
+content (3, 2, -2) reflect True 2 0 1 14 3
+content (3, 2, -2) reflect True 3 0 1 8 2
+content (3, 2, -2) reflect True 5 0 1 22 3
+content (3, 2, -2) reflect True 7 0 1 205 5
+content (3, 2, -2) reflect True 7 1 1 205 5
+height (3, 2, -2) True 2 4
+height (3, 2, -2) True 3 4
+height (3, 2, -2) True 4 4
+height (3, 2, -2) True 5 4
+
+>>> /opt/pyvenv/bin/python -u height_driver.py 5 2 -2 rational
+rational cover (5, 2, -2) -2 6 open 0
+rational cover (5, 2, -2) -1 9 open 3
+rational path (3, 0, 6, 2, 6, 0) known [(2, 1)]
+content (5, 2, -2) reflect False 2 0 1 26 5
+Taylor fallback (5, 2, -2) 3 0
+Taylor content (5, 2, -2) 3 0 1 14 4
+content (5, 2, -2) reflect False 5 0 1 12 2
+content (5, 2, -2) reflect False 7 0 1 23 2
+content (5, 2, -2) reflect False 7 1 1 23 2
+height (5, 2, -2) False 2 1
+height (5, 2, -2) False 3 1
+height (5, 2, -2) False 4 1
+height (5, 2, -2) False 5 1
+rational path (4, 5, 1, 2, 3, 0) known [(1, 2)]
+content (5, 2, -2) reflect False 2 0 1 26 5
+Taylor fallback (5, 2, -2) 3 0
+Taylor content (5, 2, -2) 3 0 1 14 4
+content (5, 2, -2) reflect False 5 0 1 12 2
+content (5, 2, -2) reflect False 7 0 1 23 2
+content (5, 2, -2) reflect False 7 1 1 23 2
+height (5, 2, -2) False 2 1
+height (5, 2, -2) False 3 1
+height (5, 2, -2) False 4 1
+height (5, 2, -2) False 5 1
+rational path (6, 5, 6, 0, 4, 0) known [(-1, 1)]
+content (5, 2, -2) reflect False 2 0 1 26 5
+Taylor fallback (5, 2, -2) 3 0
+Taylor content (5, 2, -2) 3 0 1 14 4
+content (5, 2, -2) reflect False 5 0 1 12 2
+content (5, 2, -2) reflect False 7 0 1 23 2
+content (5, 2, -2) reflect False 7 1 1 23 2
+height (5, 2, -2) False 2 1
+height (5, 2, -2) False 3 1
+height (5, 2, -2) False 4 1
+height (5, 2, -2) False 5 1
+
+>>> /opt/pyvenv/bin/python -u height_driver.py 3 13 1 rational
+rational cover (3, 13, 1) 1 9 open 3
+rational path (3, 4, 2, 1, 4, 0) known [(1, 1)]
+content (3, 13, 1) reflect False 2 0 1 22 3
+content (3, 13, 1) reflect False 3 0 1 8 2
+content (3, 13, 1) reflect False 3 1 1 8 2
+content (3, 13, 1) reflect False 5 0 1 12 2
+content (3, 13, 1) reflect False 7 0 1 23 2
+height (3, 13, 1) False 2 1
+height (3, 13, 1) False 3 1
+height (3, 13, 1) False 4 1
+height (3, 13, 1) False 5 1
+rational path (4, 4, 0, 6, 6, 0) known [(1, 0)]
+content (3, 13, 1) reflect False 2 0 1 22 3
+content (3, 13, 1) reflect False 3 0 1 8 2
+content (3, 13, 1) reflect False 3 1 1 8 2
+content (3, 13, 1) reflect False 5 0 1 12 2
+content (3, 13, 1) reflect False 7 0 1 23 2
+height (3, 13, 1) False 2 1
+height (3, 13, 1) False 3 1
+height (3, 13, 1) False 4 1
+height (3, 13, 1) False 5 1
+rational path (6, 1, 2, 6, 3, 0) known [(0, 1)]
+content (3, 13, 1) reflect False 2 0 1 22 3
+content (3, 13, 1) reflect False 3 0 1 8 2
+content (3, 13, 1) reflect False 3 1 1 8 2
+content (3, 13, 1) reflect False 5 0 1 12 2
+content (3, 13, 1) reflect False 7 0 1 23 2
+height (3, 13, 1) False 2 1
+height (3, 13, 1) False 3 1
+height (3, 13, 1) False 4 1
+height (3, 13, 1) False 5 1
+rational cover (3, 13, 1) 13 6 open 0
+
+>>> /opt/pyvenv/bin/python -u height_driver.py 5 13 -13 rational
+rational cover (5, 13, -13) -13 6 open 0
+rational cover (5, 13, -13) -1 9 open 3
+rational path (3, 0, 6, 2, 6, 0) known [(2, 1)]
+content (5, 13, -13) reflect False 2 0 1 24 4
+Taylor fallback (5, 13, -13) 3 0
+Taylor content (5, 13, -13) 3 0 1 14 4
+Taylor fallback (5, 13, -13) 3 1
+Taylor content (5, 13, -13) 3 1 1 14 4
+content (5, 13, -13) reflect False 5 0 1 12 2
+content (5, 13, -13) reflect False 7 0 1 23 2
+content (5, 13, -13) reflect False 13 0 1 28 2
+height (5, 13, -13) False 2 1
+height (5, 13, -13) False 3 1
+height (5, 13, -13) False 4 1
+height (5, 13, -13) False 5 1
+rational path (4, 5, 1, 2, 3, 0) known [(1, 2)]
+content (5, 13, -13) reflect False 2 0 1 24 4
+Taylor fallback (5, 13, -13) 3 0
+Taylor content (5, 13, -13) 3 0 1 14 4
+Taylor fallback (5, 13, -13) 3 1
+Taylor content (5, 13, -13) 3 1 1 14 4
+content (5, 13, -13) reflect False 5 0 1 12 2
+content (5, 13, -13) reflect False 7 0 1 23 2
+content (5, 13, -13) reflect False 13 0 1 28 2
+height (5, 13, -13) False 2 1
+height (5, 13, -13) False 3 1
+height (5, 13, -13) False 4 1
+height (5, 13, -13) False 5 1
+rational path (6, 5, 6, 0, 4, 0) known [(-1, 1)]
+content (5, 13, -13) reflect False 2 0 1 24 4
+Taylor fallback (5, 13, -13) 3 0
+Taylor content (5, 13, -13) 3 0 1 14 4
+Taylor fallback (5, 13, -13) 3 1
+Taylor content (5, 13, -13) 3 1 1 14 4
+content (5, 13, -13) reflect False 5 0 1 12 2
+content (5, 13, -13) reflect False 7 0 1 23 2
+content (5, 13, -13) reflect False 13 0 1 28 2
+height (5, 13, -13) False 2 1
+height (5, 13, -13) False 3 1
+height (5, 13, -13) False 4 1
+height (5, 13, -13) False 5 1
+
+>>> /opt/pyvenv/bin/python -u height_driver.py 7 13 1 both
+rational cover (7, 13, 1) 1 9 open 3
+rational path (7, 16, 6, 1, 16, 0) known [(1, 1)]
+content (7, 13, 1) reflect False 2 0 1 26 5
+content (7, 13, 1) reflect False 3 0 1 8 2
+content (7, 13, 1) reflect False 3 1 1 8 2
+content (7, 13, 1) reflect False 5 0 1 12 2
+content (7, 13, 1) reflect False 7 0 1 16 2
+content (7, 13, 1) reflect False 13 0 1 28 2
+content (7, 13, 1) reflect False 43 0 1 131 2
+content (7, 13, 1) reflect False 43 1 1 131 2
+height (7, 13, 1) False 2 1
+height (7, 13, 1) False 3 1
+height (7, 13, 1) False 4 1
+height (7, 13, 1) False 5 1
+rational path (16, 16, 0, 22, 22, 0) known [(1, 0)]
+content (7, 13, 1) reflect False 2 0 1 26 5
+content (7, 13, 1) reflect False 3 0 1 8 2
+content (7, 13, 1) reflect False 3 1 1 8 2
+content (7, 13, 1) reflect False 5 0 1 12 2
+content (7, 13, 1) reflect False 7 0 1 16 2
+content (7, 13, 1) reflect False 13 0 1 28 2
+content (7, 13, 1) reflect False 43 0 1 131 2
+content (7, 13, 1) reflect False 43 1 1 131 2
+height (7, 13, 1) False 2 1
+height (7, 13, 1) False 3 1
+height (7, 13, 1) False 4 1
+height (7, 13, 1) False 5 1
+rational path (22, 1, 6, 22, 7, 0) known [(0, 1)]
+content (7, 13, 1) reflect False 2 0 1 26 5
+content (7, 13, 1) reflect False 3 0 1 8 2
+content (7, 13, 1) reflect False 3 1 1 8 2
+content (7, 13, 1) reflect False 5 0 1 12 2
+content (7, 13, 1) reflect False 7 0 1 16 2
+content (7, 13, 1) reflect False 13 0 1 28 2
+content (7, 13, 1) reflect False 43 0 1 131 2
+content (7, 13, 1) reflect False 43 1 1 131 2
+height (7, 13, 1) False 2 1
+height (7, 13, 1) False 3 1
+height (7, 13, 1) False 4 1
+height (7, 13, 1) False 5 1
+rational cover (7, 13, 1) 13 6 open 0
+content (7, 13, 1) reflect True 2 0 1 34 4
+content (7, 13, 1) reflect True 3 0 1 8 2
+content (7, 13, 1) reflect True 3 1 1 8 2
+content (7, 13, 1) reflect True 5 0 1 7 1
+content (7, 13, 1) reflect True 7 0 1 16 2
+content (7, 13, 1) reflect True 13 0 1 1107 3
+content (7, 13, 1) reflect True 43 0 1 39949 5
+content (7, 13, 1) reflect True 43 1 1 39949 5
+height (7, 13, 1) True 2 4
+height (7, 13, 1) True 3 4
+height (7, 13, 1) True 4 4
+height (7, 13, 1) True 5 4
+content (7, 13, 1) reflect True 2 0 1 34 4
+content (7, 13, 1) reflect True 3 0 1 8 2
+content (7, 13, 1) reflect True 3 1 1 8 2
+content (7, 13, 1) reflect True 5 0 1 7 1
+content (7, 13, 1) reflect True 7 0 1 16 2
+content (7, 13, 1) reflect True 13 0 1 1107 3
+rational cover (7, 13, 1) 1 9 open 3
+rational path (7, 16, 6, 1, 16, 0) known [(1, 1)]
+content (7, 13, 1) reflect False 2 0 1 26 5
+content (7, 13, 1) reflect False 3 0 1 8 2
+content (7, 13, 1) reflect False 3 1 1 8 2
+content (7, 13, 1) reflect False 5 0 1 12 2
+content (7, 13, 1) reflect False 7 0 1 16 2
+content (7, 13, 1) reflect False 13 0 1 28 2
+content (7, 13, 1) reflect False 43 0 1 131 2
+content (7, 13, 1) reflect False 43 1 1 131 2
+height (7, 13, 1) False 2 1
+height (7, 13, 1) False 3 1
+height (7, 13, 1) False 4 1
+height (7, 13, 1) False 5 1
+rational path (16, 16, 0, 22, 22, 0) known [(1, 0)]
+content (7, 13, 1) reflect False 2 0 1 26 5
+content (7, 13, 1) reflect False 3 0 1 8 2
+content (7, 13, 1) reflect False 3 1 1 8 2
+content (7, 13, 1) reflect False 5 0 1 12 2
+content (7, 13, 1) reflect False 7 0 1 16 2
+content (7, 13, 1) reflect False 13 0 1 28 2
+content (7, 13, 1) reflect False 43 0 1 131 2
+content (7, 13, 1) reflect False 43 1 1 131 2
+height (7, 13, 1) False 2 1
+height (7, 13, 1) False 3 1
+height (7, 13, 1) False 4 1
+height (7, 13, 1) False 5 1
+rational path (22, 1, 6, 22, 7, 0) known [(0, 1)]
+content (7, 13, 1) reflect False 2 0 1 26 5
+content (7, 13, 1) reflect False 3 0 1 8 2
+content (7, 13, 1) reflect False 3 1 1 8 2
+content (7, 13, 1) reflect False 5 0 1 12 2
+content (7, 13, 1) reflect False 7 0 1 16 2
+content (7, 13, 1) reflect False 13 0 1 28 2
+content (7, 13, 1) reflect False 43 0 1 131 2
+content (7, 13, 1) reflect False 43 1 1 131 2
+height (7, 13, 1) False 2 1
+height (7, 13, 1) False 3 1
+height (7, 13, 1) False 4 1
+height (7, 13, 1) False 5 1
+rational cover (7, 13, 1) 13 6 open 0
+content (7, 13, 1) reflect True 2 0 1 34 4
+content (7, 13, 1) reflect True 3 0 1 8 2
+content (7, 13, 1) reflect True 3 1 1 8 2
+content (7, 13, 1) reflect True 5 0 1 7 1
+content (7, 13, 1) reflect True 7 0 1 16 2
+content (7, 13, 1) reflect True 13 0 1 1107 3
+content (7, 13, 1) reflect True 43 0 1 39949 5
+content (7, 13, 1) reflect True 43 1 1 39949 5
+height (7, 13, 1) True 2 4
+height (7, 13, 1) True 3 4
+height (7, 13, 1) True 4 4
+height (7, 13, 1) True 5 4
+transport local upper sets from reflected path (7, 13, 1)
+height (7, 13, 1) True 2 4
+height (7, 13, 1) True 3 4
+height (7, 13, 1) True 4 4
+height (7, 13, 1) True 5 4
+[3, 2, 1] prime 83 active [1, 2] excluded [(0, 16), (0, 105)]
+(3, 2, 1) MW True remaining [1, 2]
+[3, 2, -2] prime 41 active [0, 2] excluded [(0, 20), (0, 101)]
+(3, 2, -2) MW True remaining [1, 2]
+[7, 13, 1] prime 127 active [3, 4] excluded [(0, 16), (0, 105)]
+(7, 13, 1) MW True remaining [0, 3]
+normalized (3, 2, 1) 24 exact points; t 1/2
+normalized (3, 2, -2) 24 exact points; t 5/3
+normalized (5, 2, -2) 24 exact points; t 3
+normalized (7, 13, 1) 24 exact points; t 7/19
+transfer 60 [-2, 0, 1] 24 denominator 17640
+transfer 89 [-2, 0, 1] 24 denominator 17640
+transfer 60 [25, 0, 2, 0, 1] 24 denominator 17640
+transfer 89 [25, 0, 2, 0, 1] 24 denominator 17640
+transfer 127 [25, 0, 2, 0, 1] 24 denominator 17640
+transfer 18 [-13, 0, 1] 24 denominator 363439440
+TRANSFER PASS; 1007/1248 with passes IV-V
+{'key': (3, 2, 1), 'paths': {'rankzero': 6, 'trace_empty': 3, 'reflection': 6}, 'rational_complete': True, 'status': 'complete_by_sieve', 'terminal_primes': [83], 'new_source_rows': 0}
+{'key': (3, 2, -2), 'paths': {'rankzero': 6, 'trace_empty': 3, 'reflection': 6}, 'rational_complete': True, 'status': 'complete_by_sieve', 'terminal_primes': [41], 'new_source_rows': 0}
+{'key': (5, 2, -2), 'paths': {'rankzero': 6, 'trace_empty': 3, 'reflection': 6}, 'rational_complete': True, 'status': 'complete_by_transport', 'terminal_primes': [], 'new_source_rows': 5}
+{'key': (3, 13, 1), 'paths': {'rankzero': 6, 'trace_empty': 3, 'open': 3}, 'rational_complete': True, 'status': 'open_nonrational', 'terminal_primes': [], 'new_source_rows': 0}
+{'key': (5, 13, -13), 'paths': {'rankzero': 6, 'trace_empty': 3, 'open': 3}, 'rational_complete': True, 'status': 'open_nonrational', 'terminal_primes': [], 'new_source_rows': 0}
+{'key': (7, 13, 1), 'paths': {'trace_empty': 9, 'reflection': 6}, 'rational_complete': True, 'status': 'complete_by_sieve', 'terminal_primes': [127], 'new_source_rows': 1}
+VERIFIED CAMPAIGN SUMMARY: 1007/1248, six new source rows; two normalized targets remain open.
