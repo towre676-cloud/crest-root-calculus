@@ -1,0 +1,5692 @@
+{
+  "modulus": 840,
+  "phi": 192,
+  "family_order": [
+    "q5,A=+p",
+    "q5,A=-p",
+    "q9,A=+p",
+    "q9,A=-p"
+  ],
+  "rational_2Selmer_condition": "for p prime coprime 840, Selmer dimension depends only on p mod8 and Legendre(p/3),(p/5),(p/7)",
+  "counts_complete_by_number": {
+    "0": 102,
+    "2": 72,
+    "4": 18
+  },
+  "counts_complete_by_family": [
+    60,
+    48,
+    48,
+    60
+  ],
+  "signature_count": 32,
+  "number_of_residue_classes_all_four": 18,
+  "rows": [
+    {
+      "residue": 1,
+      "prime_witnesses": [
+        2521,
+        3361
+      ],
+      "signature": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 11,
+      "prime_witnesses": [
+        11,
+        2531
+      ],
+      "signature": [
+        3,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 13,
+      "prime_witnesses": [
+        13,
+        853
+      ],
+      "signature": [
+        5,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 17,
+      "prime_witnesses": [
+        17,
+        857
+      ],
+      "signature": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 19,
+      "prime_witnesses": [
+        19,
+        859
+      ],
+      "signature": [
+        3,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 23,
+      "prime_witnesses": [
+        23,
+        863
+      ],
+      "signature": [
+        7,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 29,
+      "prime_witnesses": [
+        29,
+        1709
+      ],
+      "signature": [
+        5,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 31,
+      "prime_witnesses": [
+        31,
+        2551
+      ],
+      "signature": [
+        7,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 37,
+      "prime_witnesses": [
+        37,
+        877
+      ],
+      "signature": [
+        5,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 41,
+      "prime_witnesses": [
+        41,
+        881
+      ],
+      "signature": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        4,
+        4,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 43,
+      "prime_witnesses": [
+        43,
+        883
+      ],
+      "signature": [
+        3,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 47,
+      "prime_witnesses": [
+        47,
+        887
+      ],
+      "signature": [
+        7,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 53,
+      "prime_witnesses": [
+        53,
+        1733
+      ],
+      "signature": [
+        5,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 59,
+      "prime_witnesses": [
+        59,
+        2579
+      ],
+      "signature": [
+        3,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 61,
+      "prime_witnesses": [
+        61,
+        1741
+      ],
+      "signature": [
+        5,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 67,
+      "prime_witnesses": [
+        67,
+        907
+      ],
+      "signature": [
+        3,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 71,
+      "prime_witnesses": [
+        71,
+        911
+      ],
+      "signature": [
+        7,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 73,
+      "prime_witnesses": [
+        73,
+        1753
+      ],
+      "signature": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        4,
+        2,
+        2,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 79,
+      "prime_witnesses": [
+        79,
+        919
+      ],
+      "signature": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 83,
+      "prime_witnesses": [
+        83,
+        4283
+      ],
+      "signature": [
+        3,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 89,
+      "prime_witnesses": [
+        89,
+        929
+      ],
+      "signature": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        4,
+        4,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 97,
+      "prime_witnesses": [
+        97,
+        937
+      ],
+      "signature": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        4,
+        2,
+        2,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 101,
+      "prime_witnesses": [
+        101,
+        941
+      ],
+      "signature": [
+        5,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 103,
+      "prime_witnesses": [
+        103,
+        1783
+      ],
+      "signature": [
+        7,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 107,
+      "prime_witnesses": [
+        107,
+        947
+      ],
+      "signature": [
+        3,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 109,
+      "prime_witnesses": [
+        109,
+        1789
+      ],
+      "signature": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 113,
+      "prime_witnesses": [
+        113,
+        953
+      ],
+      "signature": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 121,
+      "prime_witnesses": [
+        1801,
+        6841
+      ],
+      "signature": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 127,
+      "prime_witnesses": [
+        127,
+        967
+      ],
+      "signature": [
+        7,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 131,
+      "prime_witnesses": [
+        131,
+        971
+      ],
+      "signature": [
+        3,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 137,
+      "prime_witnesses": [
+        137,
+        977
+      ],
+      "signature": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 139,
+      "prime_witnesses": [
+        139,
+        2659
+      ],
+      "signature": [
+        3,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 143,
+      "prime_witnesses": [
+        983,
+        1823
+      ],
+      "signature": [
+        7,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 149,
+      "prime_witnesses": [
+        149,
+        4349
+      ],
+      "signature": [
+        5,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 151,
+      "prime_witnesses": [
+        151,
+        991
+      ],
+      "signature": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 157,
+      "prime_witnesses": [
+        157,
+        997
+      ],
+      "signature": [
+        5,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 163,
+      "prime_witnesses": [
+        163,
+        2683
+      ],
+      "signature": [
+        3,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 167,
+      "prime_witnesses": [
+        167,
+        1847
+      ],
+      "signature": [
+        7,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 169,
+      "prime_witnesses": [
+        1009,
+        2689
+      ],
+      "signature": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 173,
+      "prime_witnesses": [
+        173,
+        1013
+      ],
+      "signature": [
+        5,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 179,
+      "prime_witnesses": [
+        179,
+        1019
+      ],
+      "signature": [
+        3,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 181,
+      "prime_witnesses": [
+        181,
+        1021
+      ],
+      "signature": [
+        5,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 187,
+      "prime_witnesses": [
+        1867,
+        2707
+      ],
+      "signature": [
+        3,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 191,
+      "prime_witnesses": [
+        191,
+        1031
+      ],
+      "signature": [
+        7,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 193,
+      "prime_witnesses": [
+        193,
+        1033
+      ],
+      "signature": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 197,
+      "prime_witnesses": [
+        197,
+        1877
+      ],
+      "signature": [
+        5,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 199,
+      "prime_witnesses": [
+        199,
+        1039
+      ],
+      "signature": [
+        7,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 209,
+      "prime_witnesses": [
+        1049,
+        1889
+      ],
+      "signature": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        4,
+        4,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 211,
+      "prime_witnesses": [
+        211,
+        1051
+      ],
+      "signature": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 221,
+      "prime_witnesses": [
+        1061,
+        1901
+      ],
+      "signature": [
+        5,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 223,
+      "prime_witnesses": [
+        223,
+        1063
+      ],
+      "signature": [
+        7,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 227,
+      "prime_witnesses": [
+        227,
+        1907
+      ],
+      "signature": [
+        3,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 229,
+      "prime_witnesses": [
+        229,
+        1069
+      ],
+      "signature": [
+        5,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 233,
+      "prime_witnesses": [
+        233,
+        1913
+      ],
+      "signature": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 239,
+      "prime_witnesses": [
+        239,
+        5279
+      ],
+      "signature": [
+        7,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 241,
+      "prime_witnesses": [
+        241,
+        4441
+      ],
+      "signature": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 247,
+      "prime_witnesses": [
+        1087,
+        2767
+      ],
+      "signature": [
+        7,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 251,
+      "prime_witnesses": [
+        251,
+        1091
+      ],
+      "signature": [
+        3,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 253,
+      "prime_witnesses": [
+        1093,
+        1933
+      ],
+      "signature": [
+        5,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 257,
+      "prime_witnesses": [
+        257,
+        1097
+      ],
+      "signature": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 263,
+      "prime_witnesses": [
+        263,
+        1103
+      ],
+      "signature": [
+        7,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 269,
+      "prime_witnesses": [
+        269,
+        1109
+      ],
+      "signature": [
+        5,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 271,
+      "prime_witnesses": [
+        271,
+        1951
+      ],
+      "signature": [
+        7,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 277,
+      "prime_witnesses": [
+        277,
+        1117
+      ],
+      "signature": [
+        5,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 281,
+      "prime_witnesses": [
+        281,
+        2801
+      ],
+      "signature": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 283,
+      "prime_witnesses": [
+        283,
+        1123
+      ],
+      "signature": [
+        3,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 289,
+      "prime_witnesses": [
+        1129,
+        8689
+      ],
+      "signature": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 293,
+      "prime_witnesses": [
+        293,
+        1973
+      ],
+      "signature": [
+        5,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 299,
+      "prime_witnesses": [
+        1979,
+        2819
+      ],
+      "signature": [
+        3,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 307,
+      "prime_witnesses": [
+        307,
+        1987
+      ],
+      "signature": [
+        3,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 311,
+      "prime_witnesses": [
+        311,
+        1151
+      ],
+      "signature": [
+        7,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 313,
+      "prime_witnesses": [
+        313,
+        1153
+      ],
+      "signature": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        4,
+        2,
+        2,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 317,
+      "prime_witnesses": [
+        317,
+        1997
+      ],
+      "signature": [
+        5,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 319,
+      "prime_witnesses": [
+        1999,
+        4519
+      ],
+      "signature": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 323,
+      "prime_witnesses": [
+        1163,
+        2003
+      ],
+      "signature": [
+        3,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 331,
+      "prime_witnesses": [
+        331,
+        1171
+      ],
+      "signature": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 337,
+      "prime_witnesses": [
+        337,
+        2017
+      ],
+      "signature": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 341,
+      "prime_witnesses": [
+        1181,
+        2861
+      ],
+      "signature": [
+        5,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 347,
+      "prime_witnesses": [
+        347,
+        1187
+      ],
+      "signature": [
+        3,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 349,
+      "prime_witnesses": [
+        349,
+        2029
+      ],
+      "signature": [
+        5,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 353,
+      "prime_witnesses": [
+        353,
+        1193
+      ],
+      "signature": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 359,
+      "prime_witnesses": [
+        359,
+        2039
+      ],
+      "signature": [
+        7,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 361,
+      "prime_witnesses": [
+        1201,
+        4561
+      ],
+      "signature": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 367,
+      "prime_witnesses": [
+        367,
+        2887
+      ],
+      "signature": [
+        7,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 373,
+      "prime_witnesses": [
+        373,
+        1213
+      ],
+      "signature": [
+        5,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 377,
+      "prime_witnesses": [
+        1217,
+        2897
+      ],
+      "signature": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 379,
+      "prime_witnesses": [
+        379,
+        3739
+      ],
+      "signature": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 383,
+      "prime_witnesses": [
+        383,
+        1223
+      ],
+      "signature": [
+        7,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 389,
+      "prime_witnesses": [
+        389,
+        1229
+      ],
+      "signature": [
+        5,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 391,
+      "prime_witnesses": [
+        1231,
+        4591
+      ],
+      "signature": [
+        7,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 397,
+      "prime_witnesses": [
+        397,
+        1237
+      ],
+      "signature": [
+        5,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 401,
+      "prime_witnesses": [
+        401,
+        2081
+      ],
+      "signature": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 403,
+      "prime_witnesses": [
+        2083,
+        4603
+      ],
+      "signature": [
+        3,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 407,
+      "prime_witnesses": [
+        2087,
+        2927
+      ],
+      "signature": [
+        7,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 409,
+      "prime_witnesses": [
+        409,
+        1249
+      ],
+      "signature": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 419,
+      "prime_witnesses": [
+        419,
+        1259
+      ],
+      "signature": [
+        3,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 421,
+      "prime_witnesses": [
+        421,
+        4621
+      ],
+      "signature": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 431,
+      "prime_witnesses": [
+        431,
+        2111
+      ],
+      "signature": [
+        7,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 433,
+      "prime_witnesses": [
+        433,
+        2113
+      ],
+      "signature": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        4,
+        2,
+        2,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 437,
+      "prime_witnesses": [
+        1277,
+        2957
+      ],
+      "signature": [
+        5,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 439,
+      "prime_witnesses": [
+        439,
+        1279
+      ],
+      "signature": [
+        7,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 443,
+      "prime_witnesses": [
+        443,
+        1283
+      ],
+      "signature": [
+        3,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 449,
+      "prime_witnesses": [
+        449,
+        1289
+      ],
+      "signature": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 451,
+      "prime_witnesses": [
+        1291,
+        2131
+      ],
+      "signature": [
+        3,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 457,
+      "prime_witnesses": [
+        457,
+        1297
+      ],
+      "signature": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 461,
+      "prime_witnesses": [
+        461,
+        1301
+      ],
+      "signature": [
+        5,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 463,
+      "prime_witnesses": [
+        463,
+        1303
+      ],
+      "signature": [
+        7,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 467,
+      "prime_witnesses": [
+        467,
+        1307
+      ],
+      "signature": [
+        3,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 473,
+      "prime_witnesses": [
+        2153,
+        3833
+      ],
+      "signature": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 479,
+      "prime_witnesses": [
+        479,
+        1319
+      ],
+      "signature": [
+        7,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 481,
+      "prime_witnesses": [
+        1321,
+        2161
+      ],
+      "signature": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 487,
+      "prime_witnesses": [
+        487,
+        1327
+      ],
+      "signature": [
+        7,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 491,
+      "prime_witnesses": [
+        491,
+        3011
+      ],
+      "signature": [
+        3,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 493,
+      "prime_witnesses": [
+        3853,
+        6373
+      ],
+      "signature": [
+        5,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 499,
+      "prime_witnesses": [
+        499,
+        2179
+      ],
+      "signature": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 503,
+      "prime_witnesses": [
+        503,
+        3023
+      ],
+      "signature": [
+        7,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 509,
+      "prime_witnesses": [
+        509,
+        6389
+      ],
+      "signature": [
+        5,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 517,
+      "prime_witnesses": [
+        3037,
+        3877
+      ],
+      "signature": [
+        5,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 521,
+      "prime_witnesses": [
+        521,
+        1361
+      ],
+      "signature": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        4,
+        4,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 523,
+      "prime_witnesses": [
+        523,
+        2203
+      ],
+      "signature": [
+        3,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 527,
+      "prime_witnesses": [
+        1367,
+        2207
+      ],
+      "signature": [
+        7,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 529,
+      "prime_witnesses": [
+        3049,
+        3889
+      ],
+      "signature": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 533,
+      "prime_witnesses": [
+        1373,
+        2213
+      ],
+      "signature": [
+        5,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 541,
+      "prime_witnesses": [
+        541,
+        1381
+      ],
+      "signature": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 547,
+      "prime_witnesses": [
+        547,
+        3067
+      ],
+      "signature": [
+        3,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 551,
+      "prime_witnesses": [
+        3911,
+        4751
+      ],
+      "signature": [
+        7,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 557,
+      "prime_witnesses": [
+        557,
+        2237
+      ],
+      "signature": [
+        5,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 559,
+      "prime_witnesses": [
+        1399,
+        2239
+      ],
+      "signature": [
+        7,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 563,
+      "prime_witnesses": [
+        563,
+        2243
+      ],
+      "signature": [
+        3,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 569,
+      "prime_witnesses": [
+        569,
+        1409
+      ],
+      "signature": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 571,
+      "prime_witnesses": [
+        571,
+        2251
+      ],
+      "signature": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 577,
+      "prime_witnesses": [
+        577,
+        7297
+      ],
+      "signature": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        4,
+        2,
+        2,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 583,
+      "prime_witnesses": [
+        1423,
+        3943
+      ],
+      "signature": [
+        7,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 587,
+      "prime_witnesses": [
+        587,
+        1427
+      ],
+      "signature": [
+        3,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 589,
+      "prime_witnesses": [
+        1429,
+        2269
+      ],
+      "signature": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 593,
+      "prime_witnesses": [
+        593,
+        1433
+      ],
+      "signature": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 599,
+      "prime_witnesses": [
+        599,
+        1439
+      ],
+      "signature": [
+        7,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 601,
+      "prime_witnesses": [
+        601,
+        2281
+      ],
+      "signature": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 607,
+      "prime_witnesses": [
+        607,
+        1447
+      ],
+      "signature": [
+        7,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 611,
+      "prime_witnesses": [
+        1451,
+        5651
+      ],
+      "signature": [
+        3,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 613,
+      "prime_witnesses": [
+        613,
+        1453
+      ],
+      "signature": [
+        5,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 617,
+      "prime_witnesses": [
+        617,
+        2297
+      ],
+      "signature": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 619,
+      "prime_witnesses": [
+        619,
+        1459
+      ],
+      "signature": [
+        3,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 629,
+      "prime_witnesses": [
+        2309,
+        3989
+      ],
+      "signature": [
+        5,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 631,
+      "prime_witnesses": [
+        631,
+        1471
+      ],
+      "signature": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 641,
+      "prime_witnesses": [
+        641,
+        1481
+      ],
+      "signature": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 643,
+      "prime_witnesses": [
+        643,
+        1483
+      ],
+      "signature": [
+        3,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 647,
+      "prime_witnesses": [
+        647,
+        1487
+      ],
+      "signature": [
+        7,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 649,
+      "prime_witnesses": [
+        1489,
+        3169
+      ],
+      "signature": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 653,
+      "prime_witnesses": [
+        653,
+        1493
+      ],
+      "signature": [
+        5,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 659,
+      "prime_witnesses": [
+        659,
+        1499
+      ],
+      "signature": [
+        3,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 661,
+      "prime_witnesses": [
+        661,
+        2341
+      ],
+      "signature": [
+        5,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 667,
+      "prime_witnesses": [
+        2347,
+        3187
+      ],
+      "signature": [
+        3,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 671,
+      "prime_witnesses": [
+        1511,
+        2351
+      ],
+      "signature": [
+        7,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 673,
+      "prime_witnesses": [
+        673,
+        6553
+      ],
+      "signature": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 677,
+      "prime_witnesses": [
+        677,
+        2357
+      ],
+      "signature": [
+        5,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 683,
+      "prime_witnesses": [
+        683,
+        1523
+      ],
+      "signature": [
+        3,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 689,
+      "prime_witnesses": [
+        3209,
+        4049
+      ],
+      "signature": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        4,
+        4,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 691,
+      "prime_witnesses": [
+        691,
+        1531
+      ],
+      "signature": [
+        3,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 697,
+      "prime_witnesses": [
+        2377,
+        3217
+      ],
+      "signature": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 701,
+      "prime_witnesses": [
+        701,
+        2381
+      ],
+      "signature": [
+        5,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 703,
+      "prime_witnesses": [
+        1543,
+        2383
+      ],
+      "signature": [
+        7,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 709,
+      "prime_witnesses": [
+        709,
+        1549
+      ],
+      "signature": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 713,
+      "prime_witnesses": [
+        1553,
+        2393
+      ],
+      "signature": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 719,
+      "prime_witnesses": [
+        719,
+        1559
+      ],
+      "signature": [
+        7,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 727,
+      "prime_witnesses": [
+        727,
+        1567
+      ],
+      "signature": [
+        7,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 731,
+      "prime_witnesses": [
+        1571,
+        2411
+      ],
+      "signature": [
+        3,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 733,
+      "prime_witnesses": [
+        733,
+        3253
+      ],
+      "signature": [
+        5,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 737,
+      "prime_witnesses": [
+        2417,
+        3257
+      ],
+      "signature": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 739,
+      "prime_witnesses": [
+        739,
+        1579
+      ],
+      "signature": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 743,
+      "prime_witnesses": [
+        743,
+        1583
+      ],
+      "signature": [
+        7,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 751,
+      "prime_witnesses": [
+        751,
+        3271
+      ],
+      "signature": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 757,
+      "prime_witnesses": [
+        757,
+        1597
+      ],
+      "signature": [
+        5,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 761,
+      "prime_witnesses": [
+        761,
+        1601
+      ],
+      "signature": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        4,
+        4,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 767,
+      "prime_witnesses": [
+        1607,
+        2447
+      ],
+      "signature": [
+        7,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 769,
+      "prime_witnesses": [
+        769,
+        1609
+      ],
+      "signature": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 773,
+      "prime_witnesses": [
+        773,
+        1613
+      ],
+      "signature": [
+        5,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 779,
+      "prime_witnesses": [
+        1619,
+        2459
+      ],
+      "signature": [
+        3,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 781,
+      "prime_witnesses": [
+        1621,
+        3301
+      ],
+      "signature": [
+        5,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 787,
+      "prime_witnesses": [
+        787,
+        1627
+      ],
+      "signature": [
+        3,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 793,
+      "prime_witnesses": [
+        2473,
+        3313
+      ],
+      "signature": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 797,
+      "prime_witnesses": [
+        797,
+        1637
+      ],
+      "signature": [
+        5,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 799,
+      "prime_witnesses": [
+        3319,
+        4159
+      ],
+      "signature": [
+        7,
+        1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 803,
+      "prime_witnesses": [
+        3323,
+        5003
+      ],
+      "signature": [
+        3,
+        -1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 809,
+      "prime_witnesses": [
+        809,
+        3329
+      ],
+      "signature": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 811,
+      "prime_witnesses": [
+        811,
+        3331
+      ],
+      "signature": [
+        3,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 817,
+      "prime_witnesses": [
+        1657,
+        4177
+      ],
+      "signature": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "selmer_dimensions": [
+        4,
+        2,
+        2,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 821,
+      "prime_witnesses": [
+        821,
+        5021
+      ],
+      "signature": [
+        5,
+        -1,
+        1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 823,
+      "prime_witnesses": [
+        823,
+        1663
+      ],
+      "signature": [
+        7,
+        1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "number_of_complete_curves": 4
+    },
+    {
+      "residue": 827,
+      "prime_witnesses": [
+        827,
+        1667
+      ],
+      "signature": [
+        3,
+        -1,
+        -1,
+        1
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    },
+    {
+      "residue": 829,
+      "prime_witnesses": [
+        829,
+        1669
+      ],
+      "signature": [
+        5,
+        1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ],
+      "complete_six_point_flags": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "number_of_complete_curves": 2
+    },
+    {
+      "residue": 839,
+      "prime_witnesses": [
+        839,
+        3359
+      ],
+      "signature": [
+        7,
+        -1,
+        1,
+        -1
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete_six_point_flags": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "number_of_complete_curves": 0
+    }
+  ],
+  "signature_table": [
+    {
+      "p_mod8": 1,
+      "chi3": -1,
+      "chi5": -1,
+      "chi7": -1,
+      "example_residue": 17,
+      "residues": [
+        17,
+        257,
+        353,
+        377,
+        593,
+        713
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "p_mod8": 1,
+      "chi3": -1,
+      "chi5": -1,
+      "chi7": 1,
+      "example_residue": 113,
+      "residues": [
+        113,
+        137,
+        233,
+        473,
+        617,
+        737
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "p_mod8": 1,
+      "chi3": -1,
+      "chi5": 1,
+      "chi7": -1,
+      "example_residue": 41,
+      "residues": [
+        41,
+        89,
+        209,
+        521,
+        689,
+        761
+      ],
+      "selmer_dimensions": [
+        2,
+        4,
+        4,
+        2
+      ]
+    },
+    {
+      "p_mod8": 1,
+      "chi3": -1,
+      "chi5": 1,
+      "chi7": 1,
+      "example_residue": 281,
+      "residues": [
+        281,
+        401,
+        449,
+        569,
+        641,
+        809
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "p_mod8": 1,
+      "chi3": 1,
+      "chi5": -1,
+      "chi7": -1,
+      "example_residue": 73,
+      "residues": [
+        73,
+        97,
+        313,
+        433,
+        577,
+        817
+      ],
+      "selmer_dimensions": [
+        4,
+        2,
+        2,
+        4
+      ]
+    },
+    {
+      "p_mod8": 1,
+      "chi3": 1,
+      "chi5": -1,
+      "chi7": 1,
+      "example_residue": 193,
+      "residues": [
+        193,
+        337,
+        457,
+        673,
+        697,
+        793
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "p_mod8": 1,
+      "chi3": 1,
+      "chi5": 1,
+      "chi7": -1,
+      "example_residue": 241,
+      "residues": [
+        241,
+        409,
+        481,
+        601,
+        649,
+        769
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "p_mod8": 1,
+      "chi3": 1,
+      "chi5": 1,
+      "chi7": 1,
+      "example_residue": 1,
+      "residues": [
+        1,
+        121,
+        169,
+        289,
+        361,
+        529
+      ],
+      "selmer_dimensions": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "p_mod8": 3,
+      "chi3": -1,
+      "chi5": -1,
+      "chi7": -1,
+      "example_residue": 83,
+      "residues": [
+        83,
+        227,
+        467,
+        563,
+        587,
+        803
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "p_mod8": 3,
+      "chi3": -1,
+      "chi5": -1,
+      "chi7": 1,
+      "example_residue": 107,
+      "residues": [
+        107,
+        323,
+        347,
+        443,
+        683,
+        827
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "p_mod8": 3,
+      "chi3": -1,
+      "chi5": 1,
+      "chi7": -1,
+      "example_residue": 59,
+      "residues": [
+        59,
+        131,
+        251,
+        299,
+        419,
+        731
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "p_mod8": 3,
+      "chi3": -1,
+      "chi5": 1,
+      "chi7": 1,
+      "example_residue": 11,
+      "residues": [
+        11,
+        179,
+        491,
+        611,
+        659,
+        779
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "p_mod8": 3,
+      "chi3": 1,
+      "chi5": -1,
+      "chi7": -1,
+      "example_residue": 187,
+      "residues": [
+        187,
+        283,
+        307,
+        523,
+        643,
+        787
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "p_mod8": 3,
+      "chi3": 1,
+      "chi5": -1,
+      "chi7": 1,
+      "example_residue": 43,
+      "residues": [
+        43,
+        67,
+        163,
+        403,
+        547,
+        667
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "p_mod8": 3,
+      "chi3": 1,
+      "chi5": 1,
+      "chi7": -1,
+      "example_residue": 19,
+      "residues": [
+        19,
+        139,
+        451,
+        619,
+        691,
+        811
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "p_mod8": 3,
+      "chi3": 1,
+      "chi5": 1,
+      "chi7": 1,
+      "example_residue": 211,
+      "residues": [
+        211,
+        331,
+        379,
+        499,
+        571,
+        739
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "p_mod8": 5,
+      "chi3": -1,
+      "chi5": -1,
+      "chi7": -1,
+      "example_residue": 173,
+      "residues": [
+        173,
+        293,
+        437,
+        677,
+        773,
+        797
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "p_mod8": 5,
+      "chi3": -1,
+      "chi5": -1,
+      "chi7": 1,
+      "example_residue": 53,
+      "residues": [
+        53,
+        197,
+        317,
+        533,
+        557,
+        653
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "p_mod8": 5,
+      "chi3": -1,
+      "chi5": 1,
+      "chi7": -1,
+      "example_residue": 101,
+      "residues": [
+        101,
+        269,
+        341,
+        461,
+        509,
+        629
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "p_mod8": 5,
+      "chi3": -1,
+      "chi5": 1,
+      "chi7": 1,
+      "example_residue": 29,
+      "residues": [
+        29,
+        149,
+        221,
+        389,
+        701,
+        821
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "p_mod8": 5,
+      "chi3": 1,
+      "chi5": -1,
+      "chi7": -1,
+      "example_residue": 13,
+      "residues": [
+        13,
+        157,
+        397,
+        493,
+        517,
+        733
+      ],
+      "selmer_dimensions": [
+        3,
+        4,
+        4,
+        3
+      ]
+    },
+    {
+      "p_mod8": 5,
+      "chi3": 1,
+      "chi5": -1,
+      "chi7": 1,
+      "example_residue": 37,
+      "residues": [
+        37,
+        253,
+        277,
+        373,
+        613,
+        757
+      ],
+      "selmer_dimensions": [
+        3,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "p_mod8": 5,
+      "chi3": 1,
+      "chi5": 1,
+      "chi7": -1,
+      "example_residue": 61,
+      "residues": [
+        61,
+        181,
+        229,
+        349,
+        661,
+        829
+      ],
+      "selmer_dimensions": [
+        2,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "p_mod8": 5,
+      "chi3": 1,
+      "chi5": 1,
+      "chi7": 1,
+      "example_residue": 109,
+      "residues": [
+        109,
+        421,
+        541,
+        589,
+        709,
+        781
+      ],
+      "selmer_dimensions": [
+        4,
+        3,
+        3,
+        4
+      ]
+    },
+    {
+      "p_mod8": 7,
+      "chi3": -1,
+      "chi5": -1,
+      "chi7": -1,
+      "example_residue": 47,
+      "residues": [
+        47,
+        143,
+        167,
+        383,
+        503,
+        647
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "p_mod8": 7,
+      "chi3": -1,
+      "chi5": -1,
+      "chi7": 1,
+      "example_residue": 23,
+      "residues": [
+        23,
+        263,
+        407,
+        527,
+        743,
+        767
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "p_mod8": 7,
+      "chi3": -1,
+      "chi5": 1,
+      "chi7": -1,
+      "example_residue": 311,
+      "residues": [
+        311,
+        479,
+        551,
+        671,
+        719,
+        839
+      ],
+      "selmer_dimensions": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "p_mod8": 7,
+      "chi3": -1,
+      "chi5": 1,
+      "chi7": 1,
+      "example_residue": 71,
+      "residues": [
+        71,
+        191,
+        239,
+        359,
+        431,
+        599
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "p_mod8": 7,
+      "chi3": 1,
+      "chi5": -1,
+      "chi7": -1,
+      "example_residue": 103,
+      "residues": [
+        103,
+        223,
+        367,
+        607,
+        703,
+        727
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "p_mod8": 7,
+      "chi3": 1,
+      "chi5": -1,
+      "chi7": 1,
+      "example_residue": 127,
+      "residues": [
+        127,
+        247,
+        463,
+        487,
+        583,
+        823
+      ],
+      "selmer_dimensions": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "p_mod8": 7,
+      "chi3": 1,
+      "chi5": 1,
+      "chi7": -1,
+      "example_residue": 31,
+      "residues": [
+        31,
+        199,
+        271,
+        391,
+        439,
+        559
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "p_mod8": 7,
+      "chi3": 1,
+      "chi5": 1,
+      "chi7": 1,
+      "example_residue": 79,
+      "residues": [
+        79,
+        151,
+        319,
+        631,
+        751,
+        799
+      ],
+      "selmer_dimensions": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  ]
+}
