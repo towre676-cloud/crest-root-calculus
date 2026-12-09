@@ -240,7 +240,10 @@ def height_certificate(q, receipt):
 def complete(base, output=None):
     base=Path(base)
     bez=load(open(base/'height_bezout.json'))
-    crt=load(open(base/'Crest-Root-Residual-Height-Gap'/'receipts'/'height_gap_certificate.json'))
+    gap_path=base/'Crest-Root-Residual-Height-Gap'/'receipts'/'height_gap_certificate.json'
+    if not gap_path.is_file():
+        gap_path=base/'height_gap_certificate.json'
+    crt=load(open(gap_path))
     gaps={str(row['t']):row for row in crt}
     assert set(gaps)==set(CASES)
     heights={q:height_certificate(q,bez) for q in (13,23)}
