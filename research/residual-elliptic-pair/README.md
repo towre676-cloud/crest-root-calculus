@@ -242,3 +242,24 @@ Consequently,
 so the finite quotient \(J(\mathbb Q)/\Theta(E_+(\mathbb Q)^2)\) is **annihilated by six**. Once a certified full basis for \(E_+(\mathbb Q)\) is available, the image \(\Theta(E_+(\mathbb Q)^2)\) is a known full-rank subgroup of \(J(\mathbb Q)\), with only a finite **2-/3-saturation budget** remaining. Its finite index is at most \(\#J(\mathbb Q)/6J(\mathbb Q)\), controlled by \(6^{2r}\) times the order of rational torsion modulo six, where \(r=\operatorname{rank}E_+(\mathbb Q)\). The exponent-six statement is unconditional and uniform in \(A\ne0\), although a numerical index, torsion basis and rank for a specific twist remain to be computed.
 
 For **exclusion** of rational curve points, it remains valid (and computationally simpler) to work in the entire product of elliptic Mordell-Weil groups, which is a necessary superset. For a **complete Jacobian Mordell-Weil sieve**, \(\Theta\) and its six-exponent bound give a concrete bounded saturation search rather than an unknown index. Neither observation establishes termination of the three point problems by itself.
+
+### Constructive dual map and a checked tripling identity
+
+The dual 3-isogeny \(\widehat\alpha:E_-\to E_+\) also has a rational Vélu formula, removing an otherwise implicit step from \(\Theta'\) above. Define \(R_-\) and \(\delta_-\) by
+
+| Branch roots | Reverse 3-kernel \(X_-=A R_-\) | Reverse translation \(A\delta_-\) | Reverse differential factor |
+|---|---:|---:|---:|
+| \(273,28,15\) | \(A\cdot 9937200\) | \(A\cdot(-125062161)\) | \(63\) |
+| \(1518,78,55\) | \(A\cdot 3245256300\) | \(A\cdot(-37234772916)\) | \(198\) |
+
+Use the same Vélu expressions \(X_V,Y_V\) on the **opposite** quotient \(E_-\), now with kernel abscissa \(A R_-\). The exact rational isomorphism back to \(E_+\) is
+
+\[
+\widehat\alpha(X_-,Y_-)
+=\left(\frac{X_V-A\delta_-}{(3m)^2},
+       \frac{Y_V}{(3m)^3}\right).
+\]
+
+The checker \`verify_dual_three_isogeny.py\` confirms the reverse target equation in the polynomial ring over \(\mathbb Q[A,A^{-1}]\), and confirms that its differential pullback is \(3m\) times the original \(E_-\) differential. It independently composes the two rational \(X\)-maps at \(A=1\) and verifies **identity with the exact duplication-and-addition formula for \(X([3]P)\)**. Since every coefficient and each map is homogeneous in \(A\) after \(X=A T\), that rational-function identity holds for all \(A\ne0\). The differential factors \((1/m)(3m)=3\) select \([3]\), not \([-3]\). Hence \(\widehat\alpha\alpha=[3]_{E_+}\) and \(\alpha\widehat\alpha=[3]_{E_-}\) as claimed.
+
+Both \(\Theta\) and \(\Theta'\) are now explicit rational maps on the elliptic/Jacobian correspondence. Their degrees, rational isogeny cosets, and index-six annihilator supply an executable starting point for **synchronized Mordell-Weil coefficient sieving** on the original three curves. In contrast, a purely geometric \(j\)-invariant match would not furnish this rational certificate.
