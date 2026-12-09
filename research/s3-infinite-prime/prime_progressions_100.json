@@ -1,0 +1,5052 @@
+{
+  "theorem": "Every prime p congruent to prime_residue modulo modulus has a complete six-Weierstrass-point rational list for q between 4 and 100 (both twist signs). Infinitude by Dirichlet.",
+  "original_q_4_41": 76,
+  "additional_q_42_100": 118,
+  "number_of_infinite_classes": 194,
+  "proof_rows": [
+    {
+      "q": 4,
+      "sign": 1,
+      "m": 15,
+      "roots": [
+        60,
+        35,
+        3
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19
+      ],
+      "modulus": 15960,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 3456
+    },
+    {
+      "q": 4,
+      "sign": -1,
+      "m": 15,
+      "roots": [
+        60,
+        35,
+        3
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19
+      ],
+      "modulus": 15960,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 3456
+    },
+    {
+      "q": 5,
+      "sign": 1,
+      "m": 3,
+      "roots": [
+        15,
+        6,
+        1
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "modulus": 840,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 192
+    },
+    {
+      "q": 5,
+      "sign": -1,
+      "m": 3,
+      "roots": [
+        15,
+        6,
+        1
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "modulus": 840,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 192
+    },
+    {
+      "q": 6,
+      "sign": 1,
+      "m": 35,
+      "roots": [
+        210,
+        63,
+        15
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13
+      ],
+      "modulus": 10920,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 2304
+    },
+    {
+      "q": 6,
+      "sign": -1,
+      "m": 35,
+      "roots": [
+        210,
+        63,
+        15
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13
+      ],
+      "modulus": 10920,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 2304
+    },
+    {
+      "q": 7,
+      "sign": 1,
+      "m": 6,
+      "roots": [
+        42,
+        10,
+        3
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13
+      ],
+      "modulus": 10920,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 2304
+    },
+    {
+      "q": 7,
+      "sign": -1,
+      "m": 6,
+      "roots": [
+        42,
+        10,
+        3
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13
+      ],
+      "modulus": 10920,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 2304
+    },
+    {
+      "q": 8,
+      "sign": 1,
+      "m": 63,
+      "roots": [
+        504,
+        99,
+        35
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        67
+      ],
+      "modulus": 619080,
+      "prime_residue": 59,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 126720
+    },
+    {
+      "q": 8,
+      "sign": -1,
+      "m": 63,
+      "roots": [
+        504,
+        99,
+        35
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        67
+      ],
+      "modulus": 619080,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 126720
+    },
+    {
+      "q": 9,
+      "sign": 1,
+      "m": 10,
+      "roots": [
+        90,
+        15,
+        6
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "modulus": 840,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 192
+    },
+    {
+      "q": 9,
+      "sign": -1,
+      "m": 10,
+      "roots": [
+        90,
+        15,
+        6
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "modulus": 840,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 192
+    },
+    {
+      "q": 10,
+      "sign": 1,
+      "m": 99,
+      "roots": [
+        990,
+        143,
+        63
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        103
+      ],
+      "modulus": 12372360,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 2350080
+    },
+    {
+      "q": 10,
+      "sign": -1,
+      "m": 99,
+      "roots": [
+        990,
+        143,
+        63
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        103
+      ],
+      "modulus": 12372360,
+      "prime_residue": 43,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 2350080
+    },
+    {
+      "q": 11,
+      "sign": 1,
+      "m": 15,
+      "roots": [
+        165,
+        21,
+        10
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        31
+      ],
+      "modulus": 286440,
+      "prime_residue": 41,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 57600
+    },
+    {
+      "q": 11,
+      "sign": -1,
+      "m": 15,
+      "roots": [
+        165,
+        21,
+        10
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        31
+      ],
+      "modulus": 286440,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 57600
+    },
+    {
+      "q": 12,
+      "sign": 1,
+      "m": 143,
+      "roots": [
+        1716,
+        195,
+        99
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "modulus": 120120,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 23040
+    },
+    {
+      "q": 12,
+      "sign": -1,
+      "m": 143,
+      "roots": [
+        1716,
+        195,
+        99
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "modulus": 120120,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 23040
+    },
+    {
+      "q": 13,
+      "sign": 1,
+      "m": 21,
+      "roots": [
+        273,
+        28,
+        15
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        43
+      ],
+      "modulus": 469560,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 96768
+    },
+    {
+      "q": 13,
+      "sign": -1,
+      "m": 21,
+      "roots": [
+        273,
+        28,
+        15
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        43
+      ],
+      "modulus": 469560,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 96768
+    },
+    {
+      "q": 14,
+      "sign": 1,
+      "m": 195,
+      "roots": [
+        2730,
+        255,
+        143
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        199
+      ],
+      "modulus": 406365960,
+      "prime_residue": 73,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 72990720
+    },
+    {
+      "q": 14,
+      "sign": -1,
+      "m": 195,
+      "roots": [
+        2730,
+        255,
+        143
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        199
+      ],
+      "modulus": 406365960,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 72990720
+    },
+    {
+      "q": 15,
+      "sign": 1,
+      "m": 28,
+      "roots": [
+        420,
+        36,
+        21
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19
+      ],
+      "modulus": 15960,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 3456
+    },
+    {
+      "q": 15,
+      "sign": -1,
+      "m": 28,
+      "roots": [
+        420,
+        36,
+        21
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19
+      ],
+      "modulus": 15960,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 3456
+    },
+    {
+      "q": 16,
+      "sign": 1,
+      "m": 255,
+      "roots": [
+        4080,
+        323,
+        195
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        19,
+        37
+      ],
+      "modulus": 130504920,
+      "prime_residue": 73,
+      "cubic_irreducibility_prime": 61,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 23887872
+    },
+    {
+      "q": 16,
+      "sign": -1,
+      "m": 255,
+      "roots": [
+        4080,
+        323,
+        195
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        19,
+        37
+      ],
+      "modulus": 130504920,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 61,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 23887872
+    },
+    {
+      "q": 17,
+      "sign": 1,
+      "m": 36,
+      "roots": [
+        612,
+        45,
+        28
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        73
+      ],
+      "modulus": 1042440,
+      "prime_residue": 43,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 221184
+    },
+    {
+      "q": 17,
+      "sign": -1,
+      "m": 36,
+      "roots": [
+        612,
+        45,
+        28
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        73
+      ],
+      "modulus": 1042440,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 221184
+    },
+    {
+      "q": 18,
+      "sign": 1,
+      "m": 323,
+      "roots": [
+        5814,
+        399,
+        255
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        19,
+        109
+      ],
+      "modulus": 29573880,
+      "prime_residue": 47,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 5971968
+    },
+    {
+      "q": 18,
+      "sign": -1,
+      "m": 323,
+      "roots": [
+        5814,
+        399,
+        255
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        19,
+        109
+      ],
+      "modulus": 29573880,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 5971968
+    },
+    {
+      "q": 19,
+      "sign": 1,
+      "m": 45,
+      "roots": [
+        855,
+        55,
+        36
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        19
+      ],
+      "modulus": 2282280,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 37,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 414720
+    },
+    {
+      "q": 19,
+      "sign": -1,
+      "m": 45,
+      "roots": [
+        855,
+        55,
+        36
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        19
+      ],
+      "modulus": 2282280,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 37,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 414720
+    },
+    {
+      "q": 20,
+      "sign": 1,
+      "m": 399,
+      "roots": [
+        7980,
+        483,
+        323
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        19,
+        23,
+        31
+      ],
+      "modulus": 2514865080,
+      "prime_residue": 41,
+      "cubic_irreducibility_prime": 37,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 437944320
+    },
+    {
+      "q": 20,
+      "sign": -1,
+      "m": 399,
+      "roots": [
+        7980,
+        483,
+        323
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        19,
+        23,
+        31
+      ],
+      "modulus": 2514865080,
+      "prime_residue": 37,
+      "cubic_irreducibility_prime": 37,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 437944320
+    },
+    {
+      "q": 21,
+      "sign": 1,
+      "m": 55,
+      "roots": [
+        1155,
+        66,
+        45
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        37
+      ],
+      "modulus": 341880,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 69120
+    },
+    {
+      "q": 21,
+      "sign": -1,
+      "m": 55,
+      "roots": [
+        1155,
+        66,
+        45
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        37
+      ],
+      "modulus": 341880,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 69120
+    },
+    {
+      "q": 22,
+      "sign": 1,
+      "m": 483,
+      "roots": [
+        10626,
+        575,
+        399
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        23,
+        487
+      ],
+      "modulus": 1966447560,
+      "prime_residue": 43,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 369515520
+    },
+    {
+      "q": 22,
+      "sign": -1,
+      "m": 483,
+      "roots": [
+        10626,
+        575,
+        399
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        23,
+        487
+      ],
+      "modulus": 1966447560,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 369515520
+    },
+    {
+      "q": 23,
+      "sign": 1,
+      "m": 66,
+      "roots": [
+        1518,
+        78,
+        55
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        19,
+        23
+      ],
+      "modulus": 52492440,
+      "prime_residue": 73,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 9123840
+    },
+    {
+      "q": 23,
+      "sign": -1,
+      "m": 66,
+      "roots": [
+        1518,
+        78,
+        55
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        19,
+        23
+      ],
+      "modulus": 52492440,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 9123840
+    },
+    {
+      "q": 24,
+      "sign": 1,
+      "m": 575,
+      "roots": [
+        13800,
+        675,
+        483
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        23,
+        193
+      ],
+      "modulus": 3728760,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 811008
+    },
+    {
+      "q": 24,
+      "sign": -1,
+      "m": 575,
+      "roots": [
+        13800,
+        675,
+        483
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        23,
+        193
+      ],
+      "modulus": 3728760,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 811008
+    },
+    {
+      "q": 25,
+      "sign": 1,
+      "m": 78,
+      "roots": [
+        1950,
+        91,
+        66
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        157
+      ],
+      "modulus": 18858840,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 3594240
+    },
+    {
+      "q": 25,
+      "sign": -1,
+      "m": 78,
+      "roots": [
+        1950,
+        91,
+        66
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        157
+      ],
+      "modulus": 18858840,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 3594240
+    },
+    {
+      "q": 26,
+      "sign": 1,
+      "m": 675,
+      "roots": [
+        17550,
+        783,
+        575
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        23,
+        29,
+        97
+      ],
+      "modulus": 706513080,
+      "prime_residue": 31,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 136249344
+    },
+    {
+      "q": 26,
+      "sign": -1,
+      "m": 675,
+      "roots": [
+        17550,
+        783,
+        575
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        23,
+        29,
+        97
+      ],
+      "modulus": 706513080,
+      "prime_residue": 41,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 136249344
+    },
+    {
+      "q": 27,
+      "sign": 1,
+      "m": 91,
+      "roots": [
+        2457,
+        105,
+        78
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        61
+      ],
+      "modulus": 666120,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 138240
+    },
+    {
+      "q": 27,
+      "sign": -1,
+      "m": 91,
+      "roots": [
+        2457,
+        105,
+        78
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        61
+      ],
+      "modulus": 666120,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 138240
+    },
+    {
+      "q": 28,
+      "sign": 1,
+      "m": 783,
+      "roots": [
+        21924,
+        899,
+        675
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        29,
+        31,
+        787
+      ],
+      "modulus": 594310920,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 126766080
+    },
+    {
+      "q": 28,
+      "sign": -1,
+      "m": 783,
+      "roots": [
+        21924,
+        899,
+        675
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        29,
+        31,
+        787
+      ],
+      "modulus": 594310920,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 126766080
+    },
+    {
+      "q": 29,
+      "sign": 1,
+      "m": 105,
+      "roots": [
+        3045,
+        120,
+        91
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        29,
+        211
+      ],
+      "modulus": 66819480,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 13547520
+    },
+    {
+      "q": 29,
+      "sign": -1,
+      "m": 105,
+      "roots": [
+        3045,
+        120,
+        91
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        29,
+        211
+      ],
+      "modulus": 66819480,
+      "prime_residue": 31,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 13547520
+    },
+    {
+      "q": 30,
+      "sign": 1,
+      "m": 899,
+      "roots": [
+        26970,
+        1023,
+        783
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        29,
+        31,
+        43
+      ],
+      "modulus": 357190680,
+      "prime_residue": 47,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 67737600
+    },
+    {
+      "q": 30,
+      "sign": -1,
+      "m": 899,
+      "roots": [
+        26970,
+        1023,
+        783
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        29,
+        31,
+        43
+      ],
+      "modulus": 357190680,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 67737600
+    },
+    {
+      "q": 31,
+      "sign": 1,
+      "m": 120,
+      "roots": [
+        3720,
+        136,
+        105
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        31,
+        241
+      ],
+      "modulus": 106685880,
+      "prime_residue": 73,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 22118400
+    },
+    {
+      "q": 31,
+      "sign": -1,
+      "m": 120,
+      "roots": [
+        3720,
+        136,
+        105
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        31,
+        241
+      ],
+      "modulus": 106685880,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 22118400
+    },
+    {
+      "q": 32,
+      "sign": 1,
+      "m": 1023,
+      "roots": [
+        32736,
+        1155,
+        899
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        29,
+        31,
+        79
+      ],
+      "modulus": 8531042520,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 1509580800
+    },
+    {
+      "q": 32,
+      "sign": -1,
+      "m": 1023,
+      "roots": [
+        32736,
+        1155,
+        899
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        29,
+        31,
+        79
+      ],
+      "modulus": 8531042520,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 1509580800
+    },
+    {
+      "q": 33,
+      "sign": 1,
+      "m": 136,
+      "roots": [
+        4488,
+        153,
+        120
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "modulus": 2042040,
+      "prime_residue": 41,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 368640
+    },
+    {
+      "q": 33,
+      "sign": -1,
+      "m": 136,
+      "roots": [
+        4488,
+        153,
+        120
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "modulus": 2042040,
+      "prime_residue": 43,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 368640
+    },
+    {
+      "q": 34,
+      "sign": 1,
+      "m": 1155,
+      "roots": [
+        39270,
+        1295,
+        1023
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        17,
+        19,
+        31,
+        37,
+        61
+      ],
+      "modulus": 208817910840,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 35831808000
+    },
+    {
+      "q": 34,
+      "sign": -1,
+      "m": 1155,
+      "roots": [
+        39270,
+        1295,
+        1023
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        17,
+        19,
+        31,
+        37,
+        61
+      ],
+      "modulus": 208817910840,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 35831808000
+    },
+    {
+      "q": 35,
+      "sign": 1,
+      "m": 153,
+      "roots": [
+        5355,
+        171,
+        136
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        19,
+        307
+      ],
+      "modulus": 83295240,
+      "prime_residue": 73,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 16920576
+    },
+    {
+      "q": 35,
+      "sign": -1,
+      "m": 153,
+      "roots": [
+        5355,
+        171,
+        136
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        19,
+        307
+      ],
+      "modulus": 83295240,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 16920576
+    },
+    {
+      "q": 36,
+      "sign": 1,
+      "m": 1295,
+      "roots": [
+        46620,
+        1443,
+        1155
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        37,
+        433
+      ],
+      "modulus": 1924442520,
+      "prime_residue": 47,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 358318080
+    },
+    {
+      "q": 36,
+      "sign": -1,
+      "m": 1295,
+      "roots": [
+        46620,
+        1443,
+        1155
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        37,
+        433
+      ],
+      "modulus": 1924442520,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 358318080
+    },
+    {
+      "q": 37,
+      "sign": 1,
+      "m": 171,
+      "roots": [
+        6327,
+        190,
+        153
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        19,
+        37
+      ],
+      "modulus": 10038840,
+      "prime_residue": 59,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 1990656
+    },
+    {
+      "q": 37,
+      "sign": -1,
+      "m": 171,
+      "roots": [
+        6327,
+        190,
+        153
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        19,
+        37
+      ],
+      "modulus": 10038840,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 1990656
+    },
+    {
+      "q": 38,
+      "sign": 1,
+      "m": 1443,
+      "roots": [
+        54834,
+        1599,
+        1295
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        37,
+        41,
+        1447
+      ],
+      "modulus": 455439140520,
+      "prime_residue": 31,
+      "cubic_irreducibility_prime": 43,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 86354657280
+    },
+    {
+      "q": 38,
+      "sign": -1,
+      "m": 1443,
+      "roots": [
+        54834,
+        1599,
+        1295
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        37,
+        41,
+        1447
+      ],
+      "modulus": 455439140520,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 43,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 86354657280
+    },
+    {
+      "q": 39,
+      "sign": 1,
+      "m": 190,
+      "roots": [
+        7410,
+        210,
+        171
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        127
+      ],
+      "modulus": 26349960,
+      "prime_residue": 167,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 5225472
+    },
+    {
+      "q": 39,
+      "sign": -1,
+      "m": 190,
+      "roots": [
+        7410,
+        210,
+        171
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        127
+      ],
+      "modulus": 26349960,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 5225472
+    },
+    {
+      "q": 40,
+      "sign": 1,
+      "m": 1599,
+      "roots": [
+        63960,
+        1763,
+        1443
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        37,
+        41,
+        43,
+        229
+      ],
+      "modulus": 163121857080,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 31770869760
+    },
+    {
+      "q": 40,
+      "sign": -1,
+      "m": 1599,
+      "roots": [
+        63960,
+        1763,
+        1443
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        37,
+        41,
+        43,
+        229
+      ],
+      "modulus": 163121857080,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 31770869760
+    },
+    {
+      "q": 41,
+      "sign": 1,
+      "m": 210,
+      "roots": [
+        8610,
+        231,
+        190
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        41,
+        421
+      ],
+      "modulus": 3030341160,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 580608000
+    },
+    {
+      "q": 41,
+      "sign": -1,
+      "m": 210,
+      "roots": [
+        8610,
+        231,
+        190
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        41,
+        421
+      ],
+      "modulus": 3030341160,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "point_set": "all six Weierstrass points",
+      "phi_M": 580608000
+    },
+    {
+      "q": 42,
+      "sign": 1,
+      "m": 1763,
+      "roots": [
+        74046,
+        1935,
+        1599
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        31,
+        41,
+        43
+      ],
+      "modulus": 11339404440,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 61,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 2090188800,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 42,
+      "sign": -1,
+      "m": 1763,
+      "roots": [
+        74046,
+        1935,
+        1599
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        31,
+        41,
+        43
+      ],
+      "modulus": 11339404440,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 61,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 2090188800,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 43,
+      "sign": 1,
+      "m": 231,
+      "roots": [
+        9933,
+        253,
+        210
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        23,
+        43,
+        463
+      ],
+      "modulus": 4231060680,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 819624960,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 43,
+      "sign": -1,
+      "m": 231,
+      "roots": [
+        9933,
+        253,
+        210
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        23,
+        43,
+        463
+      ],
+      "modulus": 4231060680,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 819624960,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 44,
+      "sign": 1,
+      "m": 1935,
+      "roots": [
+        85140,
+        2115,
+        1763
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        41,
+        43,
+        47,
+        277
+      ],
+      "modulus": 212081072280,
+      "prime_residue": 61,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 40952217600,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 44,
+      "sign": -1,
+      "m": 1935,
+      "roots": [
+        85140,
+        2115,
+        1763
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        41,
+        43,
+        47,
+        277
+      ],
+      "modulus": 212081072280,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 40952217600,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 45,
+      "sign": 1,
+      "m": 253,
+      "roots": [
+        11385,
+        276,
+        231
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        23
+      ],
+      "modulus": 2762760,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 506880,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 45,
+      "sign": -1,
+      "m": 253,
+      "roots": [
+        11385,
+        276,
+        231
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        23
+      ],
+      "modulus": 2762760,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 506880,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 46,
+      "sign": 1,
+      "m": 2115,
+      "roots": [
+        97290,
+        2303,
+        1935
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        23,
+        43,
+        47,
+        163
+      ],
+      "modulus": 82737880680,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 15864532992,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 46,
+      "sign": -1,
+      "m": 2115,
+      "roots": [
+        97290,
+        2303,
+        1935
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        23,
+        43,
+        47,
+        163
+      ],
+      "modulus": 82737880680,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 15864532992,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 47,
+      "sign": 1,
+      "m": 276,
+      "roots": [
+        12972,
+        300,
+        253
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        23,
+        47,
+        79
+      ],
+      "modulus": 789086760,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 151557120,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 47,
+      "sign": -1,
+      "m": 276,
+      "roots": [
+        12972,
+        300,
+        253
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        23,
+        47,
+        79
+      ],
+      "modulus": 789086760,
+      "prime_residue": 41,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 151557120,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 48,
+      "sign": 1,
+      "m": 2303,
+      "roots": [
+        110544,
+        2499,
+        2115
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        47,
+        769
+      ],
+      "modulus": 516122040,
+      "prime_residue": 37,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 108527616,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 48,
+      "sign": -1,
+      "m": 2303,
+      "roots": [
+        110544,
+        2499,
+        2115
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        47,
+        769
+      ],
+      "modulus": 516122040,
+      "prime_residue": 37,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 108527616,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 49,
+      "sign": 1,
+      "m": 300,
+      "roots": [
+        14700,
+        325,
+        276
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        23,
+        601
+      ],
+      "modulus": 150947160,
+      "prime_residue": 43,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 30412800,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 49,
+      "sign": -1,
+      "m": 300,
+      "roots": [
+        14700,
+        325,
+        276
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        23,
+        601
+      ],
+      "modulus": 150947160,
+      "prime_residue": 31,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 30412800,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 50,
+      "sign": 1,
+      "m": 2499,
+      "roots": [
+        124950,
+        2703,
+        2303
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        47,
+        53,
+        2503
+      ],
+      "modulus": 89035414440,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 18385256448,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 50,
+      "sign": -1,
+      "m": 2499,
+      "roots": [
+        124950,
+        2703,
+        2303
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        47,
+        53,
+        2503
+      ],
+      "modulus": 89035414440,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 18385256448,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 51,
+      "sign": 1,
+      "m": 325,
+      "roots": [
+        16575,
+        351,
+        300
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        31
+      ],
+      "modulus": 5754840,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1105920,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 51,
+      "sign": -1,
+      "m": 325,
+      "roots": [
+        16575,
+        351,
+        300
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        31
+      ],
+      "modulus": 5754840,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1105920,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 52,
+      "sign": 1,
+      "m": 2703,
+      "roots": [
+        140556,
+        2915,
+        2499
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        53,
+        2707
+      ],
+      "modulus": 292973520840,
+      "prime_residue": 107,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 51872071680,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 52,
+      "sign": -1,
+      "m": 2703,
+      "roots": [
+        140556,
+        2915,
+        2499
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        53,
+        2707
+      ],
+      "modulus": 292973520840,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 51872071680,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 53,
+      "sign": 1,
+      "m": 351,
+      "roots": [
+        18603,
+        378,
+        325
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        37,
+        53
+      ],
+      "modulus": 406868280,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 77635584,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 53,
+      "sign": -1,
+      "m": 351,
+      "roots": [
+        18603,
+        378,
+        325
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        37,
+        53
+      ],
+      "modulus": 406868280,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 77635584,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 54,
+      "sign": 1,
+      "m": 2915,
+      "roots": [
+        157410,
+        3135,
+        2703
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        17,
+        19,
+        53,
+        139
+      ],
+      "modulus": 21986958840,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 3968040960,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 54,
+      "sign": -1,
+      "m": 2915,
+      "roots": [
+        157410,
+        3135,
+        2703
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        17,
+        19,
+        53,
+        139
+      ],
+      "modulus": 21986958840,
+      "prime_residue": 67,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 3968040960,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 55,
+      "sign": 1,
+      "m": 378,
+      "roots": [
+        20790,
+        406,
+        351
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        29,
+        757
+      ],
+      "modulus": 2636994360,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 487710720,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 55,
+      "sign": -1,
+      "m": 378,
+      "roots": [
+        20790,
+        406,
+        351
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        29,
+        757
+      ],
+      "modulus": 2636994360,
+      "prime_residue": 37,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 487710720,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 56,
+      "sign": 1,
+      "m": 3135,
+      "roots": [
+        175560,
+        3363,
+        2915
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        43,
+        53,
+        59,
+        73
+      ],
+      "modulus": 1723236040680,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 315200471040,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 56,
+      "sign": -1,
+      "m": 3135,
+      "roots": [
+        175560,
+        3363,
+        2915
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        43,
+        53,
+        59,
+        73
+      ],
+      "modulus": 1723236040680,
+      "prime_residue": 61,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 315200471040,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 57,
+      "sign": 1,
+      "m": 406,
+      "roots": [
+        23142,
+        435,
+        378
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19,
+        29,
+        271
+      ],
+      "modulus": 125429640,
+      "prime_residue": 37,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 26127360,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 57,
+      "sign": -1,
+      "m": 406,
+      "roots": [
+        23142,
+        435,
+        378
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19,
+        29,
+        271
+      ],
+      "modulus": 125429640,
+      "prime_residue": 59,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 26127360,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 58,
+      "sign": 1,
+      "m": 3363,
+      "roots": [
+        195054,
+        3599,
+        3135
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        19,
+        29,
+        37,
+        59,
+        61
+      ],
+      "modulus": 8813542297560,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1454771404800,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 58,
+      "sign": -1,
+      "m": 3363,
+      "roots": [
+        195054,
+        3599,
+        3135
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        19,
+        29,
+        37,
+        59,
+        61
+      ],
+      "modulus": 8813542297560,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1454771404800,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 59,
+      "sign": 1,
+      "m": 435,
+      "roots": [
+        25665,
+        465,
+        406
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        29,
+        31,
+        59,
+        67
+      ],
+      "modulus": 38806917240,
+      "prime_residue": 37,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 7408558080,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 59,
+      "sign": -1,
+      "m": 435,
+      "roots": [
+        25665,
+        465,
+        406
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        29,
+        31,
+        59,
+        67
+      ],
+      "modulus": 38806917240,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 7408558080,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 60,
+      "sign": 1,
+      "m": 3599,
+      "roots": [
+        215940,
+        3843,
+        3363
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19,
+        59,
+        61,
+        1201
+      ],
+      "modulus": 68985488040,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 14432256000,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 60,
+      "sign": -1,
+      "m": 3599,
+      "roots": [
+        215940,
+        3843,
+        3363
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19,
+        59,
+        61,
+        1201
+      ],
+      "modulus": 68985488040,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 14432256000,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 61,
+      "sign": 1,
+      "m": 465,
+      "roots": [
+        28365,
+        496,
+        435
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19,
+        29,
+        31,
+        61
+      ],
+      "modulus": 875230440,
+      "prime_residue": 103,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 174182400,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 61,
+      "sign": -1,
+      "m": 465,
+      "roots": [
+        28365,
+        496,
+        435
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19,
+        29,
+        31,
+        61
+      ],
+      "modulus": 875230440,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 174182400,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 62,
+      "sign": 1,
+      "m": 3843,
+      "roots": [
+        238266,
+        4095,
+        3599
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        31,
+        59,
+        61,
+        3847
+      ],
+      "modulus": 4686928897560,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 925107609600,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 62,
+      "sign": -1,
+      "m": 3843,
+      "roots": [
+        238266,
+        4095,
+        3599
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        31,
+        59,
+        61,
+        3847
+      ],
+      "modulus": 4686928897560,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 925107609600,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 63,
+      "sign": 1,
+      "m": 496,
+      "roots": [
+        31248,
+        528,
+        465
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        31,
+        331
+      ],
+      "modulus": 94811640,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 19008000,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 63,
+      "sign": -1,
+      "m": 496,
+      "roots": [
+        31248,
+        528,
+        465
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        31,
+        331
+      ],
+      "modulus": 94811640,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 19008000,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 64,
+      "sign": 1,
+      "m": 4095,
+      "roots": [
+        262080,
+        4355,
+        3843
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        61,
+        67,
+        4099
+      ],
+      "modulus": 182938533960,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 37389496320,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 64,
+      "sign": -1,
+      "m": 4095,
+      "roots": [
+        262080,
+        4355,
+        3843
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        61,
+        67,
+        4099
+      ],
+      "modulus": 182938533960,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 37389496320,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 65,
+      "sign": 1,
+      "m": 528,
+      "roots": [
+        34320,
+        561,
+        496
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        31,
+        151
+      ],
+      "modulus": 9558789240,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1658880000,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 65,
+      "sign": -1,
+      "m": 528,
+      "roots": [
+        34320,
+        561,
+        496
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        31,
+        151
+      ],
+      "modulus": 9558789240,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1658880000,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 66,
+      "sign": 1,
+      "m": 4355,
+      "roots": [
+        287430,
+        4623,
+        4095
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        23,
+        67,
+        1453
+      ],
+      "modulus": 268957448760,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 48575324160,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 66,
+      "sign": -1,
+      "m": 4355,
+      "roots": [
+        287430,
+        4623,
+        4095
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        23,
+        67,
+        1453
+      ],
+      "modulus": 268957448760,
+      "prime_residue": 37,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 48575324160,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 67,
+      "sign": 1,
+      "m": 561,
+      "roots": [
+        37587,
+        595,
+        528
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        17,
+        67,
+        1123
+      ],
+      "modulus": 11818856280,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 2274877440,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 67,
+      "sign": -1,
+      "m": 561,
+      "roots": [
+        37587,
+        595,
+        528
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        17,
+        67,
+        1123
+      ],
+      "modulus": 11818856280,
+      "prime_residue": 137,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 2274877440,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 68,
+      "sign": 1,
+      "m": 4623,
+      "roots": [
+        314364,
+        4899,
+        4355
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        23,
+        67,
+        71,
+        661
+      ],
+      "modulus": 13425609364440,
+      "prime_residue": 37,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 2472925593600,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 68,
+      "sign": -1,
+      "m": 4623,
+      "roots": [
+        314364,
+        4899,
+        4355
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        23,
+        67,
+        71,
+        661
+      ],
+      "modulus": 13425609364440,
+      "prime_residue": 59,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 2472925593600,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 69,
+      "sign": 1,
+      "m": 595,
+      "roots": [
+        41055,
+        630,
+        561
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        17,
+        23,
+        397
+      ],
+      "modulus": 1434297480,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 267632640,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 69,
+      "sign": -1,
+      "m": 595,
+      "roots": [
+        41055,
+        630,
+        561
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        17,
+        23,
+        397
+      ],
+      "modulus": 1434297480,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 267632640,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 70,
+      "sign": 1,
+      "m": 4899,
+      "roots": [
+        342930,
+        5183,
+        4623
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        23,
+        67,
+        71,
+        73,
+        4903
+      ],
+      "modulus": 32894631595560,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 6887659806720,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 70,
+      "sign": -1,
+      "m": 4899,
+      "roots": [
+        342930,
+        5183,
+        4623
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        23,
+        67,
+        71,
+        73,
+        4903
+      ],
+      "modulus": 32894631595560,
+      "prime_residue": 31,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 6887659806720,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 71,
+      "sign": 1,
+      "m": 630,
+      "roots": [
+        44730,
+        666,
+        595
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        37,
+        71,
+        97
+      ],
+      "modulus": 47304599160,
+      "prime_residue": 31,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 8918138880,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 71,
+      "sign": -1,
+      "m": 630,
+      "roots": [
+        44730,
+        666,
+        595
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        37,
+        71,
+        97
+      ],
+      "modulus": 47304599160,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 8918138880,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 72,
+      "sign": 1,
+      "m": 5183,
+      "roots": [
+        373176,
+        5475,
+        4899
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        23,
+        71,
+        73
+      ],
+      "modulus": 24733483320,
+      "prime_residue": 43,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 4598415360,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 72,
+      "sign": -1,
+      "m": 5183,
+      "roots": [
+        373176,
+        5475,
+        4899
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        23,
+        71,
+        73
+      ],
+      "modulus": 24733483320,
+      "prime_residue": 31,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 4598415360,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 73,
+      "sign": 1,
+      "m": 666,
+      "roots": [
+        48618,
+        703,
+        630
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19,
+        31,
+        37,
+        43,
+        73
+      ],
+      "modulus": 57462910680,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 11287019520,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 73,
+      "sign": -1,
+      "m": 666,
+      "roots": [
+        48618,
+        703,
+        630
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19,
+        31,
+        37,
+        43,
+        73
+      ],
+      "modulus": 57462910680,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 11287019520,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 74,
+      "sign": 1,
+      "m": 5475,
+      "roots": [
+        405150,
+        5775,
+        5183
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        37,
+        71,
+        73,
+        5479
+      ],
+      "modulus": 9708590975160,
+      "prime_residue": 31,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1908342374400,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 74,
+      "sign": -1,
+      "m": 5475,
+      "roots": [
+        405150,
+        5775,
+        5183
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        37,
+        71,
+        73,
+        5479
+      ],
+      "modulus": 9708590975160,
+      "prime_residue": 113,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1908342374400,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 75,
+      "sign": 1,
+      "m": 703,
+      "roots": [
+        52725,
+        741,
+        666
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        37,
+        67
+      ],
+      "modulus": 514342920,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 98537472,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 75,
+      "sign": -1,
+      "m": 703,
+      "roots": [
+        52725,
+        741,
+        666
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        37,
+        67
+      ],
+      "modulus": 514342920,
+      "prime_residue": 73,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 98537472,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 76,
+      "sign": 1,
+      "m": 5775,
+      "roots": [
+        438900,
+        6083,
+        5475
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        73,
+        79,
+        5779
+      ],
+      "modulus": 5850974671080,
+      "prime_residue": 89,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1121446010880,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 76,
+      "sign": -1,
+      "m": 5775,
+      "roots": [
+        438900,
+        6083,
+        5475
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        73,
+        79,
+        5779
+      ],
+      "modulus": 5850974671080,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1121446010880,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 77,
+      "sign": 1,
+      "m": 741,
+      "roots": [
+        57057,
+        780,
+        703
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        19,
+        37,
+        1483
+      ],
+      "modulus": 125230985880,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 43,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 22126141440,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 77,
+      "sign": -1,
+      "m": 741,
+      "roots": [
+        57057,
+        780,
+        703
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        19,
+        37,
+        1483
+      ],
+      "modulus": 125230985880,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 43,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 22126141440,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 78,
+      "sign": 1,
+      "m": 6083,
+      "roots": [
+        474474,
+        6399,
+        5775
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        79,
+        2029
+      ],
+      "modulus": 19254154920,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 3644559360,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 78,
+      "sign": -1,
+      "m": 6083,
+      "roots": [
+        474474,
+        6399,
+        5775
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        79,
+        2029
+      ],
+      "modulus": 19254154920,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 3644559360,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 79,
+      "sign": 1,
+      "m": 780,
+      "roots": [
+        61620,
+        820,
+        741
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        41,
+        79,
+        223
+      ],
+      "modulus": 149862181560,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 28725166080,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 79,
+      "sign": -1,
+      "m": 780,
+      "roots": [
+        61620,
+        820,
+        741
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        41,
+        79,
+        223
+      ],
+      "modulus": 149862181560,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 28725166080,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 80,
+      "sign": 1,
+      "m": 6399,
+      "roots": [
+        511920,
+        6723,
+        6083
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        79,
+        83,
+        337
+      ],
+      "modulus": 387936512040,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 74271375360,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 80,
+      "sign": -1,
+      "m": 6399,
+      "roots": [
+        511920,
+        6723,
+        6083
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        79,
+        83,
+        337
+      ],
+      "modulus": 387936512040,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 74271375360,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 81,
+      "sign": 1,
+      "m": 820,
+      "roots": [
+        66420,
+        861,
+        780
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        41,
+        547
+      ],
+      "modulus": 244902840,
+      "prime_residue": 37,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 50319360,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 81,
+      "sign": -1,
+      "m": 820,
+      "roots": [
+        66420,
+        861,
+        780
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        41,
+        547
+      ],
+      "modulus": 244902840,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 50319360,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 82,
+      "sign": 1,
+      "m": 6723,
+      "roots": [
+        551286,
+        7055,
+        6399
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        31,
+        41,
+        79,
+        83
+      ],
+      "modulus": 119008763160,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 23578214400,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 82,
+      "sign": -1,
+      "m": 6723,
+      "roots": [
+        551286,
+        7055,
+        6399
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        31,
+        41,
+        79,
+        83
+      ],
+      "modulus": 119008763160,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 23578214400,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 83,
+      "sign": 1,
+      "m": 861,
+      "roots": [
+        71463,
+        903,
+        820
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        41,
+        43,
+        83,
+        1723
+      ],
+      "modulus": 211784888280,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 45546762240,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 83,
+      "sign": -1,
+      "m": 861,
+      "roots": [
+        71463,
+        903,
+        820
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        41,
+        43,
+        83,
+        1723
+      ],
+      "modulus": 211784888280,
+      "prime_residue": 137,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 45546762240,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 84,
+      "sign": 1,
+      "m": 7055,
+      "roots": [
+        592620,
+        7395,
+        6723
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        29,
+        83,
+        181
+      ],
+      "modulus": 80877221880,
+      "prime_residue": 127,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 15235153920,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 84,
+      "sign": -1,
+      "m": 7055,
+      "roots": [
+        592620,
+        7395,
+        6723
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        17,
+        29,
+        83,
+        181
+      ],
+      "modulus": 80877221880,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 15235153920,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 85,
+      "sign": 1,
+      "m": 903,
+      "roots": [
+        76755,
+        946,
+        861
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        41,
+        43,
+        139
+      ],
+      "modulus": 500416196280,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 85465497600,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 85,
+      "sign": -1,
+      "m": 903,
+      "roots": [
+        76755,
+        946,
+        861
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        41,
+        43,
+        139
+      ],
+      "modulus": 500416196280,
+      "prime_residue": 37,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 85465497600,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 86,
+      "sign": 1,
+      "m": 7395,
+      "roots": [
+        635970,
+        7743,
+        7055
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        29,
+        43,
+        83,
+        89,
+        151
+      ],
+      "modulus": 19862765128920,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 3910356172800,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 86,
+      "sign": -1,
+      "m": 7395,
+      "roots": [
+        635970,
+        7743,
+        7055
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        17,
+        29,
+        43,
+        83,
+        89,
+        151
+      ],
+      "modulus": 19862765128920,
+      "prime_residue": 23,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 3910356172800,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 87,
+      "sign": 1,
+      "m": 946,
+      "roots": [
+        82302,
+        990,
+        903
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        29,
+        43,
+        631
+      ],
+      "modulus": 7270558680,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1422489600,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 87,
+      "sign": -1,
+      "m": 946,
+      "roots": [
+        82302,
+        990,
+        903
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        29,
+        43,
+        631
+      ],
+      "modulus": 7270558680,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1422489600,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 88,
+      "sign": 1,
+      "m": 7743,
+      "roots": [
+        681384,
+        8099,
+        7395
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        29,
+        61,
+        89,
+        127
+      ],
+      "modulus": 40830604094280,
+      "prime_residue": 37,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 6866966937600,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 88,
+      "sign": -1,
+      "m": 7743,
+      "roots": [
+        681384,
+        8099,
+        7395
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        29,
+        61,
+        89,
+        127
+      ],
+      "modulus": 40830604094280,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 6866966937600,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 89,
+      "sign": 1,
+      "m": 990,
+      "roots": [
+        88110,
+        1035,
+        946
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        23,
+        43,
+        89,
+        283
+      ],
+      "modulus": 230167873320,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 44025569280,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 89,
+      "sign": -1,
+      "m": 990,
+      "roots": [
+        88110,
+        1035,
+        946
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        23,
+        43,
+        89,
+        283
+      ],
+      "modulus": 230167873320,
+      "prime_residue": 31,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 44025569280,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 90,
+      "sign": 1,
+      "m": 8099,
+      "roots": [
+        728910,
+        8463,
+        7743
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        29,
+        31,
+        37,
+        73,
+        89
+      ],
+      "modulus": 2359918044120,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 441447874560,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 90,
+      "sign": -1,
+      "m": 8099,
+      "roots": [
+        728910,
+        8463,
+        7743
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        29,
+        31,
+        37,
+        73,
+        89
+      ],
+      "modulus": 2359918044120,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 441447874560,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 91,
+      "sign": 1,
+      "m": 1035,
+      "roots": [
+        94185,
+        1081,
+        990
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        19,
+        23,
+        47,
+        109
+      ],
+      "modulus": 268918770120,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 45327237120,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 91,
+      "sign": -1,
+      "m": 1035,
+      "roots": [
+        94185,
+        1081,
+        990
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        19,
+        23,
+        47,
+        109
+      ],
+      "modulus": 268918770120,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 45327237120,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 92,
+      "sign": 1,
+      "m": 8463,
+      "roots": [
+        778596,
+        8835,
+        8099
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        23,
+        31,
+        89,
+        8467
+      ],
+      "modulus": 111477016134120,
+      "prime_residue": 53,
+      "cubic_irreducibility_prime": 37,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 20392001372160,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 92,
+      "sign": -1,
+      "m": 8463,
+      "roots": [
+        778596,
+        8835,
+        8099
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        23,
+        31,
+        89,
+        8467
+      ],
+      "modulus": 111477016134120,
+      "prime_residue": 41,
+      "cubic_irreducibility_prime": 37,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 20392001372160,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 93,
+      "sign": 1,
+      "m": 1081,
+      "roots": [
+        100533,
+        1128,
+        1035
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        23,
+        31,
+        47,
+        103
+      ],
+      "modulus": 2899371720,
+      "prime_residue": 11,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 594570240,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 93,
+      "sign": -1,
+      "m": 1081,
+      "roots": [
+        100533,
+        1128,
+        1035
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        23,
+        31,
+        47,
+        103
+      ],
+      "modulus": 2899371720,
+      "prime_residue": 29,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 594570240,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 94,
+      "sign": 1,
+      "m": 8835,
+      "roots": [
+        830490,
+        9215,
+        8463
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        31,
+        47,
+        97,
+        8839
+      ],
+      "modulus": 259185474791880,
+      "prime_residue": 53,
+      "cubic_irreducibility_prime": 37,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 48557832929280,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 94,
+      "sign": -1,
+      "m": 8835,
+      "roots": [
+        830490,
+        9215,
+        8463
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        19,
+        31,
+        47,
+        97,
+        8839
+      ],
+      "modulus": 259185474791880,
+      "prime_residue": 37,
+      "cubic_irreducibility_prime": 37,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 48557832929280,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 95,
+      "sign": 1,
+      "m": 1128,
+      "roots": [
+        107160,
+        1176,
+        1081
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19,
+        23,
+        37,
+        47,
+        61
+      ],
+      "modulus": 38939479320,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 7554539520,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 95,
+      "sign": -1,
+      "m": 1128,
+      "roots": [
+        107160,
+        1176,
+        1081
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        19,
+        23,
+        37,
+        47,
+        61
+      ],
+      "modulus": 38939479320,
+      "prime_residue": 67,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 7554539520,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 96,
+      "sign": 1,
+      "m": 9215,
+      "roots": [
+        884640,
+        9603,
+        8835
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        31,
+        97,
+        439
+      ],
+      "modulus": 231752015880,
+      "prime_residue": 37,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 43595366400,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 96,
+      "sign": -1,
+      "m": 9215,
+      "roots": [
+        884640,
+        9603,
+        8835
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        19,
+        31,
+        97,
+        439
+      ],
+      "modulus": 231752015880,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 43595366400,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 97,
+      "sign": 1,
+      "m": 1176,
+      "roots": [
+        114072,
+        1225,
+        1128
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        47,
+        97,
+        181
+      ],
+      "modulus": 9010954680,
+      "prime_residue": 59,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1831403520,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 97,
+      "sign": -1,
+      "m": 1176,
+      "roots": [
+        114072,
+        1225,
+        1128
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        13,
+        47,
+        97,
+        181
+      ],
+      "modulus": 9010954680,
+      "prime_residue": 17,
+      "cubic_irreducibility_prime": 19,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 1831403520,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 98,
+      "sign": 1,
+      "m": 9603,
+      "roots": [
+        941094,
+        9999,
+        9215
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        19,
+        97,
+        101,
+        739
+      ],
+      "modulus": 16523668401240,
+      "prime_residue": 47,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 2938208256000,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 98,
+      "sign": -1,
+      "m": 9603,
+      "roots": [
+        941094,
+        9999,
+        9215
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        19,
+        97,
+        101,
+        739
+      ],
+      "modulus": 16523668401240,
+      "prime_residue": 41,
+      "cubic_irreducibility_prime": 31,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 2938208256000,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 99,
+      "sign": 1,
+      "m": 1225,
+      "roots": [
+        121275,
+        1275,
+        1176
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        17,
+        19,
+        43
+      ],
+      "modulus": 128334360,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 23224320,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 99,
+      "sign": -1,
+      "m": 1225,
+      "roots": [
+        121275,
+        1275,
+        1176
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        17,
+        19,
+        43
+      ],
+      "modulus": 128334360,
+      "prime_residue": 13,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 23224320,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 100,
+      "sign": 1,
+      "m": 9999,
+      "roots": [
+        999900,
+        10403,
+        9603
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        97,
+        101,
+        103,
+        1429
+      ],
+      "modulus": 13323997200360,
+      "prime_residue": 67,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 2684731392000,
+      "point_set": "all six Weierstrass points"
+    },
+    {
+      "q": 100,
+      "sign": -1,
+      "m": 9999,
+      "roots": [
+        999900,
+        10403,
+        9603
+      ],
+      "base_bad_primes": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        97,
+        101,
+        103,
+        1429
+      ],
+      "modulus": 13323997200360,
+      "prime_residue": 19,
+      "cubic_irreducibility_prime": 13,
+      "base_2Selmer_dimension": 2,
+      "phi_M": 2684731392000,
+      "point_set": "all six Weierstrass points"
+    }
+  ]
+}
