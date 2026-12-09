@@ -263,3 +263,58 @@ Use the same Vélu expressions \(X_V,Y_V\) on the **opposite** quotient \(E_-\),
 The checker \`verify_dual_three_isogeny.py\` confirms the reverse target equation in the polynomial ring over \(\mathbb Q[A,A^{-1}]\), and confirms that its differential pullback is \(3m\) times the original \(E_-\) differential. It independently composes the two rational \(X\)-maps at \(A=1\) and verifies **identity with the exact duplication-and-addition formula for \(X([3]P)\)**. Since every coefficient and each map is homogeneous in \(A\) after \(X=A T\), that rational-function identity holds for all \(A\ne0\). The differential factors \((1/m)(3m)=3\) select \([3]\), not \([-3]\). Hence \(\widehat\alpha\alpha=[3]_{E_+}\) and \(\alpha\widehat\alpha=[3]_{E_-}\) as claimed.
 
 Both \(\Theta\) and \(\Theta'\) are now explicit rational maps on the elliptic/Jacobian correspondence. Their degrees, rational isogeny cosets, and index-six annihilator supply an executable starting point for **synchronized Mordell-Weil coefficient sieving** on the original three curves. In contrast, a purely geometric \(j\)-invariant match would not furnish this rational certificate.
+
+## S3 symmetry, the modular parameter, and rational 3-torsion characters
+
+There is a conceptual explanation for the rational 3-isogeny. Both root triples are stable under the rational order-three projectivity
+\[
+R(z)=\frac{m(z+3m)}{m-z},
+\quad
+m=21\text{ or }66.
+\]
+The **full curve lift**, for every \(A\ne0\), is the order-three automorphism
+\[
+\boxed{\rho(z,y)=
+ \left(R(z),-\frac{8m^3}{(m-z)^3}y\right).}
+\]
+The exact sextic identity is
+\[
+(m-z)^6\,\prod_{j=1}^3(R(z)^2-r_j^2)
+  =(8m^3)^2\prod_{j=1}^3(z^2-r_j^2).
+\]
+The minus sign in the \(y\)-lift matters: the displayed Möbius matrix has cube \(-8m^3 I\), and with the indicated sign the \(y\)-lift also cubes to identity (rather than to the hyperelliptic involution). Reflection \(\sigma(z,y)=(-z,y)\) satisfies \(\sigma\rho\sigma=\rho^{-1}\), including on \(y\). Thus **\(S_3\) acts rationally on every member of each family**. Together with the central hyperelliptic involution, there is a subgroup \(C_2\times S_3\) of the rational automorphism group. This symmetry was already a theme of the earlier reflected-frontier work; the present exact checks link it directly to the uniform Vélu isogenies.
+
+On the branch points, the two length-three cycles are
+\[
+(273,-28,15),\quad(-273,28,-15)
+\]
+or
+\[
+(1518,-78,55),\quad(-1518,78,-55).
+\]
+The pair of quotient \(j\)-invariants also has the standard \(X_0(3)\) parameterization
+\[
+j_+=\frac{(t+27)(t+3)^3}{t},
+\qquad
+j_-=\frac{(t+27)(t+243)^3}{t^3},
+\qquad
+t=\left(\frac{r_1-r_2+r_3}{m}\right)^2.
+\]
+Here \(t=(260/21)^2\) for the first family and \(t=(1495/66)^2\) for the second. These equations are checked in exact rationals, and the rational isogeny is independently proved by the Vélu maps above (a \(j\)-pair alone would not establish its field of definition).
+
+**Exact kernel character.** The \(E_+(A)\) 3-torsion kernel generator can be written over a specified quadratic field:
+\[
+\begin{array}{c|c|c}
+\text{branch roots}& X(P)&Y(P)\\ \hline
+(273,28,15)&-1323A &\pm75852A\sqrt{-43A}\\
+(1518,78,55)&-13068A &\pm2317392A\sqrt{-133A}
+\end{array}
+\]
+The identity \(f(X(P))=Y(P)^2\) holds for every \(A\ne0\). At \(A=1\), each 3-division polynomial factors as **one linear factor and one irreducible cubic** over \(\mathbb Q\); scaling \(X\mapsto AX\) preserves this fact. Hence the existence of a rational nontrivial 3-torsion point is equivalent to the indicated character being trivial:
+\[
+\boxed{E_+(A)(\mathbb Q)[3]\ne0
+\iff -43A\in\mathbb Q^{\times2}}
+\]
+for shape 18, and similarly \(\boxed{-133A\in\mathbb Q^{\times2}}\) for shape 7. The three open original twists have **nontrivial** kernel characters; the isogenies nevertheless exist over \(\mathbb Q\) because their **subgroups** are Galois-stable. These explicit quadratic characters identify the additional arithmetic input for a 3-isogeny descent.
+
+The source-level symbolic script \`verify_s3_torsion.py\` checks the group identities, branch cycles, six-factor sextic equation, \(X_0(3)\) parameters, irreducible cubic factors and both kernel squareclasses. No genus-two point completeness is inferred.
