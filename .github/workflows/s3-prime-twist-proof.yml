@@ -56,3 +56,27 @@ jobs:
             research/s3-infinite-prime/joint_840_atlas.json
             research/s3-infinite-prime/simultaneous_prime_ladders.json
           retention-days: 30
+
+  extended-primes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {qlo: 42, qhi: 59}
+          - {qlo: 60, qhi: 79}
+          - {qlo: 80, qhi: 89}
+          - {qlo: 90, qhi: 100}
+    defaults:
+      run:
+        working-directory: research/s3-infinite-prime
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Generate all 194 prime progression seed certificates
+        run: python extend_prime_progressions_100.py
+      - name: Independent full local Kummer replay and second-prime comparison
+        run: python verify_extended_progressions.py ${{ matrix.qlo }} ${{ matrix.qhi }}
