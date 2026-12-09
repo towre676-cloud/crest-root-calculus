@@ -97,7 +97,7 @@ def is_square_fraction(fr):
 
 def verify(record):
     q,A=record['q'],record['A']
-    assert type(q) is int and 4<=q<=41
+    assert type(q) is int and 4<=q<=100
     assert type(A) is int and 2<=abs(A)<=2000
     assert all(abs(A)%(p*p) for p in prime_divisors(A))
     m=(q-1)//gcd(q-1,q+3)
