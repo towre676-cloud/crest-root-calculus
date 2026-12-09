@@ -31,7 +31,7 @@ In the source *quintic* coordinates, the exact abscissa lists are as follows (br
 * Seed 18, \(x=42/(z-273)\): \(\infty,-1/13,-6/35,-6/43,-7/43,-7/48\).
 * Seed 7, \(x=132/(z-1518)\): \(\infty,-1/23,-11/120,-11/133,-12/133,-12/143\).
 
-Both seed-7 twist equations have the same six rational branch abscissae, although their non-rational point structures differ.
+Both seed-7 twist equations have the same six rational branch abscissae, while their coefficients differ; no assertion about extension-field point sets is made.
 
 The theorem combines an **independently derived, complete 2-Selmer calculation** with a **new effective height bound** and the separate **replayed six-class root-only/CRT height-gap certificate**. None of the three pieces alone establishes a full point list. All new computations use integers; the height-gap computation uses a compiled C++ integer enumerator and Python/SymPy only for prime enumeration, not elliptic rank calculations.
 
@@ -50,7 +50,7 @@ Y^2=\prod_{i=1}^3(X-e_i),\qquad e_i=A r_i^2.
 \]
 
 Its full rational 2-torsion is the four points \(O,(e_1,0),(e_2,0),(e_3,0)\). For any nonzero affine point the standard complete 2-descent Kummer map is
-\(P\mapsto ([X-e_1],[X-e_2])\); the third class is their product because \(Y^2=\prod(X-e_i)\). At \((e_i,0)\), substitute \((e_i-e_j)(e_i-e_k)\) for the zero component. Signed squareclasses of global points are supported on the prime divisors of \(2\prod_{i<j}(e_i-e_j)\).
+\(P\mapsto ([X-e_1],[X-e_2])\); the third class is their product because \(Y^2=\prod(X-e_i)\). At \((e_i,0)\), substitute \((e_i-e_j)(e_i-e_k)\) for the zero component. Signed squareclasses of global points are supported on the prime divisors of \(2\prod_{i<j}(e_i-e_j)\). At every odd prime outside this set, the curve has good reduction and the local Kummer image is the entire unramified squareclass plane, so no further constraints are omitted.
 
 | Twist | Signed generators \([-1,p_1,\ldots,p_s]\) | Dimension of ambient two-coordinate space | Independent local equations | Full Selmer dimension |
 |---|---|---:|---:|---:|
