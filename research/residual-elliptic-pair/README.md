@@ -206,3 +206,39 @@ Both are nonintegers. Since a CM elliptic \(j\)-invariant is an algebraic intege
 as rational endomorphism algebras: isogenies transport endomorphisms over \(\mathbb Q\), and \(E_+(A)\) has rational endomorphism algebra \(\mathbb Q\).
 
 This is the new structural target for the unresolved point lists: a rank bound for **one** rational elliptic curve determines the genus-two Jacobian rank, and the full set of two elliptic Mordell-Weil groups can be represented using one proven basis and finite 3-isogeny quotient cosets. A global Mordell-Weil sieve or other unconditional completeness proof is still required for the original three twists.
+
+## Degree-twelve square isogeny and a uniform six-exponent saturation bound
+
+The preceding structure can be made **integral enough to control the Mordell-Weil image index**. Let \(\alpha:E_+\to E_-\) be the uniform degree-three Vélu isogeny, \(\widehat\alpha\) its dual, and retain the degree-four isogenies
+\[
+\chi:E_+\times E_-\to J,\quad\psi:J\to E_+\times E_-,
+\qquad \chi\psi=[2]_J,\quad\psi\chi=[2]_{E_+\times E_-}.
+\]
+The maps are dual under the canonical principal polarizations, hence \(\deg\chi=\deg\psi=4\). Define
+\[
+\Theta:E_+^2\to J,\quad (P,Q)\longmapsto\chi(P,\alpha Q),
+\qquad
+\Theta':J\to E_+^2,\quad
+R\longmapsto(\pi_{+*}R,\widehat\alpha\,\pi_{-*}R).
+\]
+Then \(\deg\Theta=4\cdot3=\boxed{12}\) and
+\[
+\boxed{\quad\Theta'\Theta=([2],[6])\quad\text{on }E_+^2.}
+\]
+Indeed \(\psi\chi=([2],[2])\) and \(\widehat\alpha\alpha=[3]\), proving the displayed diagonal identity.
+
+For an arbitrary \(R\in J(\mathbb Q)\), write \(\psi(R)=(P,Q)\in E_+(\mathbb Q)\times E_-(\mathbb Q)\). Then
+\[
+[6]R
+ =3\chi\psi(R)
+ =\chi(3P,3Q)
+ =\chi(3P,\alpha(\widehat\alpha Q))
+ =\Theta(3P,\widehat\alpha Q).
+\]
+Consequently,
+\[
+\boxed{6J(\mathbb Q)\subseteq\Theta(E_+(\mathbb Q)^2),}
+\]
+so the finite quotient \(J(\mathbb Q)/\Theta(E_+(\mathbb Q)^2)\) is **annihilated by six**. Once a certified full basis for \(E_+(\mathbb Q)\) is available, the image \(\Theta(E_+(\mathbb Q)^2)\) is a known full-rank subgroup of \(J(\mathbb Q)\), with only a finite **2-/3-saturation budget** remaining. Its finite index is at most \(\#J(\mathbb Q)/6J(\mathbb Q)\), controlled by \(6^{2r}\) times the order of rational torsion modulo six, where \(r=\operatorname{rank}E_+(\mathbb Q)\). The exponent-six statement is unconditional and uniform in \(A\ne0\), although a numerical index, torsion basis and rank for a specific twist remain to be computed.
+
+For **exclusion** of rational curve points, it remains valid (and computationally simpler) to work in the entire product of elliptic Mordell-Weil groups, which is a necessary superset. For a **complete Jacobian Mordell-Weil sieve**, \(\Theta\) and its six-exponent bound give a concrete bounded saturation search rather than an unknown index. Neither observation establishes termination of the three point problems by itself.
