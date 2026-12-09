@@ -1,0 +1,112 @@
+# Three residual twists: exact elliptic-product sieve interface
+
+**Status (9 December 2026):** explicit global algebraic maps, involution identities, exact trace replay and a finite-index group-theoretic sieve reduction. **Not** a completed Mordell-Weil sieve, new rational-point list, or new rank certificate. This is a companion for the three remaining rational-abscissa twists from the December 9 Crest-Root research pass; it does not replace the separate quadratic Chabauty certificates.
+
+## Source models and the two quotient maps
+
+For the three cases write
+\[
+C_{A,\mathbf r}:\quad y^2=A\prod_{j=1}^3(z^2-r_j^2).
+\]
+
+| Original twist | \(A\) | Positive branch roots \(r_1,r_2,r_3\) |
+|---|---:|---|
+| \(t=-85\) | \(-85\) | \(273,28,15\) |
+| \(t=-330\) | \(330\) | \(1518,78,55\) |
+| \(t=-2210\) | \(2210\) | \(1518,78,55\) |
+
+The sign for seed 7 includes its original scale \(c=-1\), giving \(A=t c^3>0\) in the latter cases. These are the exact signed equations recorded by the source's residual-height certificate.
+
+Define two smooth elliptic curves
+\[
+\begin{aligned}
+E_+ &: v^2=A\prod_j(u-r_j^2),&
+\pi_+(z,y)&=(z^2,y),\\
+E_- &: w^2=A\prod_j(1-r_j^2t),&
+\pi_-(z,y)&=(1/z^2,y/z^3).
+\end{aligned}
+\]
+
+All coefficients and maps are over the rationals. Both maps have degree two, and their extensions across the omitted affine points exist on the smooth projective models. An exact polynomial identity is
+\[
+g(t)=t^3f(1/t),
+\qquad
+f(u)=A\prod_j(u-r_j^2),\quad g(t)=A\prod_j(1-r_j^2t).
+\]
+The pullbacks of the invariant differentials are
+\[
+\pi_+^*(du/v)=2z\,dz/y,\qquad
+\pi_-^*(dt/w)=-2\,dz/y.
+\]
+They span \(H^0(C,\Omega_C^1)\).
+
+## Exact (2,2)-splitting, without a Jacobian basis assumption
+
+Put \(\sigma(z,y)=(-z,y)\), \(\iota(z,y)=(z,-y)\) and \(\tau=\sigma\iota=(-z,-y)\). The two elliptic maps are quotient maps for \(\sigma\) and \(\tau\), respectively. The hyperelliptic involution \(\iota\) acts as \([-1]\) on \(J(C)\), hence \(\tau_*=-\sigma_*\).
+
+Let \(\chi=\pi_+^*+\pi_-^*:E_+\times E_-\to J(C)\) and \(\psi=(\pi_{+*},\pi_{-*}):J(C)\to E_+\times E_-\). The norm relations give
+\[
+\pi_+^*\pi_{+*}=1+\sigma_*,\qquad
+\pi_-^*\pi_{-*}=1+\tau_*.
+\]
+Adding them yields \(\chi\psi=[2]\) on \(J(C)\). The cross terms \(\pi_{+*}\pi_-^*,\pi_{-*}\pi_+^*\) vanish because they map opposite involution eigenspaces; each diagonal push-pull is \([2]\) by degree two. Hence
+\[
+\boxed{\ \chi\psi=[2]_{J(C)},\qquad\psi\chi=[2]_{E_+\times E_-}\ }.
+\]
+These are the two dual (2,2)-isogenies. Their kernels have order four.
+
+In particular, every class in the quotient
+\[
+(E_+\times E_-)(\mathbb Q)/\psi(J(C)(\mathbb Q))
+\]
+has order dividing two. **For an exclusion sieve, it is safe to search the full product \(E_+(\mathbb Q)\times E_-(\mathbb Q)\) instead of a saturated Jacobian Mordell-Weil group**: this is a superset of the images of rational curve points. One still needs certified full elliptic Mordell-Weil bases to enumerate product residues, and finite-level survival cannot substitute for the required global uniqueness argument. Thus this observation removes one possible input dependency for a *successful exclusion*, not the entire termination difficulty.
+
+## Complete affine rational-point test in product coordinates
+
+On these three curves, \(A\) is not a rational square, so no rational point occurs at infinity. Also
+\[
+f_C(0)=-A(r_1r_2r_3)^2,
+\]
+and \(-A\) is not a rational square, so there is no rational point with \(z=0\). Every rational point therefore lies in the nonzero affine charts of both quotient maps. For such a point,
+\[
+u\,t=1,\qquad u=z^2\in\mathbb Q^{\times 2},
+\qquad w=v/z^3.
+\]
+
+Conversely, let \((u,v)\in E_+(\mathbb Q)\) and \((t,w)\in E_-(\mathbb Q)\) be affine with \(ut=1\) and \(u\) a nonzero rational square. Then
+\[
+w^2=g(1/u)=f(u)/u^3=v^2/u^3.
+\]
+When \(v\ne0\), exactly one choice of \(z=\pm\sqrt u\) satisfies \(w=v/z^3\); it gives one point \((z,v)\in C(\mathbb Q)\). If \(v=w=0\), both signs are branch points. Thus this condition is a **complete equivalence**, not merely a necessary local test, once the elliptic groups are known.
+
+This gives the target predicate for the next global product-Mordell-Weil sieve: over the known full elliptic bases, impose \(u(P_+)u(P_-)=1\) and rational square \(u(P_+)\). At finite primes impose the reductions of the same equations on the coefficient vectors *simultaneously*. Combine any residual known-point discs with certified local uniqueness or a global height theorem.
+
+## Frobenius identity and twist reuse
+
+For any odd good prime \(p\), write \(S_C=\sum_z\chi_p(f(z^2))\), \(S_+=\sum_u\chi_p(f(u))\) and \(S_-=\sum_t\chi_p(g(t))\). As \(z\mapsto z^2\) has \(1+\chi_p(u)\) preimages in \(\mathbb F_p\),
+\[
+S_C=S_++\sum_u\chi_p(u f(u)).
+\]
+Using \(t=1/u\) for \(u\ne0\) and \(g(0)=A\) gives \(\sum_u\chi_p(u f(u))=S_--\chi_p(A)\). Counting the two infinity points when \(A\) is a square (and zero otherwise) yields the exact identity
+\[
+\boxed{\ #C(\mathbb F_p)=\#E_+(\mathbb F_p)+\#E_-(\mathbb F_p)-(p+1)\ }.
+\]
+This verifies the elliptic decomposition independently of the Jacobian-isogeny argument. The accompanying standard-library program recomputes it at 39, 38 and 37 good primes below 200, respectively, and writes the integer monic Weierstrass \(a\)-invariants of each quotient.
+
+The twists \(-330\) and \(-2210\) use the **same** roots \((1518,78,55)\). Their quotient pairs are quadratic twists of one another by
+\[
+330\cdot2210=100\cdot7293,\qquad 7293=3\cdot11\cdot13\cdot17.
+\]
+At good primes the elliptic traces therefore obey
+\[
+a_p(E_{\pm,-2210})=\left(\frac{7293}{p}\right)a_p(E_{\pm,-330}).
+\]
+Both relations were independently checked at 86 good primes below 500. This means the two outstanding cases can share one code path for the shape and local geometry; their Mordell-Weil ranks, generators and global point sets still need to be determined separately.
+
+## Reproduction and proof boundary
+
+Run the standard-library \`verify.py\` from this directory. It checks exact reciprocal cubic coefficients, rational branch mapping, normalized integer Weierstrass models, the absence of rational \(z=0\)/infinity, the finite-field trace identity, and both twist-transfer traces. The *symbolic geometric proof* of the (2,2) isogeny is written above; the finite-prime checks are an independent test, not a proof of a general theorem.
+
+This change does **not** supply saturated bases for \(E_\pm(\mathbb Q)\), a synchronized finite-index coefficient sieve, a certified uniqueness argument on the surviving local discs, or a complete rational-point list. Use the main source's six global two-cover squareclasses and height-gap theorem as necessary constraints, not as substitutes for these open steps. The existing 21/24 complete rational-abscissa results are unchanged.
+
+Classical references for norm maps and split Jacobians: Kani-Rosen elliptic quotient correspondences, and standard genus-two bielliptic involution theory. This note's contribution is the exact source-specific formula and a transparent reusable computation; it makes **no claim of historical priority** for the general (2,2)-split construction.
