@@ -91,7 +91,7 @@ def full_rows(q,sign,p,base_witnesses=None):
 
 def verify_row(row):
     q,sign,p0,M=row['q'],row['sign'],row['prime_residue'],row['modulus']
-    assert 4<=q<=41 and sign in (-1,1) and verify.is_prime(p0)
+    assert 4<=q<=100 and sign in (-1,1) and verify.is_prime(p0)
     m,roots=scan.roots(q)
     assert row['m']==m and row['roots']==list(roots)
     D=prod(roots[i]**2-roots[j]**2 for i in range(3) for j in range(i))
@@ -130,7 +130,7 @@ def verify_row(row):
     # Large p can be checked with no factorization of p*D: at each bad ell
     # the local image is transported from p0 after a local square change.
     source_e=[sign*p0*r*r for r in roots]
-    local_vs={ell:scan.local_basis(source_e,ell)[0] for ell in S0}
+    local_vs={obj["p"]:[int(w[2]) for w in obj["witness"]] for obj in base["local_data"]}
     ref=full_rows(q,sign,p0,local_vs)
     assert len(ref['ALL'])==2**(2*(len(S0)+2)-2) # rank global=2n-2
     # Independently test the next prime in the same progression.
