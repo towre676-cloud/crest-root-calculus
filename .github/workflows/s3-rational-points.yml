@@ -1,0 +1,31 @@
+name: Crest-Root S3 rational-point certificates
+on:
+  pull_request:
+    paths:
+      - 'research/residual-elliptic-pair/**'
+      - '.github/workflows/s3-rational-points.yml'
+  workflow_dispatch:
+
+jobs:
+  rational-points:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Replay exact three-twist rank and height certificates
+        run: python research/residual-elliptic-pair/certify_residual_completion.py
+      - name: Recreate 196 signed squarefree Selmer records
+        run: python research/residual-elliptic-pair/build_rankzero_census.py
+      - name: Independently verify all 196 and 60 point lists
+        run: python research/residual-elliptic-pair/verify_rankzero_census.py
+      - name: Verify generic family isogeny identities
+        run: |
+          python -m pip install sympy==1.14.0
+          python research/residual-elliptic-pair/verify_generic_s3_family.py
+          python research/residual-elliptic-pair/verify_uniform_three_isogeny.py
+          python research/residual-elliptic-pair/verify_dual_three_isogeny.py
