@@ -159,3 +159,50 @@ All these exact identities, including degree-three rational-map numerator, are v
 A certified basis for **one** quotient, plus the finite 3-isogeny cosets, is enough to parameterize the other quotient group. In particular, the two Mordell-Weil ranks are equal over \(\mathbb Q\), and both elliptic factors of the genus-two Jacobian have that rank. A product sieve may therefore be formulated using one rank-\(r\) integer coefficient vector per factor, shared known group data and finitely many 3-isogeny cosets. This does not prove that the remaining rank is one, nor that any particular coset survives, nor does it replace the global height/uniqueness argument.
 
 The two \(-330,-2210\) examples are additionally quadratic twists of the **same** pair of 3-isogenous models by character \(7293\). Thus one can share the rational-map templates and local descent across both while maintaining distinct arithmetic coset and rank certificates.
+
+## Uniform theorem for both entire twist families
+
+The numerical isogenies above are instances of an exact **one-parameter identity over the rational function field \(\mathbb Q(A)\)**. Fix one of the two root triples, put \(s_j=r_j^2\), and set
+\[
+S=s_1+s_2+s_3,\quad Q=s_1s_2+s_1s_3+s_2s_3,\quad P=s_1s_2s_3.
+\]
+For **every nonzero rational \(A\)** the normalized elliptic quotients are
+\[
+\begin{aligned}
+E_+(A)&:\quad Y^2=X^3-ASX^2+A^2QX-A^3P,\\
+E_-(A)&:\quad W^2=T^3+AQ T^2+A^2SP T+A^3P^2.
+\end{aligned}
+\]
+All the following integers are exact:
+
+| Roots | \(S\) | \(Q\) | \(P\) | \(m\) | \(R\) | \(\delta\) |
+|---|---:|---:|---:|---:|---:|---:|
+| \(273,28,15\) | 75538 | 75376161 | 13146915600 | 21 | -1323 | 82153 |
+| \(1518,78,55\) | 2313433 | 21008491416 | 42409009328400 | 66 | -13068 | 2378773 |
+
+The rational 3-isogeny kernel has \(X\)-coordinate \(\rho=AR\), its Vélu function uses \(v=2f'(\rho)\), \(h=f(\rho)\), and its final isomorphism to the opposite quotient is
+\[
+(T,W)=\left(m^2(X_V-A\delta),\ m^3Y_V\right).
+\]
+Each identity is polynomial/rational in \(A\). More precisely, \(v=A^2v_0\), \(h=A^3h_0\), and substituting \(X=AZ\) reduces each equality to a polynomial identity over \(\mathbb Q[Z]\) after removing a nonzero power of \(A\). Thus verifying the defining identities over \(\mathbb Q[A,A^{-1}]\) proves them for **all** \(A\ne0\), not just three sampled twists. The standalone \`verify_uniform_three_isogeny.py\` checks all of these identities symbolically, including the differential and degree.
+
+**Corollary (Q-isogenous square, for every twist).** The genus-two Jacobian satisfies
+\[
+\boxed{J(C_{A,\mathbf r})\sim_{\mathbb Q}E_+(A)^2,\qquad
+\operatorname{rank}J(C_{A,\mathbf r})(\mathbb Q)
+=2\,\operatorname{rank}E_+(A)(\mathbb Q).}
+\]
+Indeed \(J\) is \(\mathbb Q\)-(2,2)-isogenous to \(E_+\times E_-\), and \(E_-\) is \(\mathbb Q\)-3-isogenous to \(E_+\). This rank equality is unconditional **as a relation** and does not assign a numerical rank to an individual twist. The source elliptic \(j\)-invariants are
+\[
+j_{\mathbf r=(273,28,15)}
+=\frac{26031421522845051769}{5797789779600},\quad
+j_{\mathbf r=(1518,78,55)}
+=\frac{26729925166733144545311409}{184733644634510400}.
+\]
+Both are nonintegers. Since a CM elliptic \(j\)-invariant is an algebraic integer, neither curve has complex multiplication. Consequently, for these two families
+\[
+\operatorname{End}_{\mathbb Q}^0(J(C_{A,\mathbf r}))\simeq M_2(\mathbb Q)
+\]
+as rational endomorphism algebras: isogenies transport endomorphisms over \(\mathbb Q\), and \(E_+(A)\) has rational endomorphism algebra \(\mathbb Q\).
+
+This is the new structural target for the unresolved point lists: a rank bound for **one** rational elliptic curve determines the genus-two Jacobian rank, and the full set of two elliptic Mordell-Weil groups can be represented using one proven basis and finite 3-isogeny quotient cosets. A global Mordell-Weil sieve or other unconditional completeness proof is still required for the original three twists.
