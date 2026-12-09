@@ -318,3 +318,17 @@ The identity \(f(X(P))=Y(P)^2\) holds for every \(A\ne0\). At \(A=1\), each 3-di
 for shape 18, and similarly \(\boxed{-133A\in\mathbb Q^{\times2}}\) for shape 7. The three open original twists have **nontrivial** kernel characters; the isogenies nevertheless exist over \(\mathbb Q\) because their **subgroups** are Galois-stable. These explicit quadratic characters identify the additional arithmetic input for a 3-isogeny descent.
 
 The source-level symbolic script \`verify_s3_torsion.py\` checks the group identities, branch cycles, six-factor sextic equation, \(X_0(3)\) parameters, irreducible cubic factors and both kernel squareclasses. No genus-two point completeness is inferred.
+
+## December 9 closure and bounded census
+
+The three residual **rational** twist point lists **are now complete at all heights**. See [RESIDUAL_POINT_LISTS_THEOREM.md](RESIDUAL_POINT_LISTS_THEOREM.md), the standard-library exact [2-Selmer and height verifier](certify_residual_completion.py), the independent [height Bézout receipt](height_bezout.json) and the [pinned CRT gap receipt](height_gap_certificate.json). The complete preceding height-gap archive was separately replayed from its exact SHA-256 source: 129,545,136 two-cover assignments, 96,768 CRT lattices and zero nonbranch squares within the required height boxes. The three new 2-Selmer dimensions are all 3, so all elliptic quotient ranks are at most one; exact abscissa height ceilings 98,860,336, 2,402,813,982, 2,402,813,982 are far below the respective checked gaps. Each curve has exactly its six rational Weierstrass points. The original 21-of-24 panel thus becomes **24/24**, assuming the already established first 21 entries.
+
+An independent bounded survey of **196 signed squarefree parameter inputs** on the same two root triples also gives **60 additional complete six-point lists** by exact rank-zero 2-Selmer certificates and good-prime torsion reduction. See [RANKZERO_TWIST_CENSUS.md](RANKZERO_TWIST_CENSUS.md), [census generator](build_rankzero_census.py), [separate verifier](verify_rankzero_census.py) and [60-result summary](rankzero_census_summary.json). One exceptional twist (shape q=13, A=-43) has twelve rational elliptic torsion points including 3-torsion; all its nonbranch torsion abscissae fail the required rational-square test. No rank-completeness claim is made for the other 136 survey inputs, and no arbitrary number-field list or general effective Mordell algorithm follows.
+
+Fast integration commands from this directory:
+
+    python certify_residual_completion.py
+    python build_rankzero_census.py
+    python verify_rankzero_census.py
+
+The fast residual checker validates the **archived** CRT receipt in this PR; it does not itself redo the 129-million-assignment enumeration. Replay the complete separately archived Crest-Root-Residual-Height-Gap.zip with bash replay.sh and its displayed source SHA-256 for full independent regeneration before publication. All new rational-point results remain in a review-only draft pull request, not merged into main.
