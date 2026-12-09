@@ -110,3 +110,52 @@ Run the standard-library \`verify.py\` from this directory. It checks exact reci
 This change does **not** supply saturated bases for \(E_\pm(\mathbb Q)\), a synchronized finite-index coefficient sieve, a certified uniqueness argument on the surviving local discs, or a complete rational-point list. Use the main source's six global two-cover squareclasses and height-gap theorem as necessary constraints, not as substitutes for these open steps. The existing 21/24 complete rational-abscissa results are unchanged.
 
 Classical references for norm maps and split Jacobians: Kani-Rosen elliptic quotient correspondences, and standard genus-two bielliptic involution theory. This note's contribution is the exact source-specific formula and a transparent reusable computation; it makes **no claim of historical priority** for the general (2,2)-split construction.
+
+## Further result: explicit rational 3-isogeny between the two quotients
+
+The two elliptic factors are **not unrelated**: for each of the three twists they are linked over \(\mathbb Q\) by a degree-three isogeny. This is stronger than the geometric \(j\)-invariant relation suggested by the modular curve \(X_0(3)\). The precise source rational three-torsion kernel and rational target coordinate change are:
+
+| Twist | \(r\), the kernel 3-division abscissa on \(E_+\) | \(m\) | \(d\) |
+|---|---:|---:|---:|
+| \(-85\) | \(112455\) | \(21\) | \(-6983005\) |
+| \(-330\) | \(-4312440\) | \(66\) | \(784995090\) |
+| \(-2210\) | \(-28880280\) | \(66\) | \(5257088330\) |
+
+Write the integral normalized \(E_+\) model as \(Y^2=f(X)=X^3+a_2X^2+a_4X+a_6\), where the normalization in \`verify.py\` is \(X=c_3u,\ Y=c_3v\) for \(v^2=c_3u^3+c_2u^2+c_1u+c_0\). For each row the rational number \(r\) satisfies the **exact** 3-division-polynomial identity
+
+\[
+3r^4+4a_2r^3+6a_4r^2+12a_6r+4a_2a_6-a_4^2=0.
+\]
+
+Thus the subgroup \(\{O,\pm P\}\), with \(X(P)=r\), is stable under \(\mathrm{Gal}(\overline{\mathbb Q}/\mathbb Q)\). The generator \(P\) need not itself be rational. Set \(v=2f'(r)\) and \(h=f(r)\). Vélu's rational functions for this subgroup are
+
+\[
+X_V=X+\frac{v}{X-r}+\frac{4h}{(X-r)^2},\qquad
+Y_V=Y\left(1-\frac{v}{(X-r)^2}-\frac{8h}{(X-r)^3}\right).
+\]
+
+They satisfy \(Y_V^2=X_V^3+a_2X_V^2+(a_4-5v)X_V+(a_6-4a_2v-7(4h+rv))\) **identically** after substituting \(Y^2=f(X)\). The coordinate change
+
+\[
+\boxed{X_-=m^2(X_V-d),\qquad Y_-=m^3Y_V}
+\]
+
+transforms that Vélu quotient **over \(\mathbb Q\)** into the integral normalized \(E_-\) equation for each of the three rows. It is an explicit separable isogeny \(\alpha:E_+\to E_-\) of degree three, with differential relation
+
+\[
+\alpha^*(dX_-/Y_-)=(1/m)\,dX/Y.
+\]
+
+All these exact identities, including degree-three rational-map numerator, are verified by \`verify_three_isogeny.py\` using SymPy polynomial arithmetic. The candidate kernels and coordinate changes are explicit witnesses, not numerical recognition; the checker substitutes them directly into the two actual cubic equations. It does not claim their discovery was new to the literature.
+
+**Mordell-Weil sieve consequence.** Let \(\widehat\alpha:E_-\to E_+\) denote its standard dual, so \(\alpha\widehat\alpha=[3]_{E_-}\). Consequently
+
+\[
+3E_-(\mathbb Q)\subseteq \alpha(E_+(\mathbb Q)),
+\quad E_-(\mathbb Q)/\alpha(E_+(\mathbb Q))
+\text{ is finite and killed by }3.
+\]
+
+A certified basis for **one** quotient, plus the finite 3-isogeny cosets, is enough to parameterize the other quotient group. In particular, the two Mordell-Weil ranks are equal over \(\mathbb Q\), and both elliptic factors of the genus-two Jacobian have that rank. A product sieve may therefore be formulated using one rank-\(r\) integer coefficient vector per factor, shared known group data and finitely many 3-isogeny cosets. This does not prove that the remaining rank is one, nor that any particular coset survives, nor does it replace the global height/uniqueness argument.
+
+The two \(-330,-2210\) examples are additionally quadratic twists of the **same** pair of 3-isogenous models by character \(7293\). Thus one can share the rational-map templates and local descent across both while maintaining distinct arithmetic coset and rank certificates.
