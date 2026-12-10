@@ -1,0 +1,138 @@
+name: Certified S3 height and rank-one point-list replay
+on:
+  push:
+    branches: [research/s3-rankone-density-q-uniform-20261209]
+    paths:
+      - 'research/s3-density-height/**'
+      - '.github/workflows/s3-density-height-proof.yml'
+  pull_request:
+    paths:
+      - 'research/s3-density-height/**'
+      - '.github/workflows/s3-density-height-proof.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-algebra-and-density:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: research/s3-density-height
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install exact symbolic algebra
+        run: python -m pip install sympy==1.14.0
+      - name: Bring in inherited exact source and data
+        run: |
+          cp ../s3-infinite-prime/scan_s3.py .
+          cp ../s3-infinite-prime/local_kummer.py .
+          cp ../s3-infinite-prime/fast_periodic_rank.py .
+          cp ../s3-infinite-prime/joint_840_atlas.json .
+          cp ../s3-infinite-prime/prime_progressions_100.json .
+      - name: Regenerate exact signed-squarefree q4..41 census
+        run: python scan_s3.py s3_census.json
+      - name: Regenerate all 152192 quadratic-character signatures
+        run: |
+          python character_atlas.py 4 100
+          python - <<'PY_AGG'
+          import json
+          from pathlib import Path
+          obj=json.loads(Path('character_atlas_4_100.json').read_text())
+          obj['signature_total']=sum(r['signature_count'] for r in obj['rows'])
+          assert obj['signature_total']==152192
+          Path('prime_character_atlas_4_100.json').write_text(json.dumps(obj,indent=1)+'\n')
+          PY_AGG
+      - name: Recompute all 3492 local Kummer images independently
+        run: |
+          python make_local_witnesses.py
+          python verify_local_witnesses.py local_kummer_witnesses_4_100.json
+      - name: Recompute and independently verify 97 complete Bezout certificates
+        run: |
+          python height_oracle.py 4 100
+          python verify_height_oracle.py height_oracle_4_100.json
+          python universal_q_twist_bound.py height_oracle_4_100.json
+          python rational_parameter_bound.py
+      - name: Compute 194 signed twist cutoffs and exact lower densities
+        run: |
+          cp twist_cutoff_prime_density_4_100.csv /tmp/frozen-cutoffs.csv
+          python make_twist_cutoff.py
+          python verify_twist_cutoff.py
+          python - <<'PY_CSV'
+          import csv
+          def rows(path):
+              with open(path,newline='') as f:
+                  return list(csv.DictReader(f))
+          expected=rows('/tmp/frozen-cutoffs.csv')
+          generated=rows('twist_cutoff_prime_density_4_100.csv')
+          assert len(expected)==len(generated)==194
+          assert expected==generated,'integer cutoff data differ'
+          print('PASS 194 exact frozen density/cutoff CSV rows')
+          PY_CSV
+      - name: Cross-check against prior census, 840 atlas, and 194 seeds
+        run: |
+          python test_character_atlas.py
+          python test_actual_prime_representatives.py 4 5 9 13 23 83
+      - uses: actions/upload-artifact@v4
+        with:
+          name: s3-exact-density-height-certificate
+          path: |
+            research/s3-density-height/height_oracle_4_100.json
+            research/s3-density-height/prime_character_atlas_4_100.json
+            research/s3-density-height/local_kummer_witnesses_4_100.json
+            research/s3-density-height/twist_cutoff_prime_density_4_100.json
+          retention-days: 30
+
+  q5-exhaustive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: research/s3-density-height
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install independent Boost multiprecision headers
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libboost-dev
+      - name: Build two independent full bounded search implementations
+        run: |
+          g++ -O3 -std=c++17 verify_q5_rankone_sieve.cpp -o /tmp/q5-primary
+          g++ -O3 -std=c++17 verify_q5_independent.cpp -o /tmp/q5-independent
+      - name: Verify all 46 q5 twists to the global height ceiling
+        run: |
+          /tmp/q5-primary 52129 q5_rankone_cases.txt > /tmp/q5-primary.log
+          /tmp/q5-independent 52129 q5_rankone_cases.txt > /tmp/q5-independent.log
+          grep -q 'RESULT B=52129 A=46 terminal_pairs=3111 gcd_primitive=1872 rational_nonbranch=0' /tmp/q5-primary.log
+          grep -q 'INDEPENDENT RESULT B=52129 A=46 terminal_pairs=3111 gcd_primitive=1872 rational_nonbranch=0' /tmp/q5-independent.log
+
+  q7-exhaustive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {first: 1, last: 40000, modular: 3546, primitive: 2182}
+          - {first: 40001, last: 80000, modular: 10894, primitive: 6662}
+          - {first: 80001, last: 111662, modular: 13885, primitive: 8485}
+    defaults:
+      run:
+        working-directory: research/s3-density-height
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install independent Boost multiprecision headers
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libboost-dev
+      - name: Build two independently implemented full bounded sieves
+        run: |
+          g++ -O3 -std=c++17 verify_q7_rankone_sieve.cpp -o /tmp/q7-primary
+          g++ -O3 -std=c++17 verify_q7_independent.cpp -o /tmp/q7-independent
+      - name: Exhaust full q7 denominator block with both implementations
+        run: |
+          /tmp/q7-primary 111662 q7_rankone_cases.txt ${{ matrix.first }} ${{ matrix.last }} > /tmp/q7-primary.log
+          /tmp/q7-independent 111662 q7_rankone_cases.txt ${{ matrix.first }} ${{ matrix.last }} > /tmp/q7-independent.log
+          grep -q 'A=49 terminal_pairs=${{ matrix.modular }} gcd_primitive=${{ matrix.primitive }} rational_nonbranch=0' /tmp/q7-primary.log
+          grep -q 'A=49 bstart=${{ matrix.first }} bend=${{ matrix.last }} terminal_pairs=${{ matrix.modular }} gcd_primitive=${{ matrix.primitive }} rational_nonbranch=0' /tmp/q7-independent.log
