@@ -9,6 +9,7 @@ from pathlib import Path
 from fractions import Fraction as F
 import csv,json,math,sys
 import sympy as s
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'s3-infinite-prime'))
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'s3-density-height'))
 from height_oracle import coeffs,matrix,floor_nth_root
 
