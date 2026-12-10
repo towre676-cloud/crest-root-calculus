@@ -1,0 +1,93 @@
+name: S3 350 rational-point factor sieve certificates
+on:
+  pull_request:
+    paths:
+      - 'research/s3-linear-factor/**'
+      - '.github/workflows/s3-linear-factor-350.yml'
+  push:
+    branches:
+      - research/s3-linear-factor-350-20261210
+    paths:
+      - 'research/s3-linear-factor/**'
+      - '.github/workflows/s3-linear-factor-350.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit-350:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: research/s3-linear-factor
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install native exact-integer header dependency
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libboost-dev
+      - name: Regenerate all 3724 source Selmer rows
+        run: python ../s3-infinite-prime/scan_s3.py ../s3-density-height/s3_census.json
+      - name: Regenerate and compare every signed case list and rational Fricke chart
+        run: |
+          cp next_shapes.json /tmp/next_shapes.json
+          python prepare_next_shapes.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          assert json.loads(Path('next_shapes.json').read_text())==json.loads(Path('/tmp/next_shapes.json').read_text())
+          print('PASS all 8 source rank-one lists and chart bounds')
+          PY
+      - name: Independently inspect all 28 archived finite searches
+        run: |
+          cp dual_factor_350_receipt.json /tmp/dual_factor_350_receipt.json
+          python verify_dual_factor_receipts.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          generated=json.loads(Path('dual_factor_350_receipt.json').read_text())
+          frozen=json.loads(Path('/tmp/dual_factor_350_receipt.json').read_text())
+          from hashlib import sha256
+          for k,v in frozen.items():
+              if k=='fricke_height_sha256':
+                  continue
+              assert generated[k]==v,(k,'independent case-list or arithmetic record changed')
+          raw=Path('../s3-belyi/fricke_height_4_100.csv').read_bytes()
+          original_crlf=b'\r\n'.join(raw.splitlines())+b'\r\n'
+          assert sha256(original_crlf).hexdigest()==frozen['fricke_height_sha256']
+          print('PASS Fricke source byte hash under original CRLF convention')
+          assert generated['new_complete_lists']==350
+          assert generated['total_complete_lists']==1709
+          print('PASS all 350 complete six-point lists and source-bound output fields')
+          PY
+      - name: Compile and test the original generator on genuine nonbranch positive controls
+        run: |
+          g++ -std=c++17 -O3 -Wall -Wextra -Werror squareclass_factor_sieve.cpp -o sieve
+          python test_controls.py
+
+  regenerate-all-28:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        q: [8,11,12,13,17,18,21,27]
+    defaults:
+      run:
+        working-directory: research/s3-linear-factor
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Boost integer headers
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libboost-dev
+      - name: Generate inherited source data and exact native engine
+        run: |
+          python ../s3-infinite-prime/scan_s3.py ../s3-density-height/s3_census.json
+          g++ -std=c++17 -O3 -Wall -Wextra -Werror squareclass_factor_sieve.cpp -o sieve
+      - name: Byte-reproduce every archived output for q
+        run: python replay_full.py --q ${{ matrix.q }} --jobs 4

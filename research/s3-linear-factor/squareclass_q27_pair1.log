@@ -1,0 +1,53 @@
+CASE B=5483788 m=90 roots=315,234,10 twists=38 selected=1 primitive_pair=(5,13) mod=130 bad_primes=2,3,5,7,13,61,
+TWIST A=-78 x_list=65298 v_list=76845 pair_congruence=16630595 sign=1789965 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-73 x_list=72915 v_list=85810 pair_congruence=20700100 sign=2230513 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-69 x_list=78890 v_list=92842 pair_congruence=24179662 sign=2606143 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-59 x_list=73769 v_list=86822 pair_congruence=21129756 sign=2276093 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-53 x_list=74240 v_list=87372 pair_congruence=21434952 sign=2307222 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-51 x_list=81108 v_list=95457 pair_congruence=25550324 sign=2753959 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-46 x_list=78890 v_list=92842 pair_congruence=24179662 sign=2606143 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-43 x_list=75228 v_list=88536 pair_congruence=22004870 sign=2370296 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-38 x_list=80256 v_list=94447 pair_congruence=24950755 sign=2689449 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-37 x_list=76006 v_list=89451 pair_congruence=22482727 sign=2421856 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=-22 a=11933 b=4896139 selected_pair=1
+TWIST A=-22 x_list=84965 v_list=99994 pair_congruence=27927915 sign=3009976 local_pass=1 primitive=1 exact_squares=1 hits=0
+TWIST A=-21 x_list=65298 v_list=76845 pair_congruence=16630595 sign=1789965 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-17 x_list=81108 v_list=95457 pair_congruence=25550324 sign=2753959 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-15 x_list=65298 v_list=76845 pair_congruence=16630595 sign=1789965 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-6 x_list=65298 v_list=76845 pair_congruence=16630595 sign=1789965 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-2 x_list=65298 v_list=76845 pair_congruence=16630595 sign=1789965 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=5 x_list=65298 v_list=76845 pair_congruence=16630595 sign=14834627 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=6 a=431587 b=686935 selected_pair=1
+SURVIVOR A=6 a=529945 b=1763348 selected_pair=1
+SURVIVOR A=6 a=1230121 b=2119570 selected_pair=1
+TWIST A=6 x_list=65298 v_list=76845 pair_congruence=16630595 sign=14834627 local_pass=12 primitive=3 exact_squares=3 hits=0
+TWIST A=10 x_list=65298 v_list=76845 pair_congruence=16630595 sign=14834627 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=14 a=4052916 b=5036525 selected_pair=1
+TWIST A=14 x_list=65298 v_list=76845 pair_congruence=16630595 sign=14834627 local_pass=1 primitive=1 exact_squares=0 hits=0
+TWIST A=15 x_list=65298 v_list=76845 pair_congruence=16630595 sign=14834627 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=21 a=223171 b=1631515 selected_pair=1
+TWIST A=21 x_list=65298 v_list=76845 pair_congruence=16630595 sign=14834627 local_pass=3 primitive=1 exact_squares=0 hits=0
+TWIST A=23 x_list=78890 v_list=92842 pair_congruence=24179662 sign=21566287 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=31 a=761373 b=4200925 selected_pair=1
+TWIST A=31 x_list=77001 v_list=90620 pair_congruence=22992840 sign=20508846 local_pass=1 primitive=1 exact_squares=0 hits=0
+TWIST A=34 x_list=81108 v_list=95457 pair_congruence=25550324 sign=22788928 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=35 x_list=65298 v_list=76845 pair_congruence=16630595 sign=14834627 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=37 a=38883 b=40555 selected_pair=1
+SURVIVOR A=37 a=678821 b=706985 selected_pair=1
+SURVIVOR A=37 a=404989 b=2380210 selected_pair=1
+TWIST A=37 x_list=76006 v_list=89451 pair_congruence=22482727 sign=20053906 local_pass=79 primitive=3 exact_squares=0 hits=0
+SURVIVOR A=42 a=598924 b=3284735 selected_pair=1
+TWIST A=42 x_list=65298 v_list=76845 pair_congruence=16630595 sign=14834627 local_pass=1 primitive=1 exact_squares=0 hits=0
+TWIST A=43 x_list=75228 v_list=88536 pair_congruence=22004870 sign=19627682 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=47 x_list=74794 v_list=88029 pair_congruence=21777530 sign=19424486 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=53 a=2115997 b=4269845 selected_pair=1
+TWIST A=53 x_list=74240 v_list=87372 pair_congruence=21434952 sign=19120931 local_pass=1 primitive=1 exact_squares=0 hits=0
+TWIST A=55 x_list=84965 v_list=99994 pair_congruence=27927915 sign=24910147 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=57 x_list=80256 v_list=94447 pair_congruence=24950755 sign=22253948 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=58 x_list=77395 v_list=91088 pair_congruence=23374009 sign=20849363 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=59 x_list=73769 v_list=86822 pair_congruence=21129756 sign=18846904 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=71 a=1478169 b=2811161 selected_pair=1
+TWIST A=71 x_list=73019 v_list=85938 pair_congruence=20706881 sign=18469925 local_pass=1 primitive=1 exact_squares=0 hits=0
+TWIST A=78 x_list=65298 v_list=76845 pair_congruence=16630595 sign=14834627 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=79 x_list=72617 v_list=85465 pair_congruence=20571827 sign=18348808 local_pass=0 primitive=0 exact_squares=0 hits=0
+RESULT B=5483788 index_start=0 index_end=38 A=38 pair_congruence=792003425 sign=437257238 local_pass=100 primitive=13 exact_squares=4 rational_nonbranch=0

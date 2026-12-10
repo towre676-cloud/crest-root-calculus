@@ -1,0 +1,16 @@
+CASE B=23353093 m=210 roots=798,510,35 twists=43 selected=1 primitive_pair=(7,17) mod=238 bad_primes=2,3,5,7,17,19,109,
+SURVIVOR A=-79 a=100279 b=939568 selected_pair=1
+TWIST A=-79 x_list=199120 v_list=236618 pair_congruence=98890099 sign=15970450 local_pass=20 primitive=1 exact_squares=1 hits=0
+TWIST A=-78 x_list=228647 v_list=271696 pair_congruence=129129907 sign=20860122 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=-77 a=438191 b=10370563 selected_pair=1
+TWIST A=-77 x_list=232972 v_list=276836 pair_congruence=133885042 sign=21631422 local_pass=2 primitive=1 exact_squares=0 hits=0
+SURVIVOR A=-74 a=569466 b=3878759 selected_pair=1
+TWIST A=-74 x_list=208419 v_list=247656 pair_congruence=107922191 sign=17430111 local_pass=6 primitive=1 exact_squares=0 hits=0
+TWIST A=-67 x_list=200850 v_list=238671 pair_congruence=101791182 sign=16436651 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-66 x_list=232972 v_list=276836 pair_congruence=133885042 sign=21631422 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-65 x_list=228647 v_list=271696 pair_congruence=129129907 sign=20860122 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-62 x_list=211139 v_list=250899 pair_congruence=112386570 sign=18151094 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-55 x_list=232972 v_list=276836 pair_congruence=133885042 sign=21631422 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-46 x_list=216316 v_list=257044 pair_congruence=115943830 sign=18724405 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-41 x_list=206941 v_list=245905 pair_congruence=107967282 sign=17438929 local_pass=0 primitive=0 exact_squares=0 hits=0
+RESULT B=23353093 index_start=0 index_end=11 A=11 pair_congruence=1304816094 sign=210766150 local_pass=28 primitive=3 exact_squares=1 rational_nonbranch=0

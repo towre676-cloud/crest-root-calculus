@@ -1,0 +1,29 @@
+CASE B=23353093 m=210 roots=798,510,35 twists=43 selected=0 primitive_pair=(5,19) mod=190 bad_primes=2,3,5,7,17,19,109,
+SURVIVOR A=55 a=1520798 b=6644635 selected_pair=0
+TWIST A=55 x_list=246298 v_list=276836 pair_congruence=111100162 sign=92813536 local_pass=3 primitive=1 exact_squares=1 hits=0
+SURVIVOR A=58 a=10026205 b=10274059 selected_pair=0
+TWIST A=58 x_list=224363 v_list=252194 pair_congruence=92622897 sign=77374797 local_pass=2 primitive=1 exact_squares=1 hits=0
+SURVIVOR A=59 a=410687 b=1773607 selected_pair=0
+SURVIVOR A=59 a=13912788 b=17581621 selected_pair=0
+SURVIVOR A=59 a=12953827 b=20550315 selected_pair=0
+TWIST A=59 x_list=213861 v_list=240380 pair_congruence=84052056 sign=70217425 local_pass=13 primitive=3 exact_squares=1 hits=0
+TWIST A=61 x_list=213452 v_list=239918 pair_congruence=83435008 sign=69698354 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=62 x_list=223216 v_list=250899 pair_congruence=91660152 sign=76568503 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=65 a=5504509 b=15968555 selected_pair=0
+TWIST A=65 x_list=241719 v_list=271696 pair_congruence=107228909 sign=89576738 local_pass=1 primitive=1 exact_squares=1 hits=0
+TWIST A=69 x_list=228689 v_list=257044 pair_congruence=96070658 sign=80254251 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=70 a=8300587 b=21071885 selected_pair=0
+TWIST A=70 x_list=189271 v_list=212738 pair_congruence=65603468 sign=54805492 local_pass=1 primitive=1 exact_squares=0 hits=0
+SURVIVOR A=77 a=18842528 b=20107045 selected_pair=0
+SURVIVOR A=77 a=10194811 b=18429245 selected_pair=0
+TWIST A=77 x_list=246298 v_list=276836 pair_congruence=111100162 sign=92813536 local_pass=2 primitive=2 exact_squares=1 hits=0
+SURVIVOR A=79 a=6810201 b=7147190 selected_pair=0
+SURVIVOR A=79 a=6389339 b=12427252 selected_pair=0
+SURVIVOR A=79 a=12050183 b=15548060 selected_pair=0
+SURVIVOR A=79 a=15803653 b=16790744 selected_pair=0
+SURVIVOR A=79 a=17719723 b=19122044 selected_pair=0
+SURVIVOR A=79 a=11900251 b=20964037 selected_pair=0
+SURVIVOR A=79 a=6571231 b=20293335 selected_pair=0
+SURVIVOR A=79 a=6810151 b=21674963 selected_pair=0
+TWIST A=79 x_list=210507 v_list=236618 pair_congruence=81408209 sign=68007786 local_pass=10 primitive=8 exact_squares=2 hits=0
+RESULT B=23353093 index_start=33 index_end=43 A=10 pair_congruence=924281681 sign=772130418 local_pass=32 primitive=17 exact_squares=7 rational_nonbranch=0

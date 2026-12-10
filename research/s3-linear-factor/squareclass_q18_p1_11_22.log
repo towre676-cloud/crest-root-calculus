@@ -1,0 +1,22 @@
+CASE B=23353093 m=210 roots=798,510,35 twists=43 selected=1 primitive_pair=(7,17) mod=238 bad_primes=2,3,5,7,17,19,109,
+SURVIVOR A=-39 a=279599 b=6626879 selected_pair=1
+TWIST A=-39 x_list=228647 v_list=271696 pair_congruence=129129907 sign=20860122 local_pass=3 primitive=1 exact_squares=1 hits=0
+SURVIVOR A=-37 a=3099769 b=18876065 selected_pair=1
+SURVIVOR A=-37 a=2436474 b=19244695 selected_pair=1
+SURVIVOR A=-37 a=1361887 b=19055264 selected_pair=1
+SURVIVOR A=-37 a=685763 b=22367877 selected_pair=1
+SURVIVOR A=-37 a=787801 b=22958041 selected_pair=1
+TWIST A=-37 x_list=208419 v_list=247656 pair_congruence=107922191 sign=17430111 local_pass=5 primitive=5 exact_squares=2 hits=0
+TWIST A=-33 x_list=232972 v_list=276836 pair_congruence=133885042 sign=21631422 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-30 x_list=179037 v_list=212738 pair_congruence=80885243 sign=13058954 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-29 x_list=212227 v_list=252194 pair_congruence=111759949 sign=18049939 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-26 x_list=228647 v_list=271696 pair_congruence=129129907 sign=20860122 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=-21 a=463947 b=6311713 selected_pair=1
+TWIST A=-21 x_list=179037 v_list=212738 pair_congruence=80885243 sign=13058954 local_pass=3 primitive=1 exact_squares=0 hits=0
+SURVIVOR A=-17 a=1644159 b=11415271 selected_pair=1
+TWIST A=-17 x_list=179037 v_list=212738 pair_congruence=80885243 sign=13058954 local_pass=2 primitive=1 exact_squares=0 hits=0
+SURVIVOR A=-14 a=1799723 b=14194509 selected_pair=1
+TWIST A=-14 x_list=179037 v_list=212738 pair_congruence=80885243 sign=13058954 local_pass=1 primitive=1 exact_squares=1 hits=0
+TWIST A=-13 x_list=228647 v_list=271696 pair_congruence=129129907 sign=20860122 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-10 x_list=179037 v_list=212738 pair_congruence=80885243 sign=13058954 local_pass=0 primitive=0 exact_squares=0 hits=0
+RESULT B=23353093 index_start=11 index_end=22 A=11 pair_congruence=1145383118 sign=184986608 local_pass=14 primitive=9 exact_squares=4 rational_nonbranch=0
