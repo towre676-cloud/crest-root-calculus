@@ -1,0 +1,31 @@
+name: General split hyperelliptic factor solver certificates
+on:
+  pull_request:
+    paths:
+      - 'research/generic-split-sieve/**'
+      - '.github/workflows/generic-split-hyperelliptic.yml'
+  push:
+    branches:
+      - research/generic-split-hyperelliptic-sieve-20261210
+    paths:
+      - 'research/generic-split-sieve/**'
+      - '.github/workflows/generic-split-hyperelliptic.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-general-solver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research/generic-split-sieve
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Randomized, nonmonic and all-factor-pair independent controls
+        run: python -m unittest -v test_generic_split_sieve
+      - name: Recover nonbranch points on the positive-control genus-two curve
+        run: python generic_split_sieve.py
