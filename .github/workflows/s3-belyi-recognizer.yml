@@ -1,0 +1,48 @@
+name: S3 Belyi cover and sextic recognizer exact proof
+on:
+  push:
+    branches:
+      - research/s3-belyi-recognizer-q4-20261210
+    paths:
+      - 'research/s3-belyi/**'
+      - '.github/workflows/s3-belyi-recognizer.yml'
+  pull_request:
+    paths:
+      - 'research/s3-belyi/**'
+      - '.github/workflows/s3-belyi-recognizer.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-symbolic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: research/s3-belyi
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned symbolic dependency
+        run: python -m pip install sympy==1.14.0
+      - name: Reproduce exact modular and branch-root polynomial identities
+        run: python verify_belyi.py
+      - name: Independently replay 97 plus 150 rational and 500 negative recognizer tests
+        run: python -m unittest -v test_recognize test_isogeny_certificate test_galois
+      - name: Construct source-specific exact 3-isogeny certificates
+        run: |
+          python recognize_s3.py 60 35 3 > q4_recognizer.json
+          python s3_isogeny_certificate.py -85 273 28 15 > residual_isogeny.json
+          python galois_specialization.py 2 --primes 7 11 13 17 > s3_frobenius.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: s3-belyi-galois-and-isogeny-receipts
+          path: |
+            research/s3-belyi/q4_recognizer.json
+            research/s3-belyi/residual_isogeny.json
+            research/s3-belyi/s3_frobenius.json
+          retention-days: 30
