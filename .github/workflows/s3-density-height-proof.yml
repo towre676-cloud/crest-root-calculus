@@ -32,6 +32,7 @@ jobs:
         run: |
           cp ../s3-infinite-prime/scan_s3.py .
           cp ../s3-infinite-prime/local_kummer.py .
+          cp ../s3-infinite-prime/fast_periodic_rank.py .
           cp ../s3-infinite-prime/joint_840_atlas.json .
           cp ../s3-infinite-prime/prime_progressions_100.json .
       - name: Regenerate exact signed-squarefree q4..41 census
