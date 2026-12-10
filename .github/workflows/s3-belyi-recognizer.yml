@@ -39,6 +39,17 @@ jobs:
           python recognize_projective_sextic.py -- 167039040 119/53 69/28 -5/4 7/10 71/42 121/67 > concealed_q4_recognizer.json
           python s3_isogeny_certificate.py -85 273 28 15 > residual_isogeny.json
           python galois_specialization.py 2 --primes 7 11 13 17 > s3_frobenius.json
+      - name: Verify degree-12 S3xC2 moduli Belyi map and integer collisions for all q
+        run: |
+          cp degree12_receipt.json /tmp/degree12-frozen.json
+          python verify_moduli_degree12.py > degree12_receipt.json
+          python verify_global_integer_collisions.py
+          python - <<'PY_JSON'
+          import json
+          from pathlib import Path
+          assert json.loads(Path('/tmp/degree12-frozen.json').read_text())==json.loads(Path('degree12_receipt.json').read_text())
+          print('PASS exact degree-12 branch passport, full j-pair invariant and group')
+          PY_JSON
       - name: Regenerate both Fricke height and optimized squarefree-twist certificates
         run: |
           cp fricke_height_4_100.csv /tmp/fricke_height_frozen.csv
@@ -68,4 +79,5 @@ jobs:
             research/s3-belyi/s3_frobenius.json
             research/s3-belyi/fricke_height_4_100.json
             research/s3-belyi/fricke_optimal_twist_cutoffs.json
+            research/s3-belyi/degree12_receipt.json
           retention-days: 30
