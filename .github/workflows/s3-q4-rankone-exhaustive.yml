@@ -1,0 +1,92 @@
+name: S3 q4 and q15 all-height rational point list proof
+on:
+  push:
+    branches:
+      - research/s3-belyi-recognizer-q4-20261210
+    paths:
+      - 'research/s3-q4/**'
+      - '.github/workflows/s3-q4-rankone-exhaustive.yml'
+  pull_request:
+    paths:
+      - 'research/s3-q4/**'
+      - '.github/workflows/s3-q4-rankone-exhaustive.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  four-exhaustive-blocks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {block: 0, first: 1, last: 150000, modulo: 56768, primitive: 34597}
+          - {block: 1, first: 150001, last: 300000, modulo: 170940, primitive: 103980}
+          - {block: 2, first: 300001, last: 450000, modulo: 285272, primitive: 173345}
+          - {block: 3, first: 450001, last: 638822, modulo: 522292, primitive: 317770}
+    defaults:
+      run:
+        working-directory: research/s3-q4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Boost integer arithmetic headers
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libboost-dev
+      - name: Compile two independent exhaustive filter implementations
+        run: |
+          g++ -O3 -std=c++17 -Wall -Wextra verify_q4_rankone_sieve.cpp -o /tmp/q4-primary
+          g++ -O3 -std=c++17 -Wall -Wextra verify_q4_independent.cpp -o /tmp/q4-independent
+      - name: Run complete two-way proof block
+        run: |
+          /tmp/q4-primary ${{ matrix.last }} q4_rankone_cases.txt ${{ matrix.first }} ${{ matrix.last }} > q4_${{ matrix.block }}.log
+          /tmp/q4-independent ${{ matrix.last }} q4_rankone_cases.txt ${{ matrix.first }} ${{ matrix.last }} > q4_ind_${{ matrix.block }}.log
+          python verify_q4_block.py ${{ matrix.block }}
+      - name: Persist both complete integer enumeration logs
+        uses: actions/upload-artifact@v4
+        with:
+          name: q4-block-${{ matrix.block }}
+          path: |
+            research/s3-q4/q4_${{ matrix.block }}.log
+            research/s3-q4/q4_ind_${{ matrix.block }}.log
+          retention-days: 30
+
+  overall-proof-synthesis:
+    needs: four-exhaustive-blocks
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: research/s3-q4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install source exact-algebra dependency
+        run: python -m pip install sympy==1.14.0
+      - name: Gather eight independent finite-enumeration receipts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: q4-block-*
+          merge-multiple: true
+          path: research/s3-q4
+      - name: Reproduce inherited elliptic 2-Selmer input and Bezout height certificate
+        run: |
+          cp ../s3-infinite-prime/scan_s3.py ../s3-infinite-prime/local_kummer.py .
+          cp ../s3-density-height/height_oracle.py .
+          python scan_s3.py s3_census.json
+          python height_oracle.py 4 4
+      - name: Reconcile all 54 twist entries and 108 Fricke-transferred lists
+        run: python audit_q4.py --inherited . --output q4_exhaustive_receipt.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: q4-complete-rational-point-theorem
+          path: |
+            research/s3-q4/q4_exhaustive_receipt.json
+            research/s3-q4/height_oracle_4_4.json
+          retention-days: 30
