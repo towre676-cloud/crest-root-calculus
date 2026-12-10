@@ -1,0 +1,83 @@
+name: S3 Belyi cover and sextic recognizer exact proof
+on:
+  push:
+    branches:
+      - research/s3-belyi-recognizer-q4-20261210
+    paths:
+      - 'research/s3-belyi/**'
+      - '.github/workflows/s3-belyi-recognizer.yml'
+  pull_request:
+    paths:
+      - 'research/s3-belyi/**'
+      - '.github/workflows/s3-belyi-recognizer.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-symbolic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: research/s3-belyi
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install pinned symbolic dependency
+        run: python -m pip install sympy==1.14.0
+      - name: Reproduce exact modular and branch-root polynomial identities
+        run: python verify_belyi.py
+      - name: Independently replay 97 plus 150 rational and 500 negative recognizer tests
+        run: python -m unittest -v test_recognize test_isogeny_certificate test_galois test_projective
+      - name: Construct source-specific exact 3-isogeny certificates
+        run: |
+          python recognize_s3.py 60 35 3 > q4_recognizer.json
+          python recognize_projective_sextic.py -- 167039040 119/53 69/28 -5/4 7/10 71/42 121/67 > concealed_q4_recognizer.json
+          python s3_isogeny_certificate.py -85 273 28 15 > residual_isogeny.json
+          python galois_specialization.py 2 --primes 7 11 13 17 > s3_frobenius.json
+      - name: Verify degree-12 S3xC2 moduli Belyi map and integer collisions for all q
+        run: |
+          cp degree12_receipt.json /tmp/degree12-frozen.json
+          python verify_moduli_degree12.py > degree12_receipt.json
+          python verify_global_integer_collisions.py
+          python - <<'PY_JSON'
+          import json
+          from pathlib import Path
+          assert json.loads(Path('/tmp/degree12-frozen.json').read_text())==json.loads(Path('degree12_receipt.json').read_text())
+          print('PASS exact degree-12 branch passport, full j-pair invariant and group')
+          PY_JSON
+      - name: Regenerate both Fricke height and optimized squarefree-twist certificates
+        run: |
+          cp fricke_height_4_100.csv /tmp/fricke_height_frozen.csv
+          cp fricke_optimal_twist_cutoffs.csv /tmp/fricke_cutoffs_frozen.csv
+          python verify_fricke_height_fast.py
+          python verify_fricke_height_independent.py
+          python fricke_optimal_twist_cutoff.py
+          python verify_fricke_optimal_cutoff.py
+          python - <<'PY_CSV'
+          import csv
+          from pathlib import Path
+          for name,prior in [('fricke_height_4_100.csv','/tmp/fricke_height_frozen.csv'),
+                             ('fricke_optimal_twist_cutoffs.csv','/tmp/fricke_cutoffs_frozen.csv')]:
+              with open(name,newline='') as a,open(prior,newline='') as b:
+                  aa=list(csv.reader(a))
+                  bb=list(csv.reader(b))
+              assert len(aa)==len(bb)==98 and aa==bb,name
+          print('PASS all 194 exact Fricke charts and 97 optimal twist cutoffs')
+          PY_CSV
+      - uses: actions/upload-artifact@v4
+        with:
+          name: s3-belyi-galois-and-isogeny-receipts
+          path: |
+            research/s3-belyi/q4_recognizer.json
+            research/s3-belyi/concealed_q4_recognizer.json
+            research/s3-belyi/residual_isogeny.json
+            research/s3-belyi/s3_frobenius.json
+            research/s3-belyi/fricke_height_4_100.json
+            research/s3-belyi/fricke_optimal_twist_cutoffs.json
+            research/s3-belyi/degree12_receipt.json
+          retention-days: 30

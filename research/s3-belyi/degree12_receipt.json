@@ -1,0 +1,38 @@
+{
+  "degree": 12,
+  "number_deck_maps": 12,
+  "group": "S3 x C2",
+  "q_numerator": "q**12 - 36*q**10 + 1215*q**8 - 5832*q**6 + 10935*q**4 - 2916*q**2 + 729",
+  "q_denominator": "q**2*(q - 3)**2*(q - 1)**2*(q + 1)**2*(q + 3)**2",
+  "branch_values": [
+    -54,
+    54,
+    "infinity"
+  ],
+  "branch_partitions": {
+    "-54": [
+      6,
+      6
+    ],
+    "+54": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "infinity": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "j_sum": "U**3 + 36*U**2 - 1916*U - 50976",
+  "j_product": "(U + 54)*(U + 246)**3",
+  "j_difference_squared": "(U - 54)*(U - 10)**2*(U + 46)**2*(U + 54)",
+  "rational_q_unordered_j_pair_unique": true
+}

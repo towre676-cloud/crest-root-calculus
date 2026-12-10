@@ -1,0 +1,18 @@
+primes: 83 89 97 101 103 107 109 113 127 131 137 139 149 151 157 163 167 173 179 181 191 193 197 199
+trie nodes 1097 for 54 A values; mask data bytes approx 257727488
+completed denominator 160000 / 300000
+completed denominator 170000 / 300000
+completed denominator 180000 / 300000
+completed denominator 190000 / 300000
+completed denominator 200000 / 300000
+completed denominator 210000 / 300000
+completed denominator 220000 / 300000
+completed denominator 230000 / 300000
+completed denominator 240000 / 300000
+completed denominator 250000 / 300000
+completed denominator 260000 / 300000
+completed denominator 270000 / 300000
+completed denominator 280000 / 300000
+completed denominator 290000 / 300000
+completed denominator 300000 / 300000
+RESULT B=300000 bstart=150001 bend=300000 A=54 terminal_pairs=170940 gcd_primitive=103980 rational_nonbranch=0 trie_active=110946847 trie_empty=7932025
