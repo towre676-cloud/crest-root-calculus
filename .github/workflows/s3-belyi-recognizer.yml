@@ -39,6 +39,25 @@ jobs:
           python recognize_projective_sextic.py -- 167039040 119/53 69/28 -5/4 7/10 71/42 121/67 > concealed_q4_recognizer.json
           python s3_isogeny_certificate.py -85 273 28 15 > residual_isogeny.json
           python galois_specialization.py 2 --primes 7 11 13 17 > s3_frobenius.json
+      - name: Regenerate both Fricke height and optimized squarefree-twist certificates
+        run: |
+          cp fricke_height_4_100.csv /tmp/fricke_height_frozen.csv
+          cp fricke_optimal_twist_cutoffs.csv /tmp/fricke_cutoffs_frozen.csv
+          python verify_fricke_height_fast.py
+          python verify_fricke_height_independent.py
+          python fricke_optimal_twist_cutoff.py
+          python verify_fricke_optimal_cutoff.py
+          python - <<'PY_CSV'
+          import csv
+          from pathlib import Path
+          for name,prior in [('fricke_height_4_100.csv','/tmp/fricke_height_frozen.csv'),
+                             ('fricke_optimal_twist_cutoffs.csv','/tmp/fricke_cutoffs_frozen.csv')]:
+              with open(name,newline='') as a,open(prior,newline='') as b:
+                  aa=list(csv.reader(a))
+                  bb=list(csv.reader(b))
+              assert len(aa)==len(bb)==98 and aa==bb,name
+          print('PASS all 194 exact Fricke charts and 97 optimal twist cutoffs')
+          PY_CSV
       - uses: actions/upload-artifact@v4
         with:
           name: s3-belyi-galois-and-isogeny-receipts
@@ -47,4 +66,6 @@ jobs:
             research/s3-belyi/concealed_q4_recognizer.json
             research/s3-belyi/residual_isogeny.json
             research/s3-belyi/s3_frobenius.json
+            research/s3-belyi/fricke_height_4_100.json
+            research/s3-belyi/fricke_optimal_twist_cutoffs.json
           retention-days: 30
