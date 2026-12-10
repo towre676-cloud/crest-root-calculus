@@ -58,9 +58,20 @@ jobs:
           python universal_q_twist_bound.py height_oracle_4_100.json
       - name: Compute 194 signed twist cutoffs and exact lower densities
         run: |
+          cp twist_cutoff_prime_density_4_100.csv /tmp/frozen-cutoffs.csv
           python make_twist_cutoff.py
           python verify_twist_cutoff.py
-          git diff --exit-code -- twist_cutoff_prime_density_4_100.csv
+          python - <<'PY_CSV'
+          import csv
+          def rows(path):
+              with open(path,newline='') as f:
+                  return list(csv.DictReader(f))
+          expected=rows('/tmp/frozen-cutoffs.csv')
+          generated=rows('twist_cutoff_prime_density_4_100.csv')
+          assert len(expected)==len(generated)==194
+          assert expected==generated,'integer cutoff data differ'
+          print('PASS 194 exact frozen density/cutoff CSV rows')
+          PY_CSV
       - name: Cross-check against prior census, 840 atlas, and 194 seeds
         run: |
           python test_character_atlas.py
