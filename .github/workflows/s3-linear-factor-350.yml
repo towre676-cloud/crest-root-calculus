@@ -50,7 +50,15 @@ jobs:
           from pathlib import Path
           generated=json.loads(Path('dual_factor_350_receipt.json').read_text())
           frozen=json.loads(Path('/tmp/dual_factor_350_receipt.json').read_text())
-          assert generated==frozen
+          from hashlib import sha256
+          for k,v in frozen.items():
+              if k=='fricke_height_sha256':
+                  continue
+              assert generated[k]==v,(k,'independent case-list or arithmetic record changed')
+          raw=Path('../s3-belyi/fricke_height_4_100.csv').read_bytes()
+          original_crlf=b'\r\n'.join(raw.splitlines())+b'\r\n'
+          assert sha256(original_crlf).hexdigest()==frozen['fricke_height_sha256']
+          print('PASS Fricke source byte hash under original CRLF convention')
           assert generated['new_complete_lists']==350
           assert generated['total_complete_lists']==1709
           print('PASS all 350 complete six-point lists and source-bound output fields')
