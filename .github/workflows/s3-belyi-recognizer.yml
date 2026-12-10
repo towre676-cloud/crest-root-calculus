@@ -36,7 +36,7 @@ jobs:
       - name: Construct source-specific exact 3-isogeny certificates
         run: |
           python recognize_s3.py 60 35 3 > q4_recognizer.json
-          python recognize_projective_sextic.py 167039040 119/53 69/28 -5/4 7/10 71/42 121/67 > concealed_q4_recognizer.json
+          python recognize_projective_sextic.py -- 167039040 119/53 69/28 -5/4 7/10 71/42 121/67 > concealed_q4_recognizer.json
           python s3_isogeny_certificate.py -85 273 28 15 > residual_isogeny.json
           python galois_specialization.py 2 --primes 7 11 13 17 > s3_frobenius.json
       - uses: actions/upload-artifact@v4
