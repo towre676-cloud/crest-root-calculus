@@ -1,0 +1,20 @@
+CASE B=23353093 m=210 roots=798,510,35 twists=43 selected=0 primitive_pair=(5,19) mod=190 bad_primes=2,3,5,7,17,19,109,
+TWIST A=-79 x_list=210507 v_list=236618 pair_congruence=81408209 sign=13380817 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=-78 a=68267 b=989965 selected_pair=0
+TWIST A=-78 x_list=241719 v_list=271696 pair_congruence=107228909 sign=17629644 local_pass=20 primitive=1 exact_squares=1 hits=0
+SURVIVOR A=-77 a=21755 b=2331427 selected_pair=0
+SURVIVOR A=-77 a=1818889 b=13532405 selected_pair=0
+TWIST A=-77 x_list=246298 v_list=276836 pair_congruence=111100162 sign=18263668 local_pass=11 primitive=2 exact_squares=1 hits=0
+TWIST A=-74 x_list=220329 v_list=247656 pair_congruence=89042557 sign=14640388 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-67 x_list=212339 v_list=238671 pair_congruence=82664176 sign=13588184 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=-66 a=498577 b=6708165 selected_pair=0
+TWIST A=-66 x_list=246298 v_list=276836 pair_congruence=111100162 sign=18263668 local_pass=3 primitive=1 exact_squares=0 hits=0
+TWIST A=-65 x_list=241719 v_list=271696 pair_congruence=107228909 sign=17629644 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=-62 a=312854 b=2808131 selected_pair=0
+TWIST A=-62 x_list=223216 v_list=250899 pair_congruence=91660152 sign=15070859 local_pass=8 primitive=1 exact_squares=0 hits=0
+TWIST A=-55 x_list=246298 v_list=276836 pair_congruence=111100162 sign=18263668 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-46 x_list=228689 v_list=257044 pair_congruence=96070658 sign=15795105 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=-41 a=244568 b=2120939 selected_pair=0
+SURVIVOR A=-41 a=360259 b=12569855 selected_pair=0
+TWIST A=-41 x_list=218778 v_list=245905 pair_congruence=88018695 sign=14470916 local_pass=11 primitive=2 exact_squares=1 hits=0
+RESULT B=23353093 index_start=0 index_end=11 A=11 pair_congruence=1076622751 sign=176996561 local_pass=53 primitive=7 exact_squares=3 rational_nonbranch=0

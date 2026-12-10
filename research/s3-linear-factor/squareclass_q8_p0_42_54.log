@@ -1,0 +1,20 @@
+CASE B=14465988 m=63 roots=504,99,35 twists=54 selected=0 primitive_pair=(1,8) mod=16 bad_primes=2,3,5,7,11,67,
+SURVIVOR A=46 a=9778728 b=12080141 selected_pair=0
+TWIST A=46 x_list=101896 v_list=108085 pair_congruence=68483182 sign=30520414 local_pass=1 primitive=1 exact_squares=0 hits=0
+TWIST A=47 x_list=96608 v_list=102475 pair_congruence=61511755 sign=27410909 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=51 x_list=104767 v_list=111129 pair_congruence=72109919 sign=32134923 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=55 a=5077928 b=8631681 selected_pair=0
+TWIST A=55 x_list=84334 v_list=89455 pair_congruence=46707233 sign=20816062 local_pass=1 primitive=1 exact_squares=1 hits=0
+TWIST A=57 x_list=103655 v_list=109953 pair_congruence=70613376 sign=31468188 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=58 x_list=99966 v_list=106040 pair_congruence=65859410 sign=29349622 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=67 a=2362352 b=3014495 selected_pair=0
+TWIST A=67 x_list=84334 v_list=89455 pair_congruence=46707233 sign=20816062 local_pass=4 primitive=1 exact_squares=0 hits=0
+SURVIVOR A=69 a=2676518 b=3692621 selected_pair=0
+SURVIVOR A=69 a=6097576 b=9683627 selected_pair=0
+TWIST A=69 x_list=101896 v_list=108085 pair_congruence=68483182 sign=30520414 local_pass=4 primitive=2 exact_squares=0 hits=0
+TWIST A=70 x_list=84334 v_list=89455 pair_congruence=46707233 sign=20816062 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=77 x_list=84334 v_list=89455 pair_congruence=46707233 sign=20816062 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=78 a=6782264 b=7722415 selected_pair=0
+TWIST A=78 x_list=107704 v_list=114244 pair_congruence=76500450 sign=34089103 local_pass=1 primitive=1 exact_squares=1 hits=0
+TWIST A=79 x_list=93792 v_list=99493 pair_congruence=57949230 sign=25825576 local_pass=0 primitive=0 exact_squares=0 hits=0
+RESULT B=14465988 index_start=42 index_end=54 A=12 pair_congruence=728339436 sign=324583397 local_pass=11 primitive=6 exact_squares=2 rational_nonbranch=0

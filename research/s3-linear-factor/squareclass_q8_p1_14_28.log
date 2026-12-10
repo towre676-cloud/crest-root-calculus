@@ -1,0 +1,23 @@
+CASE B=14465988 m=63 roots=504,99,35 twists=54 selected=1 primitive_pair=(7,11) mod=154 bad_primes=2,3,5,7,11,67,
+TWIST A=-33 x_list=98898 v_list=126523 pair_congruence=55899734 sign=29263233 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-30 x_list=98898 v_list=126523 pair_congruence=55899734 sign=29263233 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=-23 a=291841 b=3972633 selected_pair=1
+SURVIVOR A=-23 a=1678193 b=12960184 selected_pair=1
+TWIST A=-23 x_list=119491 v_list=152883 pair_congruence=81629577 sign=42739380 local_pass=4 primitive=2 exact_squares=1 hits=0
+TWIST A=-22 x_list=98898 v_list=126523 pair_congruence=55899734 sign=29263233 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=-21 a=152813 b=682581 selected_pair=1
+SURVIVOR A=-21 a=3297481 b=13504946 selected_pair=1
+TWIST A=-21 x_list=98898 v_list=126523 pair_congruence=55899734 sign=29263233 local_pass=19 primitive=2 exact_squares=2 hits=0
+TWIST A=-15 x_list=98898 v_list=126523 pair_congruence=55899734 sign=29263233 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-13 x_list=126304 v_list=161593 pair_congruence=92709412 sign=48541453 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=-11 a=1555741 b=10912793 selected_pair=1
+SURVIVOR A=-11 a=5970493 b=13873301 selected_pair=1
+TWIST A=-11 x_list=98898 v_list=126523 pair_congruence=55899734 sign=29263233 local_pass=2 primitive=2 exact_squares=1 hits=0
+TWIST A=-10 x_list=98898 v_list=126523 pair_congruence=55899734 sign=29263233 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-6 x_list=98898 v_list=126523 pair_congruence=55899734 sign=29263233 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-5 x_list=98898 v_list=126523 pair_congruence=55899734 sign=29263233 local_pass=0 primitive=0 exact_squares=0 hits=0
+TWIST A=-3 x_list=98898 v_list=126523 pair_congruence=55899734 sign=29263233 local_pass=0 primitive=0 exact_squares=0 hits=0
+SURVIVOR A=-2 a=3291772 b=6452411 selected_pair=1
+TWIST A=-2 x_list=98898 v_list=126523 pair_congruence=55899734 sign=29263233 local_pass=2 primitive=1 exact_squares=1 hits=0
+TWIST A=2 x_list=98898 v_list=126523 pair_congruence=55899734 sign=26626593 local_pass=0 primitive=0 exact_squares=0 hits=0
+RESULT B=14465988 index_start=14 index_end=28 A=14 pair_congruence=845135797 sign=439802989 local_pass=27 primitive=7 exact_squares=5 rational_nonbranch=0
